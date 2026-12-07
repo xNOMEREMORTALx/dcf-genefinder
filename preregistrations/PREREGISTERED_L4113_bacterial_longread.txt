@@ -1,0 +1,36 @@
+DCF L4113 - PRE-REGISTRATION (frozen 7 December 2026, before any genome is downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+
+QUESTION
+Does gene finder v2.33 (frameshift scan now runs from 100 kb) hold up on long-read-style
+error-rich assemblies of bacterial genomes it has never seen?
+
+DATA (fetched by Gary; identified by content on arrival - LOCUS line, length, GC, CDS count)
+  G1 Borrelia burgdorferi B31 chromosome   NC_001318  (~0.91 Mb, ~28% GC)
+  G2 Coxiella burnetii RSA 493              NC_002971  (~2.0 Mb,  ~42% GC)
+  G3 Bifidobacterium longum NCC2705         NC_004307  (~2.26 Mb, ~60% GC)
+  Spare (used only if G1-G3 fails the content check): NC_005363 Bdellovibrio, NC_002978 Wolbachia.
+  All five checked absent from seen_accessions.txt and seen_names.txt.
+  Content check: complete bacterial record, >=500 kb, >=500 annotated CDS. A file that fails
+  is replaced by the next spare; the substitution is logged, not graded.
+
+METHOD (no new code)
+  tools_dev/dcf_longread_L4041.py unchanged (sha256 3bb8c0fd...f105), rates 0, 1e-4, 1e-3, 5e-3,
+  seeds 4041-4043, 80% homopolymer +-1 indels / 20% substitutions, annotation lifted.
+  Gene finder dcf_genefinder_mobile.py v2.33 (sha256 9476ff16...6849), --table auto.
+  Grader tools_dev/dcf_grade_L4113.py (frozen below). Outputs committed before grading.
+
+PREDICTIONS (per genome, 7 each, 21 total)
+  B0 code 11 called and found >= 85% at rate 0
+  B1 found drop <= 2 points at 1e-4 (mean of seeds)
+  B2 found drop 3-15 points at 1e-3 (mean)
+  B3 found drop >= 20 points at 5e-3 (mean)
+  B4 frameshift recall at 1e-3 (indels in CDS hit within 30 nt) inside the tool's printed 95% interval (means)
+  B5 precision proxy hits/reported at 1e-3 (pooled seeds) >= 50%
+  B6 code 11 at every rate and seed
+  Success claim for the round: >= 16 of 21. Failures stand.
+
+PARSER DRY-RUN (parser check only, not graded): on the old L4041 chloroplast output the grader
+parses and returns 4 of 7, with B4/B5 NA (v2.32 skipped <500 kb). Parser works.
+
+GATE: void if fewer than 2 genomes pass the content check.

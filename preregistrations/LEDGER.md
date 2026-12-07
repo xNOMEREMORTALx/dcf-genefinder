@@ -46,3 +46,5 @@
 | tools_dev/dcf_cyclofig_L4105.py | `063d7b15339ecf24ca9b27c2af69131d464e690a1b25ecaac195b8af97b994e2` |
 | dcf_corner.py | `bc8730646fb1c62c2c3e8e3717ecc70b7145af62e8c20a9fd369249f8a215c71` |
 | tools_dev/dcf_grade_L4101_L4109.py | `4451674a998867f140e12e221f72efc648860a14e62070c57c73d5d2f66be0b9` |
+| preregistrations/PREREGISTERED_L4113_bacterial_longread.txt | `a8f6c6da712a890efff6e61ddaafb4944e77311929cea6a7fd8353eef0781d04` |
+| tools_dev/dcf_grade_L4113.py | `029def729413a448407c792a24435c25b7abcebbd924b630fbb40ad95596e931` |
