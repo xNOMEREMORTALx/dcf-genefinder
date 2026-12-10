@@ -1,0 +1,26 @@
+QC loops 28270 anchors_on_peak 0.7941 both_on_peak 0.5963
+== T KPORE unrestricted
+map /home/claude/in_loops/ENCFF483FUL.bedpe.gz anchor share (all genes) 0.3311
+genes 79 (missing from GTF: none)
+T_obs 0.3924 null mean 0.2893 sd 0.0483 excess +0.1031 p_upper 0.0236 p_lower 0.9882
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.0176 (L4053)
+== T KAUX unrestricted
+map /home/claude/in_loops/ENCFF483FUL.bedpe.gz anchor share (all genes) 0.3311
+genes 17 (missing from GTF: none)
+T_obs 0.2941 null mean 0.2564 sd 0.0999 excess +0.0377 p_upper 0.4510 p_lower 0.7536
+balance (members minus matched controls, SD units): z log length +0.014, z log density -0.005
+effective distinct controls 836.2 for 17 genes; variance-inflated p_upper_adj 0.3543 (L4053)
+== T ALL unrestricted
+map /home/claude/in_loops/ENCFF483FUL.bedpe.gz anchor share (all genes) 0.3311
+genes 140 (missing from GTF: none)
+T_obs 0.3500 null mean 0.2876 sd 0.0370 excess +0.0624 p_upper 0.0594 p_lower 0.9599
+balance (members minus matched controls, SD units): z log length +0.013, z log density -0.002
+effective distinct controls 4113.5 for 140 genes; variance-inflated p_upper_adj 0.0484 (L4053)
+== T5 KPORE both anchors on 36 h CTCF peaks
+map /home/claude/in_loops/ENCFF483FUL.bedpe.gz anchor share (all genes) 0.2353
+genes 79 (missing from GTF: none)
+T_obs 0.3671 null mean 0.2008 sd 0.0434 excess +0.1662 p_upper 0.0004 p_lower 1.0000
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.0001 (L4053)
+END
