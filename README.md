@@ -6,7 +6,7 @@
 A label-free, phone-sized prokaryotic gene finder built on the period-3 rhythm of protein-coding DNA. It needs only Python 3 and numpy, and runs on Android (Pydroid 3).
 
 **Author:** Gary NOMEREMORTAL Mason (Digital Cosmos Framework).
-**Version:** 2.34 (L4125: GC prior keeps code 11 for GC-rich genomes > 0.5 Mb when assembly errors fool the length test; L4129: optional `--draft` frameshift-aware mode for unpolished long-read assemblies; gene calls otherwise unchanged; see CHANGELOG).
+**Version:** 2.35 (L4133: `--draft` now labels each frame switch as an extra or missing base, and `--draft-correct` writes a homopolymer-corrected FASTA; gene calls unchanged from 2.34; see CHANGELOG).
 
 ## What it does
 - **Self-training.** Learns a period-3 coding model from the genome itself. No reference genes or training data are used.

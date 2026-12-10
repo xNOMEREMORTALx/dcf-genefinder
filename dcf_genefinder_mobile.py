@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""dcf_genefinder_mobile.py v2.34 — DCF label-free spectral gene finder, NO Biopython needed (works in Pydroid 3 on Android).
+"""dcf_genefinder_mobile.py v2.35 — DCF label-free spectral gene finder, NO Biopython needed (works in Pydroid 3 on Android).
 Gary NOMEREMORTAL Mason, Digital Cosmos Framework (L2723; algorithm = dcf_genefinder v2: period-3 self-training,
 shadow removal, GC frame-plot seed for GC-rich genomes, anti-Shine-Dalgarno starts from the genome's own 16S rRNA).
 Needs only numpy (Pydroid: Pip menu -> install numpy).
@@ -597,6 +597,7 @@ def main(path,table='11',out='pred.gff3',mask_rrna=True):
 # L4129 blind (3 unseen genomes, 1 error/kb): recall 0.33-0.47, precision 0.51-0.70; native switches 105-491 per Mb in clean
 # genomes (gene junctions, GC-rich model noise). Use on unpolished drafts; on finished genomes most switches are native.
 DRAFT_ENTER,DRAFT_FS_HP,DRAFT_FS_OTHER,DRAFT_LMIN=-5.0,-6.0,-16.0,60
+CORRECT=False
 def _draft_viterbi(t,st,hp):
     n=t.shape[1]; NEG=-1e18
     t0,t1,t2=t.tolist(); stl=st.tolist(); fsl=np.where(hp,DRAFT_FS_HP,DRAFT_FS_OTHER).tolist()
@@ -646,9 +647,23 @@ def draft_frameshifts(path,out='pred.gff3'):
             rows.append((pos,'+' if strand==1 else '-',(f2-f1)%3,hps.get(i,'')))
     rows.sort(); fname=out.replace('.gff3','')+'_draft_frameshifts.txt'
     with open(fname,'w') as fo:
-        fo.write('# DCF v2.34 --draft: frame switches (1-based approx. position, strand, shift +1/+2 in codon phase, homopolymer)\n')
-        fo.write('# Which base was inserted or deleted is not inferred yet; check each site against the reads.\n')
-        for pos,sd,sh,h in rows: fo.write('%d\t%s\t+%d\t%s\n'%(pos+1,sd,sh,h or '-'))
+        fo.write('# DCF v2.35 --draft: frame switches (1-based approx. position, strand, shift +1/+2 in codon phase, homopolymer)\n')
+        fo.write('# column 5 (L4133 blind: 94-98% right on matched switches): shift +1 = likely extra base in the assembly; +2 = likely missing base\n')
+        for pos,sd,sh,h in rows: fo.write('%d\t%s\t+%d\t%s\t%s\n'%(pos+1,sd,sh,h or '-','extra base' if sh==1 else 'missing base'))
+    if CORRECT:
+        runs=[(m.start(),m.end()) for m in re.finditer(r'(A{3,}|C{3,}|G{3,}|T{3,})',F)]; starts=np.array([a for a,b in runs]); ops={}
+        for pos,sd,sh,h in rows:
+            j=int(np.searchsorted(starts,pos+3,side='right'))-1
+            if j>=0 and runs[j][0]-3<=pos<=runs[j][1]+3: ops[runs[j][0]]='del' if sh==1 else 'ins'
+        out_s=[]; i=0
+        for a in sorted(ops):
+            out_s.append(F[i:a]); out_s.append(F[a] if ops[a]=='ins' else ''); i=a+(1 if ops[a]=='del' else 0)
+        out_s.append(F[i:]); C=''.join(out_s); cname=out.replace('.gff3','')+'_draft_corrected.fasta'
+        with open(cname,'w') as fo:
+            fo.write('>%s draft-corrected by DCF v2.35 (%d homopolymer edits; unverified, check against reads)\n'%(rid,len(ops)))
+            for k in range(0,len(C),70): fo.write(C[k:k+70]+'\n')
+        if (F.count('G')+F.count('C'))/max(L,1)>0.5: print("  WARNING: GC-rich genome; in L4133 --draft-correct LOWERED genes found here (B. adolescentis -6.6 points); do not use the corrected FASTA")
+        print("  --draft-correct: %d homopolymer edits -> %s (L4133 blind: genes found +5.3 and +5.4 points at GC 35-46%%; unverified edits, check against reads)"%(len(ops),cname))
     print("draft mode: %d frame switches (%.0f per Mb) written to %s (L4129: recall 0.33-0.47, precision 0.51-0.70 at 1 error/kb)"%(len(rows),len(rows)/max(L,1)*1e6,fname))
     return rows
 
@@ -665,4 +680,5 @@ if __name__=="__main__":
     else:
         t=a[a.index('--table')+1] if '--table' in a else 'auto'; o=a[a.index('--out')+1] if '--out' in a else 'pred.gff3'
         main(a[0],t,o)
-        if '--draft' in a: draft_frameshifts(a[0],o)
+        if '--draft-correct' in a: CORRECT=True
+        if '--draft' in a or '--draft-correct' in a: draft_frameshifts(a[0],o)

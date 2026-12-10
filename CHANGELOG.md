@@ -25,6 +25,10 @@
 - **v2.24 (L2921):** dispersed-repeat flag. **Fixes a strand bug** in the v2.22–v2.23 codon-phase strength line.
 - **Labelling correction (L2973):** *M. genitalium* NC_000908 and *Deinococcus* NC_001263 had been used in development and were wrongly counted as unseen in blind set 2. Every new genome is now checked against `seen_accessions.txt`.
 
+## v2.35 — 10 December 2026
+- **`--draft` direction labels and `--draft-correct` (L4133 part B, blind 6 of 6).** Each frame switch is labelled "extra base" (codon shift +1) or "missing base" (+2): right on 94-98% of matched switches in three unseen genomes. `--draft-correct` edits the homopolymer at each switch and writes `*_draft_corrected.fasta`; at 1 error/kb genes found rose +5.3 (Tropheryma, GC 46%) and +5.4 points (Wolbachia, 35%) but FELL 6.6 points in GC-rich B. adolescentis (59%), as predicted; a warning is printed for GC > 0.5. Edits are unverified suggestions: check against reads.
+- Gene calls unchanged from v2.34. The table-4 guard (L4133 part A) stays in `dev/` until its blind test runs.
+
 ## v2.34 — 10 December 2026
 - **Genetic-code GC prior (L4125, blind 4 of 4).** If read-through says table 11 but the gene-length ratio says table 4, and the genome is > 0.5 Mb with GC > 45%, table 11 is kept and table 4 is barred in the GC-rich rescue. Fixes the L4113 failure (B. longum at 5 errors/kb called table 4). Blind: B. adolescentis at 5 errors/kb now code 11 (correct 82-83% vs 43-63% under v2.33); Tropheryma code 11 at every rate; Mycoplasma capricolum still table 4 at 0-1 errors/kb; byte-identical to v2.33 on all 27 runs where the guard did not fire.
 - **`--draft` mode (L4129, blind 12 of 12).** Frameshift-aware Viterbi over the self-trained coding scores, frame switches cheap at homopolymers; writes `*_draft_frameshifts.txt`. At 1 error/kb on three unseen genomes: recall 0.33-0.47 (v2.33 reporter 0.018-0.023), precision 0.51-0.70. On finished genomes it reports 105-491 native switches per Mb (gene junctions, GC-rich model noise): use it on unpolished drafts. Table 11 only.
