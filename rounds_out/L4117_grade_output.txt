@@ -1,0 +1,10 @@
+DCF L4117 grade (gate applied by hand from the frozen text; no grader code was frozen for this round)
+QC anchors on CTCF peak 0.7941 (>= 0.50) PASS
+QC KPORE n 79 PASS; KAUX n 17 PASS; ALL n 140 (frozen gate: 139) FAIL
+  cause: runner regex '^GRIN' also matches GRINA (an NMDA-receptor-associated protein, not a receptor subunit). Manuscript 3 uses GRIN1, GRIN2A-D, GRIN3A-B.
+ROUND VOID (gate failed). Predictions are not scored. The numbers below are descriptive only and are not counted in the record.
+  KPORE unrestricted: 0.3924 vs 0.2893, excess +0.1031, p_upper 0.0236   (T1 would have FAILED)
+  KPORE vs 7-day excess +0.1208: smaller                                   (T2 would have passed)
+  KAUX: p_upper 0.4510                                                     (T3 would have passed)
+  ALL (140): p_upper 0.0594                                                (T4 not interpretable; wrong set)
+  KPORE both anchors on 36 h CTCF peaks: 0.3671 vs 0.2008, p_upper 0.0004 (T5 would have FAILED)

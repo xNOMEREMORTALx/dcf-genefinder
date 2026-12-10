@@ -1,0 +1,28 @@
+== rounds_out/L4113_tool_output_G1.txt
+F0 95.59 drop1e-3 13.08 recall 1.9 interval 2.3-12.3 precision 0.97
+B0 PASS
+B1 PASS
+B2 PASS
+B3 PASS
+B4 FAIL
+B5 PASS
+B6 PASS
+== rounds_out/L4113_tool_output_G2.txt
+F0 83.20 drop1e-3 9.34 recall 1.7 interval 1.0-9.7 precision 0.72
+B0 FAIL
+B1 PASS
+B2 PASS
+B3 PASS
+B4 PASS
+B5 PASS
+B6 PASS
+== rounds_out/L4113_tool_output_G3.txt
+F0 91.65 drop1e-3 6.79 recall 2.1 interval 2.0-11.0 precision 0.92
+B0 PASS
+B1 PASS
+B2 PASS
+B3 PASS
+B4 PASS
+B5 PASS
+B6 FAIL
+TOTAL 18 of 21
