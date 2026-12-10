@@ -1,0 +1,12 @@
+DCF L4129 tool output - NC_002978, 1267782 bp
+NATIVE switches 133 per_Mb 104.9
+RUN e 0.0001 seed 4041 switches 166 indels 98 precision 0.1867 recall 0.3163
+RUN e 0.0001 seed 4042 switches 158 indels 87 precision 0.1772 recall 0.3218
+RUN e 0.0001 seed 4043 switches 170 indels 94 precision 0.2353 recall 0.4255
+RUN e 0.001 seed 4041 switches 455 indels 998 precision 0.7209 recall 0.3287
+RUN e 0.001 seed 4042 switches 453 indels 967 precision 0.7020 recall 0.3268
+RUN e 0.001 seed 4043 switches 461 indels 988 precision 0.6833 recall 0.3229
+RUN e 0.005 seed 4041 switches 966 indels 4890 precision 0.8944 recall 0.1865
+RUN e 0.005 seed 4042 switches 1008 indels 4831 precision 0.8948 recall 0.1958
+RUN e 0.005 seed 4043 switches 1013 indels 4888 precision 0.8727 recall 0.1907
+END
