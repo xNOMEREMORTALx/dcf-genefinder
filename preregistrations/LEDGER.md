@@ -62,3 +62,7 @@
 | preregistrations/PREREGISTERED_L4125_codeguard.txt | `426454ff20bfe59cc9ebf9c812290102120686c5c1b7c949b12beda91b91abd5` |
 | tools_dev/dcf_grade_L4125.py | `11cbf4f4424a3ad736cee16e7f103a72bed443e1e8e2e977bcd9c1a1ce78f24a` |
 | dev/dcf_genefinder_v2.34dev_codeguard.py | `99b6fe84d64b0eeecd2c6242735cdb1bdc656101918ee69ebac1f92dd8e89b33` |
+| preregistrations/PREREGISTERED_L4129_viterbi_frameshift.txt | `c49499584b84b6663f689d81569fb09741fb048a41362a3709fea0826ec4ee3b` |
+| tools_dev/dcf_vfs_L4129.py | `f7434640290eff1a8029e2db4fc3e078724b3df3fe8b02ea7e8c5ec5231d2d75` |
+| tools_dev/dcf_vfs_core.py | `8c56bb489a8f0a899731813cccc76b46f5c1e9adfc06b6c6e25659c2a7737cfc` |
+| tools_dev/dcf_grade_L4129.py | `6153fa57f86aba0b515f26683f1186d831ae1a3f5d46728ba07d4816f8334fef` |

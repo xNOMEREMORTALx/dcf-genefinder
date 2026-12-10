@@ -1,0 +1,25 @@
+DCF L4129 - PRE-REGISTRATION (frozen 9 December 2026, before any genome is downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+
+CHANGE UNDER TEST: a frameshift-aware Viterbi for draft (long-read) assemblies, tools_dev/dcf_vfs_core.py via the frozen
+harness tools_dev/dcf_vfs_L4129.py. States N, C0, C1, C2 on the gene finder's own self-trained coding scores; genes end only
+at in-frame stops; a frame switch costs -6 at homopolymers (+-2 nt) and -16 elsewhere; gene entry -5; >= 60 nt coding on both
+sides of a reported switch. Fixed from development on the three L4113 genomes only.
+
+DEVELOPMENT (not graded), at 1 error/kb: recall 0.25-0.46, precision 0.59-0.73 (B. longum, Coxiella, Borrelia), against
+the v2.33 reporter's 0.017-0.021 recall. Native switches in the clean genomes: 128-411 per Mb (gene junctions in AT-rich
+Borrelia; in-gene model noise in GC-rich B. longum). Negative development results (also not graded): removing the v2.33 rate
+caps gives recall 0.07; a homopolymer window scan gives < 0.02.
+
+DATA: unseen genomes, identified by content on arrival:
+  T1 Tropheryma whipplei NC_004572 and T2 Bifidobacterium adolescentis NC_008618 (also used by L4125), T3 Wolbachia NC_002978.
+METHOD: the harness (rates 1e-4, 1e-3, 5e-3; seeds 4041-4043; the L4041 error model) on each genome; v2.33 reporter recall from
+tools_dev/dcf_longread_L4041.py with dcf_genefinder_mobile.py v2.33 on the same genome. Truth match within 30 nt.
+Grader tools_dev/dcf_grade_L4129.py (frozen here).
+
+PREDICTIONS (per genome, 4 each, 12 total)
+  P1 mean recall at 1e-3 >= 0.20
+  P2 mean precision at 1e-3 >= 0.45
+  P3 recall >= 10x the v2.33 reporter's recall (fs_hits / indels_in_cds) at 1e-3
+  P4 native switches in the clean genome <= 500 per Mb
+  Success: >= 9 of 12. Promotion to an optional --draft mode in the mobile file needs success. Failures stand.
