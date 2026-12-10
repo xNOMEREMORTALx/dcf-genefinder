@@ -1,0 +1,6 @@
+P1 GC-rich genomes code 11 at every rate/seed: PASS (20/20)
+P2 table-4 control called 4 at rate 0: PASS 4
+P3 table-4 control called 4 at 1e-4 and 1e-3: PASS [((0.0, '4041'), '4'), ((0.0001, '4041'), '4'), ((0.0001, '4042'), '4'), ((0.0001, '4043'), '4'), ((0.001, '4041'), '4'), ((0.001, '4042'), '4'), ((0.001, '4043'), '4'), ((0.005, '4041'), '11'), ((0.005, '4042'), '11'), ((0.005, '4043'), '11')]
+P4 byte-identical to v2.33 where the guard did not fire: PASS (27/27 runs)
+guard fired on: [('gcrich', 'm_e0.005_s4041'), ('gcrich', 'm_e0.005_s4042'), ('gcrich', 'm_e0.005_s4043')]
+TOTAL 4 of 4
