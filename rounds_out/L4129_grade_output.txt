@@ -1,0 +1,16 @@
+== rounds_out/L4129_tool_output_T1.txt recall 0.376 precision 0.637 v2.33_recall 0.0180 native_per_Mb 215.7
+P1 recall at 1e-3 >= 0.20 PASS
+P2 precision at 1e-3 >= 0.45 PASS
+P3 recall >= 10x v2.33 reporter recall PASS
+P4 native switches <= 500 per Mb PASS
+== rounds_out/L4129_tool_output_T2.txt recall 0.467 precision 0.513 v2.33_recall 0.0229 native_per_Mb 490.5
+P1 recall at 1e-3 >= 0.20 PASS
+P2 precision at 1e-3 >= 0.45 PASS
+P3 recall >= 10x v2.33 reporter recall PASS
+P4 native switches <= 500 per Mb PASS
+== rounds_out/L4129_tool_output_T3.txt recall 0.326 precision 0.702 v2.33_recall 0.0195 native_per_Mb 104.9
+P1 recall at 1e-3 >= 0.20 PASS
+P2 precision at 1e-3 >= 0.45 PASS
+P3 recall >= 10x v2.33 reporter recall PASS
+P4 native switches <= 500 per Mb PASS
+TOTAL 12 of 12
