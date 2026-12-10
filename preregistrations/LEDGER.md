@@ -48,3 +48,5 @@
 | tools_dev/dcf_grade_L4101_L4109.py | `4451674a998867f140e12e221f72efc648860a14e62070c57c73d5d2f66be0b9` |
 | preregistrations/PREREGISTERED_L4113_bacterial_longread.txt | `a8f6c6da712a890efff6e61ddaafb4944e77311929cea6a7fd8353eef0781d04` |
 | tools_dev/dcf_grade_L4113.py | `029def729413a448407c792a24435c25b7abcebbd924b630fbb40ad95596e931` |
+| preregistrations/PREREGISTERED_L4117_tcell36h.txt | `992d835b1f5800a3ad00a6fe078e52eccd630962cbf782db4b7288a98322e7cd` |
+| tools_dev/dcf_tcell36_L4117.sh | `4d02cde6dbe321c9f1611c8f629b0d0cd729253890404636761e760f334a88b5` |
