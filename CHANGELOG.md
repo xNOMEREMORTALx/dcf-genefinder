@@ -25,6 +25,11 @@
 - **v2.24 (L2921):** dispersed-repeat flag. **Fixes a strand bug** in the v2.22–v2.23 codon-phase strength line.
 - **Labelling correction (L2973):** *M. genitalium* NC_000908 and *Deinococcus* NC_001263 had been used in development and were wrongly counted as unseen in blind set 2. Every new genome is now checked against `seen_accessions.txt`.
 
+## v2.34 — 10 December 2026
+- **Genetic-code GC prior (L4125, blind 4 of 4).** If read-through says table 11 but the gene-length ratio says table 4, and the genome is > 0.5 Mb with GC > 45%, table 11 is kept and table 4 is barred in the GC-rich rescue. Fixes the L4113 failure (B. longum at 5 errors/kb called table 4). Blind: B. adolescentis at 5 errors/kb now code 11 (correct 82-83% vs 43-63% under v2.33); Tropheryma code 11 at every rate; Mycoplasma capricolum still table 4 at 0-1 errors/kb; byte-identical to v2.33 on all 27 runs where the guard did not fire.
+- **`--draft` mode (L4129, blind 12 of 12).** Frameshift-aware Viterbi over the self-trained coding scores, frame switches cheap at homopolymers; writes `*_draft_frameshifts.txt`. At 1 error/kb on three unseen genomes: recall 0.33-0.47 (v2.33 reporter 0.018-0.023), precision 0.51-0.70. On finished genomes it reports 105-491 native switches per Mb (gene junctions, GC-rich model noise): use it on unpolished drafts. Table 11 only.
+- **Known limit (L4125, ungraded observation):** a true table-4 genome (M. capricolum) is called table 11 at 5 errors/kb, in v2.33 and v2.34 alike.
+
 ## 27 Nov 2026 (rounds L4029-L4053)
 - dcf_anchor.py (new): matched-gene loop-anchor test (Manuscript 3 machinery) with balance and effective-control diagnostics, --selftest/--selftest2/--selftest3. Self-test shows ~2x over-rejection on tail gene sets; calibrate on real data before use.
 - tools_dev/dcf_visualmic.py: tremor mode (3-15 Hz); phone bundle 6.21 menu 38 in dcf-math.

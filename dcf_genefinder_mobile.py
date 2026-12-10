@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""dcf_genefinder_mobile.py v2.33 — DCF label-free spectral gene finder, NO Biopython needed (works in Pydroid 3 on Android).
+"""dcf_genefinder_mobile.py v2.34 — DCF label-free spectral gene finder, NO Biopython needed (works in Pydroid 3 on Android).
 Gary NOMEREMORTAL Mason, Digital Cosmos Framework (L2723; algorithm = dcf_genefinder v2: period-3 self-training,
 shadow removal, GC frame-plot seed for GC-rich genomes, anti-Shine-Dalgarno starts from the genome's own 16S rRNA).
 Needs only numpy (Pydroid: Pip menu -> install numpy).
@@ -284,6 +284,12 @@ def _run(path,table='11',out='pred.gff3',mask_rrna=True):
                 # override a read-through 'stop' call (blind miss L3145: Gluconobacter, 2.70 Mb, ratio 1.69).
                 print("  DISAGREEMENT: length ratio %.2f says table 4, but the genome is %.2f Mb (> 2.5 Mb, larger than any known table-4 bacterium); keeping table 11 (L3149 rule)"%(_r,L/1e6))
                 LAST['disagree']=True
+            elif _rt=='4' and table=='11' and L>500000 and (F.count('G')+F.count('C'))/max(L,1)>0.45:
+                # L4125 (v2.34): GC prior. Every known table-4 bacterium above 500 kb is AT-rich (Mycoplasma, Ureaplasma, Spiroplasma,
+                # Mesoplasma: GC 0.24-0.41). Assembly indels chop genes and inflate the length ratio (L4113: Bifidobacterium,
+                # 60% GC, ratio 1.79-1.84 at 5 errors/kb); a read-through 'stop' call is kept here.
+                print("  DISAGREEMENT: length ratio %.2f says table 4, but the genome is GC-rich (%.2f) and > 0.5 Mb; known table-4 bacteria of that size are AT-rich; keeping table 11 (L4125 rule; high ratio may mean assembly indels)"%(_r,(F.count('G')+F.count('C'))/max(L,1)))
+                LAST['disagree']=True; LAST['keep11']=True
             elif _r<1.4 or _r>1.6:
                 print("  DISAGREEMENT: read-through says table %s, length ratio %.2f says table %s; using the length ratio (L2827: 29/29 on development)"%(table,_r,_rt))
                 table=_rt; LAST['disagree']=True
@@ -563,6 +569,7 @@ def main(path,table='11',out='pred.gff3',mask_rrna=True):
     import io, contextlib
     SEED='gc3'; LAST.clear(); _run(path,table,out,mask_rrna)
     if (LAST.get('med',999)>=400 and not LAST.get('disagree')) or LAST.get('gc',0)<=0.55: return
+    keep11=LAST.get('keep11',False)
     print("  RESCUE (L2819): GC-rich genome, model failed or the two code tests disagreed; retrying with the second-codon-position seed under tables 11 and 4 ...")
     meds={}
     try:
@@ -571,6 +578,7 @@ def main(path,table='11',out='pred.gff3',mask_rrna=True):
             with contextlib.redirect_stdout(io.StringIO()): _run(path,t,out+'.rescue_'+t,mask_rrna)
             meds[t]=LAST.get('med',0)
         good=[t for t in meds if meds[t]>=400]
+        if keep11 and good==['4']: print("  rescue: table 4 is barred for this genome (L4125 GC prior)"); good=[]
         print("  rescue medians: table 11 -> %d nt, table 4 -> %d nt"%(meds['11'],meds['4']))
         if len(good)==1:
             print("  RESCUE ADOPTED: genetic code table %s (TGA %s); rerunning and overwriting %s:"%(good[0],'= Trp' if good[0]=='4' else 'is a stop',out))
@@ -582,6 +590,67 @@ def main(path,table='11',out='pred.gff3',mask_rrna=True):
             for suf in ('','_frameshifts.txt','_phasevar.txt','_islands.txt'):
                 p=(out+'.rescue_'+t).replace('.gff3','')+suf if suf else out+'.rescue_'+t
                 if os.path.exists(p): os.remove(p)
+
+# ---- v2.34 (L4129): --draft mode, frameshift-aware Viterbi for long-read draft assemblies (table 11 only) ----
+# States N, C0, C1, C2 over the self-trained coding scores; genes end only at in-frame stops; a frame switch costs -6 at
+# homopolymers (runs >= 3, +-2 nt) and -16 elsewhere; gene entry -5; a switch needs >= 60 nt coding on both sides.
+# L4129 blind (3 unseen genomes, 1 error/kb): recall 0.33-0.47, precision 0.51-0.70; native switches 105-491 per Mb in clean
+# genomes (gene junctions, GC-rich model noise). Use on unpolished drafts; on finished genomes most switches are native.
+DRAFT_ENTER,DRAFT_FS_HP,DRAFT_FS_OTHER,DRAFT_LMIN=-5.0,-6.0,-16.0,60
+def _draft_viterbi(t,st,hp):
+    n=t.shape[1]; NEG=-1e18
+    t0,t1,t2=t.tolist(); stl=st.tolist(); fsl=np.where(hp,DRAFT_FS_HP,DRAFT_FS_OTHER).tolist()
+    v=[0.0,NEG,NEG,NEG]; bp=[bytearray(n) for _ in range(4)]; ENTER=DRAFT_ENTER
+    for i in range(n):
+        vN,a0,a1,a2=v; sti=stl[i]; ph=i%3; FSi=fsl[i]
+        e0=sti and ph==2; e1=sti and ph==0; e2=sti and ph==1
+        best=vN; b=0
+        if e0 and a0>best: best=a0; b=1
+        if e1 and a1>best: best=a1; b=2
+        if e2 and a2>best: best=a2; b=3
+        nN=best; bp[0][i]=b; nv=[]
+        for f,(af,tf,ef) in enumerate(((a0,t0,e0),(a1,t1,e1),(a2,t2,e2))):
+            best=af if not ef else NEG; bb=f+1
+            x=vN+ENTER
+            if x>best: best=x; bb=0
+            for g,ag,eg in ((0,a0,e0),(1,a1,e1),(2,a2,e2)):
+                if g!=f and not eg:
+                    y=ag+FSi
+                    if y>best: best=y; bb=g+1
+            nv.append(best+tf[i]); bp[f+1][i]=bb
+        v=[nN]+nv
+    s=int(np.argmax(v)); runs=[]; end=n
+    for i in range(n-1,-1,-1):
+        p=bp[s][i]
+        if p!=s: runs.append((i,end,s)); end=i
+        s=p
+    runs.append((0,end,s)); runs=runs[::-1]; out=[]
+    for (a1,b1,s1),(a2,b2,s2) in zip(runs,runs[1:]):
+        if s1>=1 and s2>=1 and b1-a1>=DRAFT_LMIN and b2-a2>=DRAFT_LMIN: out.append((a2,s1-1,s2-1))
+    return out
+def draft_frameshifts(path,out='pred.gff3'):
+    rid,F,feats=read_genbank(path); L=len(F); R=revcomp(F); AF,AR=arr(F),arr(R)
+    kept,LC,LN,_=selftrain(F,R,AF,AR,STOPS['11'],300,600)
+    rows=[]
+    for strand,Sq,Aq in ((1,F,AF),(-1,R,AR)):
+        n=len(Aq); prev=np.roll(Aq,1); t=np.zeros((3,n))
+        for f in range(3):
+            kk=(np.arange(n)-f)%3; t[f]=LC[kk,prev,Aq]-LN[prev,Aq]
+        t[:,0]=0; st=np.zeros(n,bool); hp=np.zeros(n,bool); hps={}
+        for m in re.finditer(r'(?=(TAA|TAG|TGA))',Sq): st[m.start()+2]=True
+        for m in re.finditer(r'(A{3,}|C{3,}|G{3,}|T{3,})',Sq):
+            hp[max(0,m.start()-2):m.end()+2]=True
+            for j in range(max(0,m.start()-2),min(n,m.end()+2)): hps[j]=m.group(0)
+        for i,f1,f2 in _draft_viterbi(t,st,hp):
+            pos=i if strand==1 else L-i
+            rows.append((pos,'+' if strand==1 else '-',(f2-f1)%3,hps.get(i,'')))
+    rows.sort(); fname=out.replace('.gff3','')+'_draft_frameshifts.txt'
+    with open(fname,'w') as fo:
+        fo.write('# DCF v2.34 --draft: frame switches (1-based approx. position, strand, shift +1/+2 in codon phase, homopolymer)\n')
+        fo.write('# Which base was inserted or deleted is not inferred yet; check each site against the reads.\n')
+        for pos,sd,sh,h in rows: fo.write('%d\t%s\t+%d\t%s\n'%(pos+1,sd,sh,h or '-'))
+    print("draft mode: %d frame switches (%.0f per Mb) written to %s (L4129: recall 0.33-0.47, precision 0.51-0.70 at 1 error/kb)"%(len(rows),len(rows)/max(L,1)*1e6,fname))
+    return rows
 
 if __name__=="__main__":
     a=[x for x in sys.argv[1:] if x]
@@ -596,3 +665,4 @@ if __name__=="__main__":
     else:
         t=a[a.index('--table')+1] if '--table' in a else 'auto'; o=a[a.index('--out')+1] if '--out' in a else 'pred.gff3'
         main(a[0],t,o)
+        if '--draft' in a: draft_frameshifts(a[0],o)
