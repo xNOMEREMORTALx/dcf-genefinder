@@ -1,0 +1,29 @@
+DCF L4133 - PRE-REGISTRATION (frozen 10 December 2026, before part-A genomes are downloaded and before part B is run)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+
+CHANGES UNDER TEST: dev/dcf_genefinder_v2.35dev_t4guard.py (from v2.34):
+ (1) table-4 guard: read-through says 4, length ratio says 11, genome > 0.5 Mb, GC < 0.35, TGA-margin 95% lower bound >= +0.03
+     -> keep table 4. Development (L4125 M. capricolum at 5 errors/kb, not graded): fires on 2 of 3 runs, genes found 35% -> 73-74%;
+     every table-11 genome in L4113/L4125 had a lower bound <= +0.005; spot-checks byte-identical to v2.34 elsewhere.
+     Rejected in development: a median-gene-length tiebreak (biased toward table 4, since TGA read-through always lengthens ORFs).
+ (2) --draft labels: shift +1 = extra base, +2 = missing base (development on L4113 genomes: 95-97% right on matched switches).
+ (3) --draft-correct: edit the homopolymer at each switch and write a corrected FASTA. Development (L4113, 1 error/kb, graded on
+     original coordinates): genes found +7.2/+8.1 (Borrelia), +4.0 (Coxiella), -3.8 (B. longum, GC 60%: native switches).
+
+PART A - DATA (Gary downloads; identified by content: DEFINITION must name the Mycoplasma species; else void, not substituted)
+  M1 Mycoplasma synoviae 53            NC_007294
+  M2 Mycoplasma gallisepticum R(low)   NC_004829
+  M3 Mycoplasma pulmonis UAB CTIP      NC_002771
+  absent from seen_accessions.txt / seen_names.txt.
+  Method: tools_dev/dcf_longread_L4041.py unchanged, once with v2.34 (dcf_genefinder_mobile.py) and once with v2.35dev.
+PART B - DATA: T1 Tropheryma (GC 46%), T3 Wolbachia (35%), T2 B. adolescentis (59%) from L4125/L4129; not used in developing (2)/(3).
+  Method: tools_dev/dcf_draftcorr_L4133.py with v2.35dev; 1 error/kb, seeds 4041-4042; truth within 30 nt.
+
+PREDICTIONS (grader tools_dev/dcf_grade_L4133.py, frozen here)
+  A1 v2.35dev calls table 4 at rates 0, 1e-4, 1e-3 on all 21 M1-M3 runs
+  A2 at 5e-3: v2.35dev table-4 calls >= v2.34's, and >= 5 of 9
+  A3 v2.35dev byte-identical to v2.34 on every run where the L4133 rule did not fire
+  B1 (x3) direction label right on >= 90% of matched switches, each genome, each seed
+  B2 (x2) T1 and T3: --draft-correct raises genes found by >= 3 points (mean of seeds)
+  B3 (x1) T2 (GC-rich): gain < 3 points (the predicted limitation)
+  9 predictions. Promotion of (1) needs A1-A3; promotion of (2)/(3) needs B1 x3 and B2 x2. Failures stand.
