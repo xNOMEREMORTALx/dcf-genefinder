@@ -1,0 +1,7 @@
+H1 KPORE peaks-both p_upper < 0.05 FAIL
+H2 KPORE chiapet-both p_upper < 0.05 FAIL
+H3 KPORE all-loops p_lower < 0.05 PASS
+H4 Kaux peaks-both p_upper >= 0.05 PASS
+H5 KPORE excess > Kaux excess (peaks-both) PASS
+H6 nonKv excess > Kv excess (peaks-both) FAIL
+TOTAL 3 of 6; round claim (H1 and H3): FAIL
