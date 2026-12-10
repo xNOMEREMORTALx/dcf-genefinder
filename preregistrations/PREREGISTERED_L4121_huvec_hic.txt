@@ -1,0 +1,30 @@
+DCF L4121 - PRE-REGISTRATION (frozen 9 December 2026, before the HUVEC files are scored)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. Manuscript 3, P1 lead 2 [HUVEC Hi-C]; also leads [Pore vs auxiliary] and [Kv vs non-Kv].
+
+QUESTION: HUVEC CTCF ChIA-PET showed no pore-forming K+ excess (L3877 era). Does HUVEC Hi-C show the tissue pattern
+(excess at CTCF-anchored loops, deficit across all loops), as T-cell Hi-C and neurons/glia/gut/muscle Hi-C did?
+
+DATA (identified by content; only headers and row counts looked at)
+  primary    ENCFF174NVV.bedpe.gz (intact Hi-C, juicer HiCCUPS), md5 249eb65e6129ec9de93c3feba82eeb2f, 106,239 loops
+  secondary  ENCFF108FUH.bedpe.gz (dilution Hi-C), md5 1ae3527555907377020ec1fddeb6f9de, 842 loops -> DESCRIPTIVE ONLY (too few)
+  references, both independent of H1/HFFc6 (so neither can import the H1/HFFc6 excess, the L3961 concern):
+    Rp  T-cell 36 h CTCF peaks ENCFF258BCQ (52,712 peaks)
+    Rc  T-cell 36 h CTCF ChIA-PET anchors, top 28,270 loops of ENCFF483FUL
+  genes GENCODE v49 basic.
+
+METHOD: dcf_anchor.py unchanged; ALL loops read (as L3909/L3953); a loop is "CTCF-anchored" if both anchors overlap the
+reference; TSS +-5 kb; 50 matched genes; pool excludes the 139 + Ca2+ auxiliary + glutamate receptors, as EXPLICIT NAME LISTS
+(genesets/, frozen here; lesson from L4117/GRINA). 10,000 sets, seed 4121. Runner tools_dev/dcf_huvec_L4121.sh.
+Gene sets: KPORE 79, Kaux 17, Kv 40, nonKv 39, ALL 139 (copied from the L3979 output).
+
+QC GATE: genes resolve as 79/17/40/39/139 (none missing); primary map >= 50,000 loops; each restriction keeps >= 2,000 loops. Else void.
+
+PREDICTIONS (primary map only)
+  H1 KPORE, peaks-both: excess, p_upper < 0.05
+  H2 KPORE, ChIA-PET-both: excess, p_upper < 0.05
+  H3 KPORE, all loops: deficit, p_lower < 0.05
+  H4 Kaux, peaks-both: no excess, p_upper >= 0.05
+  H5 KPORE excess > Kaux excess, peaks-both        [Pore vs auxiliary]
+  H6 nonKv excess > Kv excess, peaks-both          [Kv vs non-Kv]
+  Round claim "HUVEC Hi-C carries the tissue pattern": H1 and H3 both pass. Failures stand.
+Fixed reading: H1 pass + H2 fail repeats the T-cell "two references, two answers" split; H1 fail means HUVEC is a real exception.
