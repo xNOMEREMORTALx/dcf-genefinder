@@ -1,0 +1,4 @@
+DCF L4133-B tool output - NC_004572, 927303 bp
+RUN seed 4041 switches 425 matched 280 direction_right 0.9357 raw_found 79.15 corrected_found 84.92 raw_correct 90.93 corrected_correct 88.89 drift 9
+RUN seed 4042 switches 413 matched 270 direction_right 0.9481 raw_found 79.15 corrected_found 83.98 raw_correct 90.74 corrected_correct 88.28 drift 12
+END
