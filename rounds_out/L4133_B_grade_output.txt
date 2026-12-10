@@ -1,0 +1,12 @@
+PART B ONLY (part A awaits genomes; the A lines below are placeholders from an empty part A and are NOT grades)
+A1 code 4 at rates 0, 1e-4, 1e-3 (v2.35dev), 0/0 FAIL
+A2 at 5e-3: v2.35dev table-4 calls >= v2.34 and >= 5 of 9 (v2.34 0, v2.35 0) FAIL
+A3 byte-identical to v2.34 where the rule did not fire, 0/0 FAIL
+B1 L4133_B_tool_output_T1.txt direction right >= 0.90 (min over seeds 0.936) PASS
+B2 L4133_B_tool_output_T1.txt correction gain >= 3 points (mean +5.30) PASS
+B1 L4133_B_tool_output_T3.txt direction right >= 0.90 (min over seeds 0.976) PASS
+B2 L4133_B_tool_output_T3.txt correction gain >= 3 points (mean +5.40) PASS
+B1 L4133_B_tool_output_T2.txt direction right >= 0.90 (min over seeds 0.935) PASS
+B3 L4133_B_tool_output_T2.txt GC-rich: correction gain < 3 points (mean -6.61) PASS
+fired on: none
+TOTAL 6 of 9
