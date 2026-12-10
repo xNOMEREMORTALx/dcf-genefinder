@@ -1,0 +1,24 @@
+DCF L4125 - PRE-REGISTRATION (frozen 9 December 2026, before any genome is downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+
+CHANGE UNDER TEST: dev/dcf_genefinder_v2.34dev_codeguard.py. If read-through says table 11, the length ratio says table 4,
+the genome is > 0.5 Mb and GC > 0.45, keep table 11 (and bar table 4 in the GC-rich rescue). Reason: L4113 Bifidobacterium
+longum at 5 errors/kb was called table 4 (ratio 1.79-1.84). Known table-4 bacteria > 0.5 Mb are AT-rich.
+DEVELOPMENT (not graded): on the 30 L4113 runs, the guard fired only on the 3 B. longum 5e-3 runs (now code 11; correct
+83% vs 51-55%; found 57% vs 59-65%); the e=0 outputs of G1-G3 are byte-identical to v2.33, and no other run showed a disagreement.
+
+DATA (Gary downloads; identified by content: DEFINITION organism, length, GC, CDS count)
+  T1 Tropheryma whipplei Twist             NC_004572  (~0.93 Mb, ~46% GC: near the 0.45 edge)
+  T2 Bifidobacterium adolescentis ATCC 15703 NC_008618 (~2.09 Mb, ~59% GC)
+  C1 Mycoplasma capricolum ATCC 27343      NC_007633  (~1.0 Mb, ~25% GC; a true table-4 control)
+  All absent from seen_accessions.txt / seen_names.txt. A file whose organism does not match is void, not substituted.
+
+METHOD: tools_dev/dcf_longread_L4041.py unchanged, run twice per genome: with dcf_genefinder_mobile.py v2.33 and with the
+v2.34dev file. Rates 0, 1e-4, 1e-3, 5e-3; seeds 4041-4043. Grader tools_dev/dcf_grade_L4125.py (frozen here).
+
+PREDICTIONS
+  P1 T1 and T2: code 11 at every rate and seed (v2.34dev)
+  P2 C1: code 4 at rate 0 (v2.34dev)
+  P3 C1: code 4 at 1e-4 and 1e-3, all seeds (v2.34dev)
+  P4 every run where the guard did not fire: v2.34dev gene output byte-identical to v2.33
+  Promotion of v2.34 to the mobile file needs all four. Failures stand.

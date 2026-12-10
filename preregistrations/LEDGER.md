@@ -59,3 +59,6 @@
 | genesets/M3_nonKv.txt | `be38f2396a12ee89a833c3fae2ea7006c1d7fa385eddfb88cc9a8b72d035a2ce` |
 | genesets/M3_pool_exclude.regex | `c181cca34c753cbfc2499ebab81d90c84f5d0381ed5646de28d2f79a058c879f` |
 | genesets/M3_pool_exclude_extra.txt | `3434888caa058b80bc077919d625f87e5698b903cc7d7c2a29da3d19f3df5e19` |
+| preregistrations/PREREGISTERED_L4125_codeguard.txt | `426454ff20bfe59cc9ebf9c812290102120686c5c1b7c949b12beda91b91abd5` |
+| tools_dev/dcf_grade_L4125.py | `11cbf4f4424a3ad736cee16e7f103a72bed443e1e8e2e977bcd9c1a1ce78f24a` |
+| dev/dcf_genefinder_v2.34dev_codeguard.py | `99b6fe84d64b0eeecd2c6242735cdb1bdc656101918ee69ebac1f92dd8e89b33` |
