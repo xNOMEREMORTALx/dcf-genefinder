@@ -1,0 +1,9 @@
+DCF L4137 tool output - NC_005295, 1516355 bp, GC 0.275
+RUN e 0 seed 4041 raw_table 11 raw_found 93.08 raw_margin +0.042 raw_lo +0.022 pipe_table 11 pipe_found 93.82 pipe_margin +0.042 pipe_lo +0.020 guard_fired 0 corr_v235_table 11 corr_v235_found 93.82
+RUN e 0.001 seed 4041 raw_table 11 raw_found 83.44 raw_margin +0.024 raw_lo +0.004 pipe_table 11 pipe_found 89.31 pipe_margin +0.036 pipe_lo +0.018 guard_fired 0 corr_v235_table 11 corr_v235_found 89.31
+RUN e 0.001 seed 4042 raw_table 11 raw_found 82.81 raw_margin +0.035 raw_lo +0.015 pipe_table 11 pipe_found 89.73 pipe_margin +0.035 pipe_lo +0.016 guard_fired 0 corr_v235_table 11 corr_v235_found 89.73
+RUN e 0.001 seed 4043 raw_table 11 raw_found 80.82 raw_margin +0.020 raw_lo -0.002 pipe_table 11 pipe_found 88.99 pipe_margin +0.028 pipe_lo +0.007 guard_fired 0 corr_v235_table 11 corr_v235_found 88.99
+RUN e 0.005 seed 4041 raw_table 11 raw_found 43.08 raw_margin +0.027 raw_lo +0.007 pipe_table 11 pipe_found 62.89 pipe_margin +0.019 pipe_lo -0.002 guard_fired 0 corr_v235_table 11 corr_v235_found 62.89
+RUN e 0.005 seed 4042 raw_table 11 raw_found 42.56 raw_margin +0.013 raw_lo -0.010 pipe_table 11 pipe_found 63.00 pipe_margin +0.031 pipe_lo +0.010 guard_fired 0 corr_v235_table 11 corr_v235_found 63.00
+RUN e 0.005 seed 4043 raw_table 11 raw_found 42.03 raw_margin +0.004 raw_lo -0.016 pipe_table 11 pipe_found 62.47 pipe_margin +0.005 pipe_lo -0.016 guard_fired 0 corr_v235_table 11 corr_v235_found 62.47
+END
