@@ -1,0 +1,27 @@
+DCF L4137 - PRE-REGISTRATION (frozen 10 December 2026, before any genome is downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+
+PIPELINE UNDER TEST ("correct, then call"): (1) v2.35 --draft-correct on the draft; (2) the v2.35dev L4133 table-4 guard's auto
+code call and gene finding on the corrected genome. Harness tools_dev/dcf_cc_L4137.py (frozen); grader tools_dev/dcf_grade_L4137.py.
+DEVELOPMENT (not graded; data already scored in L4125/L4133 or development genomes):
+  - 12 heavily errored (5/kb) table-4 drafts (M. capricolum, M. synoviae, M. gallisepticum, M. pulmonis): raw table 11 in all,
+    found ~17-20%; after correction the TGA margin rose to +0.058..+0.097 and the pipeline called table 4 in 9/12, found 77-83%.
+  - 12 table-11 drafts at 5/kb (Borrelia, Coxiella, Tropheryma, Wolbachia): pipeline table 11 in all 12; found 68-83%
+    (raw ~40-45%). Correction alone (v2.35 on the corrected genome, no guard) still called table 11 for all 12 Mycoplasma drafts.
+
+DATA (Gary downloads; identified by content: DEFINITION must name the species; mismatch = void, not substituted)
+  table 4:  M1 Mycoplasma hominis ATCC 23114 NC_013511; M2 Mycoplasma arthritidis 158L3-1 NC_011025;
+            M3 Mycoplasma agalactiae PG2 NC_009497;    M4 Mycoplasma penetrans HF-2 NC_004432
+  table 11 (AT-rich controls): C1 Rickettsia conorii Malish 7 NC_003103; C2 Rickettsia typhi Wilmington NC_006142;
+            C3 Ehrlichia ruminantium Welgevonden NC_005295; C4 Orientia tsutsugamushi Boryong NC_009488
+  All absent from seen_accessions.txt and seen_names.txt (species level).
+METHOD: rates 0 (seed 4041), 1e-3 and 5e-3 (seeds 4041-4043); L4041 error model; found graded on original coordinates.
+
+PREDICTIONS (12)
+  Q1 Mycoplasma at 5e-3: pipeline table 4 in >= 8 of 12 runs
+  Q2 Mycoplasma at 0 and 1e-3: pipeline table 4 in all 16 runs
+  Q3 controls: pipeline table 11 in all 28 runs
+  Q4 Mycoplasma at 5e-3: mean genes-found gain (pipeline - raw) >= +30 points
+  Q5 (x4) each control at 5e-3: mean found gain >= +15 points
+  Q6 (x4) each control at 1e-3: mean found gain >= 0
+  Promotion of the pipeline as --draft-rerun (and of the L4133 guard inside it) needs Q1-Q3 and >= 10 of 12. Failures stand.
