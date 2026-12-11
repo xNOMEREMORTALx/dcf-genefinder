@@ -1,0 +1,13 @@
+Q1 Mycoplasma 5e-3: pipeline table 4 in >= 8 of 12 (5/12) FAIL
+Q2 Mycoplasma 0 and 1e-3: pipeline table 4 in all (16/16) PASS
+Q3 controls: pipeline table 11 in all runs (28/28) PASS
+Q4 Mycoplasma 5e-3: mean found gain >= +30 points (+22.09) FAIL
+Q5 L4137_tool_output_C1.txt 5e-3: found gain >= +15 (+15.16) PASS
+Q6 L4137_tool_output_C1.txt 1e-3: found gain >= 0 (+7.64) PASS
+Q5 L4137_tool_output_C2.txt 5e-3: found gain >= +15 (+22.09) PASS
+Q6 L4137_tool_output_C2.txt 1e-3: found gain >= 0 (+6.62) PASS
+Q5 L4137_tool_output_C3.txt 5e-3: found gain >= +15 (+20.23) PASS
+Q6 L4137_tool_output_C3.txt 1e-3: found gain >= 0 (+6.99) PASS
+Q5 L4137_tool_output_C4.txt 5e-3: found gain >= +15 (+11.42) FAIL
+Q6 L4137_tool_output_C4.txt 1e-3: found gain >= 0 (+6.27) PASS
+TOTAL 9 of 12
