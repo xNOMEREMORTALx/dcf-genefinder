@@ -1,0 +1,12 @@
+DCF L4041 tool output - NC_007294, 799476 bp
+RUN e 0 seed 4041 table 4 npred 689 found 92.89 correct 96.37 exact 86.53 errors 0 indels 0 indels_in_cds 0 fs_reported 11 fs_hits 0 fs_est 41 fs_lo 31 fs_hi 51
+RUN e 0.0001 seed 4041 table 4 npred 724 found 91.73 correct 96.55 exact 81.59 errors 62 indels 62 indels_in_cds 54 fs_reported 11 fs_hits 7 fs_est 28 fs_lo 19 fs_hi 37
+RUN e 0.0001 seed 4042 table 4 npred 713 found 92.45 correct 95.93 exact 81.82 errors 53 indels 53 indels_in_cds 50 fs_reported 11 fs_hits 5 fs_est 31 fs_lo 22 fs_hi 40
+RUN e 0.0001 seed 4043 table 4 npred 718 found 92.02 correct 96.66 exact 81.07 errors 58 indels 58 indels_in_cds 55 fs_reported 11 fs_hits 7 fs_est 20 fs_lo 12 fs_hi 28
+RUN e 0.001 seed 4041 table 4 npred 954 found 78.52 correct 95.60 exact 52.29 errors 631 indels 631 indels_in_cds 563 fs_reported 11 fs_hits 10 fs_est 8 fs_lo 3 fs_hi 13
+RUN e 0.001 seed 4042 table 4 npred 972 found 79.97 correct 95.78 exact 50.85 errors 605 indels 605 indels_in_cds 552 fs_reported 11 fs_hits 9 fs_est 2 fs_lo 0 fs_hi 5
+RUN e 0.001 seed 4043 table 4 npred 971 found 78.37 correct 95.37 exact 49.35 errors 621 indels 621 indels_in_cds 556 fs_reported 11 fs_hits 9 fs_est 5 fs_lo 1 fs_hi 9
+RUN e 0.005 seed 4041 table 11 npred 1114 found 19.16 correct 94.08 exact 9.29 errors 3093 indels 3093 indels_in_cds 2783 fs_reported 11 fs_hits 11 fs_est 15 fs_lo 0 fs_hi 31
+RUN e 0.005 seed 4042 table 11 npred 1127 found 19.74 correct 95.47 exact 10.45 errors 3040 indels 3040 indels_in_cds 2714 fs_reported 11 fs_hits 11 fs_est 0 fs_lo 0 fs_hi 0
+RUN e 0.005 seed 4043 table 11 npred 1108 found 19.16 correct 94.86 exact 12.75 errors 3095 indels 3095 indels_in_cds 2787 fs_reported 11 fs_hits 11 fs_est 8 fs_lo 0 fs_hi 22
+END
