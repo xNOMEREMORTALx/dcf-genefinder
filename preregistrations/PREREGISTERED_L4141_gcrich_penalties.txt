@@ -1,0 +1,14 @@
+DCF L4141 - PRE-REGISTRATION (frozen 12 December 2026, before any genome is downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+CHANGE UNDER TEST: for GC-rich genomes, --draft frame-switch penalties -10 (homopolymer) / -20 (other) instead of -6 / -16.
+DEVELOPMENT (not graded; B. longum, L4113 genome): precision 0.59 -> 0.75, recall 0.49 -> 0.39, native 411 -> 121 per Mb;
+correction effect on genes found -3.8 -> -0.4 points at 1 error/kb (dev/gcdev/NOTE.md).
+DATA (Gary downloads; identified by content, species must match, else void):
+  H1 Anaeromyxobacter dehalogenans 2CP-C NC_007760 (~5.0 Mb, ~75% GC)
+  H2 Chelativorans sp. (Mesorhizobium) BNC1 NC_008254 (~4.4 Mb, ~61% GC)
+  H3 Meiothermus ruber DSM 1279 NC_013946 (~3.1 Mb, ~63% GC)
+  absent from seen_accessions.txt / seen_names.txt.
+METHOD: tools_dev/dcf_gcrich_L4141.py (frozen) with dcf_genefinder_mobile.py v2.35 and tools_dev/dcf_vfs_core.py; 1 error/kb,
+seeds 4041-4043; truth within 30 nt; genes found graded on original coordinates. Grader tools_dev/dcf_grade_L4141.py.
+PREDICTIONS (per genome, 4 each, 12 total): G1 mean precision >= 0.70; G2 mean recall >= 0.25; G3 native switches <= 200 per Mb;
+G4 mean correction gain >= -1 point. Promotion (GC > 0.5 -> -10/-20 in the mobile file) needs >= 10 of 12 with G4 passing on all three.

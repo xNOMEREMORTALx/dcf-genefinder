@@ -74,3 +74,6 @@
 | tools_dev/dcf_cc_L4137.py | `b7a268f481968f7e378420ce3ba774fb01afc87ff1f71c0e5208c4b7d2095e96` |
 | tools_dev/dcf_grade_L4137.py | `d0590e038d3d09f35dfdadb35e94a53d6b7cace59e656805f5bbd6dada2c2aef` |
 | dcf_genefinder_mobile.py | `1fe02956e5e3e10dd21648029bf81f9164efd9a25cb8d9c27813d18aed739e92` |
+| preregistrations/PREREGISTERED_L4141_gcrich_penalties.txt | `f1762fa5f6de53603dc17ace60924f09ebc0d82c62cef1cab8fbc2cd88b2ed10` |
+| tools_dev/dcf_gcrich_L4141.py | `da98154a2328aeacddf3300f2cf93d5f3bcd09820b3f193823ee7b2e9e88709e` |
+| tools_dev/dcf_grade_L4141.py | `8000330378b56db6a3528a69516b9baa1911d063ab44ec9ee29d5b5ca9f43e8c` |
