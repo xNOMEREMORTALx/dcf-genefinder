@@ -1,0 +1,14 @@
+DCF L4149 - PRE-REGISTRATION (frozen 14 December 2026, before any long-read-only assembly of these isolates is received)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+DATA: Sanderson et al. 2024 (10.1099/mgen.0.001246; figshare 10.6084/m9.figshare.25472167.v1), 12 E. coli bloodstream isolates.
+  Truth references received 14 Dec: Unicycler hybrid assemblies polished with Polypolish (folder ecoli_unicycler_references),
+  md5 (first 12 hex): A_10.fasta 4acf30fbf5aa; A_48.fasta 1f1e8039a403; B1_2599.fasta 036eba1b28c4; B1_58.fasta 14036f4a1749; B2_131.fasta a7b6644e2119; B2_646.fasta 015dc76c9ce3; C_23.fasta c7fd98d23fce; D_362.fasta 02544cdea7cf; D_5150.fasta 283335a0bc63; E_8318.fasta c3b9c3c95a11; F_624.fasta 19beb9d398af; G_117.fasta dca0313c6911; 
+  To receive: the R10.4.1 long-read-only assemblies of the same isolates (any depth/basecaller variants present in the archive).
+METHOD: tools_dev/dcf_fa2gb_L4149.py (frozen) turns each reference's longest contig into a GenBank whose CDS are gene finder
+v2.35's own calls; then tools_dev/dcf_realont_L4145.py and tools_dev/dcf_grade_L4145.py, unchanged (frozen in L4145), are run on
+each (reference, assembly) pair matched by isolate name. So "genes found" here means: genes the finder calls on the error-free
+hybrid genome that it still calls on the long-read-only assembly (robustness to real errors, not accuracy).
+Smoke test (simulated, C_23, 62 planted indels): truth recovered exactly; asm_found 99.90; --draft precision 0.05; correction -1.9.
+PREDICTIONS: as L4145 (class A <= 10 indels/Mb: R1 within 1.0 point, R2 code 11, R3 --draft precision < 0.10, R4 correction
+costs <= 2 points; class B: R5 recall >= 0.20, R6 precision >= 0.30, R7 correction does not lower genes found, R2 code 11).
+If an archive holds several variants per isolate, all are run; each is graded. Failures stand.

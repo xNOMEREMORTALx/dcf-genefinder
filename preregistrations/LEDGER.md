@@ -80,3 +80,5 @@
 | preregistrations/PREREGISTERED_L4145_real_nanopore.txt | `ca3f8bf1e5323d5e672f5b1868a8cf4a766e367df5434ea2e6d5707e5a9e8aa4` |
 | tools_dev/dcf_realont_L4145.py | `6e9d9b121c914cf05962ebe173ae82c872b33cf38c06de7b9c82828a1689e7e3` |
 | tools_dev/dcf_grade_L4145.py | `31c22313089d4507f43197669fb008f405cd3aafb671c2dc4421a118eaae9f8f` |
+| preregistrations/PREREGISTERED_L4149_ecoli_isolates_real_nanopore.txt | `b2767ce5a52e162973dc89881f4b48393915322699e4384d2f9d49fb99fec42f` |
+| tools_dev/dcf_fa2gb_L4149.py | `7c1889c331bd1c7df81342b371b9326489307f377c5d74ac70651c41fecae4ae` |
