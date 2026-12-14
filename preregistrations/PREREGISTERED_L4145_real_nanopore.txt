@@ -1,0 +1,19 @@
+DCF L4145 - PRE-REGISTRATION (frozen 13 December 2026, before any assembly file is received)
+Author: Gary NOMEREMORTAL Mason. Not for medical use.
+QUESTION: how do gene finder v2.35 and its --draft / --draft-correct modes behave on REAL Oxford Nanopore R10.4.1 long-read-only
+assemblies (Sanderson et al. 2024, Microbial Genomics 10.1099/mgen.0.001246; figshare 10.6084/m9.figshare.25472167.v1)?
+REFERENCES (received 13 Dec, identified by content): E. coli CFT073 AE014075 (5,231,428 bp, 5,379 CDS); K. pneumoniae MGH 78578
+CP000647 (5,315,120 bp); S. aureus MRSA252 NC_002952 (2,902,619 bp). No strain previously seen (species-level names were seen).
+Caveat fixed in advance: the paper used Illumina-corrected references; NCBI versions can differ slightly, so some "truth" indels
+may be reference differences rather than assembly errors.
+ASSEMBLIES: every assembly Gary sends for these three strains from the figshare archive. An assembly is analysed if its longest
+contig aligns to the reference with coverage >= 0.95 (else void for that assembly). Files identified by content (alignment).
+METHOD: tools_dev/dcf_realont_L4145.py (frozen): mappy (minimap2 2.31, asm5, cs tag) aligns the longest contig (orientation and
+origin normalised); indels <= 3 bp are truth; reference CDS are lifted to assembly coordinates; v2.35 auto on reference and
+assembly; --draft and --draft-correct on the assembly; truth match within 30 nt. Smoke test on a simulated draft (Borrelia,
+731 indels): truth recovered exactly; results matched L4133 development. Grader tools_dev/dcf_grade_L4145.py (frozen).
+CLASSES: A = <= 10 indels per Mb (expected for most R10.4.1 assemblies at >= 40x); B = > 10 per Mb.
+PREDICTIONS per assembly - class A: R1 genes found within 1.0 point of the reference; R2 code 11 on both; R3 --draft precision
+< 0.10 (native switches dominate: the mode is not useful on modern assemblies); R4 --draft-correct costs <= 2 points.
+Class B: R5 --draft recall >= 0.20; R6 precision >= 0.30; R7 --draft-correct does not lower genes found; R2 code 11.
+Failures stand. No promotion depends on this round; it decides what the README says about real-data use.
