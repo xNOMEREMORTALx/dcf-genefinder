@@ -1,0 +1,6 @@
+DCF L4141 tool output - NC_013946, 3097457 bp, GC 0.634
+NATIVE per_Mb 109.8
+RUN seed 4041 switches 1703 precision 0.8203 recall 0.4982 raw_found 88.51 corrected_found 90.17
+RUN seed 4042 switches 1712 precision 0.7985 recall 0.5025 raw_found 88.67 corrected_found 88.80
+RUN seed 4043 switches 1696 precision 0.7936 recall 0.4817 raw_found 88.57 corrected_found 88.70
+END

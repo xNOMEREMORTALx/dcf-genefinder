@@ -1,0 +1,10 @@
+DCF L4141 tool output - NC_007760, 5013479 bp, GC 0.749
+NATIVE per_Mb 217.6
+/home/claude/dcf-genefinder/tools_dev/../dcf_genefinder_mobile.py:559: RuntimeWarning: Mean of empty slice
+  found=np.mean([cov[0 if s==1 else 1,a:b].mean()>=0.5 for a,b,s in ann])
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+RUN seed 4041 switches 3926 precision 0.6628 recall 0.5897 raw_found 82.17 corrected_found 75.97
+RUN seed 4042 switches 3818 precision 0.6556 recall 0.5752 raw_found 83.13 corrected_found 70.37
+RUN seed 4043 switches 3927 precision 0.6677 recall 0.5903 raw_found 82.90 corrected_found 75.10
+END
