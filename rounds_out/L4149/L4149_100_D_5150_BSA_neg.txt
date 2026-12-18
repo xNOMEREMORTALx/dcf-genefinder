@@ -1,0 +1,4 @@
+DCF L4145 tool output - ref D_5150 (5258227 bp) asm D_5150_BSA_neg.fasta contig contig_2 (5258232 bp, 6 contigs)
+ALIGN coverage 1.0000 identity 0.999993 indels 17 (extra 11, missing 6) per_Mb 3.23 subs 22
+RUN indels_per_Mb 3.23 ref_table 11 ref_found 100.00 asm_table 11 asm_found 100.00 asm_correct 49.99 switches 973 switches_per_Mb 185.0 precision 0.0072 recall 0.4118 direction_right 1.0000 corr_table 11 corr_found 96.64
+END

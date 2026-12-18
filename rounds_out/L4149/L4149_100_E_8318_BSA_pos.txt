@@ -1,0 +1,4 @@
+DCF L4145 tool output - ref E_8318 (4838664 bp) asm E_8318_BSA_pos.fasta contig contig_1 (4838304 bp, 15 contigs)
+ALIGN coverage 0.4406 identity 1.000000 indels 1 (extra 1, missing 0) per_Mb 0.21 subs 0
+RUN indels_per_Mb 0.21 ref_table 11 ref_found 100.00 asm_table 11 asm_found 74.35 asm_correct 21.87 switches 873 switches_per_Mb 180.4 precision 0.0000 recall 0.0000 direction_right 0.0000 corr_table 11 corr_found 73.61
+END

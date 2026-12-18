@@ -1,0 +1,4 @@
+DCF L4145 tool output - ref G_117 (5164489 bp) asm G_117_BSA_neg.fasta contig contig_2 (1982557 bp, 13 contigs)
+ALIGN coverage 0.2499 identity 0.999999 indels 0 (extra 0, missing 0) per_Mb 0.00 subs 1
+RUN indels_per_Mb 0.00 ref_table 11 ref_found 100.00 asm_table 11 asm_found 24.54 asm_correct 32.06 switches 360 switches_per_Mb 181.6 precision nan recall nan direction_right nan corr_table 11 corr_found 34.79
+END

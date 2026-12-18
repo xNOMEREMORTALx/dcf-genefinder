@@ -1,0 +1,4 @@
+DCF L4145 tool output - ref A_10 (5005319 bp) asm A_10_BSA_pos.fasta contig contig_1 (5005924 bp, 5 contigs)
+ALIGN coverage 1.0000 identity 0.999878 indels 4 (extra 4, missing 3) per_Mb 0.80 subs 2
+RUN indels_per_Mb 0.80 ref_table 11 ref_found 100.00 asm_table 11 asm_found 99.95 asm_correct 49.97 switches 904 switches_per_Mb 180.6 precision 0.0000 recall 0.0000 direction_right 0.0000 corr_table 11 corr_found 96.30
+END

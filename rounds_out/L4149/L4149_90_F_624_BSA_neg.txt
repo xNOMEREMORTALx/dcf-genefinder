@@ -1,0 +1,4 @@
+DCF L4145 tool output - ref F_624 (5122684 bp) asm F_624_BSA_neg.fasta contig contig_1 (4922412 bp, 7 contigs)
+ALIGN coverage 0.4876 identity 0.999999 indels 1 (extra 1, missing 0) per_Mb 0.20 subs 1
+RUN indels_per_Mb 0.20 ref_table 11 ref_found 100.00 asm_table 11 asm_found 73.09 asm_correct 26.20 switches 912 switches_per_Mb 185.3 precision 0.0011 recall 1.0000 direction_right 1.0000 corr_table 11 corr_found 72.08
+END
