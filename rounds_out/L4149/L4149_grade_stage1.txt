@@ -1,0 +1,114 @@
+== L4149_100_A_10_BSA_neg.txt VOID coverage 0.763
+== L4149_100_A_10_BSA_pos.txt indels/Mb 0.80 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.65) FAIL
+== L4149_100_A_48_BSA_neg.txt VOID coverage 0.015
+== L4149_100_A_48_BSA_pos.txt VOID coverage 0.015
+== L4149_100_B1_2599_BSA_neg.txt indels/Mb 1.70 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0083) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.66) PASS
+== L4149_100_B1_2599_BSA_pos.txt VOID coverage 0.875
+== L4149_100_B1_58_BSA_neg.txt indels/Mb 0.78 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-5.45) FAIL
+== L4149_100_B1_58_BSA_pos.txt VOID coverage 0.522
+== L4149_100_B2_131_BSA_neg.txt VOID coverage 0.014
+== L4149_100_B2_131_BSA_pos.txt VOID coverage 0.028
+== L4149_100_B2_646_BSA_neg.txt VOID
+== L4149_100_B2_646_BSA_pos.txt VOID
+== L4149_100_C_23_BSA_neg.txt indels/Mb 1.06 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.94) PASS
+== L4149_100_C_23_BSA_pos.txt indels/Mb 0.43 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.94) PASS
+== L4149_100_D_362_BSA_neg.txt indels/Mb 0.59 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.24) FAIL
+== L4149_100_D_362_BSA_pos.txt indels/Mb 0.39 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.24) FAIL
+== L4149_100_D_5150_BSA_neg.txt indels/Mb 3.23 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0072) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.36) FAIL
+== L4149_100_D_5150_BSA_pos.txt indels/Mb 1.52 class A
+R1 class A: genes found within 1.0 point of the reference (-0.09) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.40) FAIL
+== L4149_100_E_8318_BSA_neg.txt VOID coverage 0.559
+== L4149_100_E_8318_BSA_pos.txt VOID coverage 0.441
+== L4149_100_F_624_BSA_neg.txt VOID coverage 0.473
+== L4149_100_F_624_BSA_pos.txt VOID coverage 0.488
+== L4149_100_G_117_BSA_neg.txt VOID coverage 0.250
+== L4149_100_G_117_BSA_pos.txt VOID coverage 0.461
+== L4149_90_A_10_BSA_neg.txt VOID coverage 0.763
+== L4149_90_A_10_BSA_pos.txt indels/Mb 0.80 class A
+R1 class A: genes found within 1.0 point of the reference (-0.05) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.65) FAIL
+== L4149_90_A_48_BSA_neg.txt VOID coverage 0.015
+== L4149_90_A_48_BSA_pos.txt VOID coverage 0.015
+== L4149_90_B1_2599_BSA_neg.txt indels/Mb 2.76 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0119) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.71) PASS
+== L4149_90_B1_2599_BSA_pos.txt VOID coverage 0.875
+== L4149_90_B1_58_BSA_neg.txt VOID coverage 0.761
+== L4149_90_B1_58_BSA_pos.txt indels/Mb 0.20 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-5.50) FAIL
+== L4149_90_B2_131_BSA_neg.txt VOID coverage 0.014
+== L4149_90_B2_131_BSA_pos.txt VOID coverage 0.028
+== L4149_90_B2_646_BSA_neg.txt VOID
+== L4149_90_B2_646_BSA_pos.txt VOID
+== L4149_90_C_23_BSA_neg.txt indels/Mb 1.06 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.94) PASS
+== L4149_90_C_23_BSA_pos.txt indels/Mb 0.43 class A
+R1 class A: genes found within 1.0 point of the reference (+0.00) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0000) PASS
+R4 class A: --draft-correct costs <= 2 points (-1.94) PASS
+== L4149_90_D_362_BSA_neg.txt VOID coverage 0.893
+== L4149_90_D_362_BSA_pos.txt VOID coverage 0.884
+== L4149_90_D_5150_BSA_neg.txt indels/Mb 3.23 class A
+R1 class A: genes found within 1.0 point of the reference (-0.04) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0072) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.32) FAIL
+== L4149_90_D_5150_BSA_pos.txt indels/Mb 1.90 class A
+R1 class A: genes found within 1.0 point of the reference (-0.09) PASS
+R2 class A: code 11 on assembly and reference (11/11) PASS
+R3 class A: --draft precision < 0.10 (0.0010) PASS
+R4 class A: --draft-correct costs <= 2 points (-3.27) FAIL
+== L4149_90_E_8318_BSA_neg.txt VOID coverage 0.559
+== L4149_90_E_8318_BSA_pos.txt VOID coverage 0.441
+== L4149_90_F_624_BSA_neg.txt VOID coverage 0.488
+== L4149_90_F_624_BSA_pos.txt VOID coverage 0.473
+== L4149_90_G_117_BSA_neg.txt VOID coverage 0.250
+== L4149_90_G_117_BSA_pos.txt VOID coverage 0.461
+assemblies class A 16, class B 0
+TOTAL 54 of 64
