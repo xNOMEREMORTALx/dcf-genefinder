@@ -1,0 +1,9 @@
+DCF L4149 - EXECUTION NOTE (written 18 December 2026, before any long-read-only assembly was aligned or scored)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. This note adds no prediction and changes no rule of PREREGISTERED_L4149.
+ARCHIVE: figshare 10.6084/m9.figshare.25472167.v1, file assemblies.tar.gz (md5 a21857eac48fd238b4dcade578b12504, matched on arrival).
+REFERENCES: ecoli_unicycler_references/*.fasta - all 12 md5 prefixes match the frozen list in the pre-registration. Converted by the frozen dcf_fa2gb_L4149.py.
+ASSEMBLY SET (the "R10.4.1 long-read-only assemblies of the same isolates"): ecoli_flye_medaka/<depth>/<isolate>_BSA_<pos|neg>.fasta,
+  depths 20,30,40,50,60,70,80,90,100 x 12 isolates x 2 variants = 216 assemblies. Isolate matching is by name; the harness's coverage gate (>= 0.95 aligned) is the content check.
+  Not in scope (other species, hybrids or R9.4.1): flye_medaka/*, unicycler/*, trcycler_*.
+RUN: tools_dev/dcf_run_L4149.py (driver, no scoring logic) hands each pair unchanged to dcf_realont_L4145.py. Order: depth 100, 90, ..., 20. Raw output goes to rounds_out/L4149/ and is committed before grading.
+GRADING: tools_dev/dcf_grade_L4145.py, unchanged, over all outputs. If the run is cut short, only the completed pairs are graded and the report says how many of the 216 ran.

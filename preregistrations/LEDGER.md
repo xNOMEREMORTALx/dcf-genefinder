@@ -82,3 +82,5 @@
 | tools_dev/dcf_grade_L4145.py | `31c22313089d4507f43197669fb008f405cd3aafb671c2dc4421a118eaae9f8f` |
 | preregistrations/PREREGISTERED_L4149_ecoli_isolates_real_nanopore.txt | `b2767ce5a52e162973dc89881f4b48393915322699e4384d2f9d49fb99fec42f` |
 | tools_dev/dcf_fa2gb_L4149.py | `7c1889c331bd1c7df81342b371b9326489307f377c5d74ac70651c41fecae4ae` |
+| tools_dev/dcf_run_L4149.py | `8bc531394addbe5ba5f56ea2a5350b75d9a391367fc6e10002faa204b72a939e` |
+| preregistrations/L4149_execution_note.txt | `f180dadbbe43effce393c9e9de33513c0c4878dcc1cb4d0551f4985d5d28bf35` |
