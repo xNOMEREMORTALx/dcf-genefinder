@@ -1,0 +1,7 @@
+
+AMENDMENT a - PARSER ONLY, 25 December 2026. The frozen grader takes THREE output files (OUT1 OUT2 OUT3), one per
+genome; I ran the harness with a single concatenated output, so the grader pooled all nine RUN lines and read only
+H1's NATIVE line, scoring 4 predictions instead of the pre-registered 12. The original concatenated file is kept as
+rounds_out/L4141_tool_output.txt and is unchanged. The split files rounds_out/L4141_tool_output_H{1,2,3}.txt contain
+exactly the same lines, divided at the === Hn === markers. NO NUMBER IS ALTERED. This is the parser-only fix the
+protocol permits; the pooled 2-of-4 reading is superseded by the per-genome 12-prediction grade below.

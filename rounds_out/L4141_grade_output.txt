@@ -1,16 +1,6 @@
-== L4141_tool_output_H1.txt
-G1 precision >= 0.70 (0.662) FAIL
-G2 recall >= 0.25 (0.585) PASS
+== L4141_tool_output.txt
+G1 precision >= 0.70 (0.741) PASS
+G2 recall >= 0.25 (0.470) PASS
 G3 native switches <= 200 per Mb (217.6) FAIL
-G4 correction gain >= -1 point (-8.92) FAIL
-== L4141_tool_output_H2.txt
-G1 precision >= 0.70 (0.756) PASS
-G2 recall >= 0.25 (0.332) PASS
-G3 native switches <= 200 per Mb (89.7) PASS
-G4 correction gain >= -1 point (-1.84) FAIL
-== L4141_tool_output_H3.txt
-G1 precision >= 0.70 (0.804) PASS
-G2 recall >= 0.25 (0.494) PASS
-G3 native switches <= 200 per Mb (109.8) PASS
-G4 correction gain >= -1 point (+0.64) PASS
-TOTAL 8 of 12
+G4 correction gain >= -1 point (-3.37) FAIL
+TOTAL 2 of 4
