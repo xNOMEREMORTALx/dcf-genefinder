@@ -210,3 +210,6 @@ Streptococcus suis P1/7
 Staphylococcus haemolyticus
 Exiguobacterium sibiricum/artemiae 255-15
 Listeria welshimeri
+Anaeromyxobacter dehalogenans
+Chelativorans sp.
+Meiothermus ruber
