@@ -1,0 +1,4 @@
+# predicted genes whose exact sequence occurs >= 3 times (possible insertion elements / mobile DNA): start end strand copies
+688108	688293	+	3
+1862326	1862511	-	3
+1011229	1011414	-	3

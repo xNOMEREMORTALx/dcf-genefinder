@@ -1,0 +1,6 @@
+# candidate genomic islands / prophages (threshold z<-1.0): start end n_genes mean_z (label-free, from per-gene fit)
+162770	165741	6	-1.13
+626143	631276	8	-1.17
+1294117	1302476	8	-1.23
+1889642	1897584	10	-1.34
+2053881	2067542	7	-1.29
