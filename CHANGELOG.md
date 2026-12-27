@@ -70,3 +70,8 @@
   cannot be claimed as mechanism. Also: the documented 105-491 per Mb is wrong at **both** ends - observed range
   across 19 genomes is ~59-841 (Ehrlichia 58.8, Cellulomonas 840.8). Third genus rename caught by content check
   (Methylobacterium -> Methylorubrum). Nine unseen genomes added; three dropped, not swapped.
+- **L4297 (0 of 4, failure stands)**: two-band test of E82/E83 never ran. 8 of 28 esearch calls failed and 6
+  records were unusable, leaving bands of 6 and 8 against the n >= 10 floor set by the E84 rule one hour
+  earlier, so all four predictions failed unscored. **The gate fired on the first round that used it.** No
+  correlation from the 14 survivors is reported, not even as development. Re-run as L4301 with a retrying
+  fetcher and 20 organisms per band; P1-P4 and all thresholds copied verbatim and not retuned.
