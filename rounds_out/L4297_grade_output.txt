@@ -1,0 +1,29 @@
+P1: within the GC-rich band, Delta_median no longer orders the rate: rho = n/a (band n=6 < 10, not scored), need |rho| < 0.4  [decides E79] -> FAIL
+P2: the GC-rich band is narrow enough that GC itself no longer orders the rate: rho = n/a, need |rho| < 0.5 -> FAIL
+P3: within the AT-rich band, phase S is unstable: rho = n/a (band n=8 < 10, not scored), need |rho| < 0.5  [tests E83] -> FAIL
+P4: the rate still varies within the GC-rich band: max/min = n/a, need >= 3.0  [is anything left to explain?] -> FAIL
+TOTAL 0 of 4
+
+band sizes: GC-rich 6, AT-rich 8, total 14
+GC-rich band also: rho(phase S, rate) = n/a
+AT-rich band also: rho(GC, rate) = n/a
+
+  GC-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Microbacterium testaceum strain D1  0.697   105.4     17.75    0.2281
+  Leifsonia xyli strain SE134 chromo  0.702   115.2     23.63    0.2273
+  Janibacter indicus strain TT2 chro  0.710   119.1     20.67    0.3547
+  Curtobacterium flaccumfaciens stra  0.711   122.7     23.87    0.3076
+  Nocardiopsis dassonvillei strain H  0.726   122.9     12.51    0.3307
+  Clavibacter michiganensis subsp. m  0.727   139.4     25.53    0.2255
+
+  AT-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Riemerella anatipestifer strain 20  0.350    32.9      0.97    0.2634
+  Anaerostipes hadrus strain MSK.13.  0.370    35.9      1.60    0.2835
+  Histophilus somni strain 23-038383  0.374    38.9      1.29    0.1892
+  Ornithobacterium rhinotracheale st  0.375    29.7      1.55    0.1793
+  Dorea formicigenerans strain JCM 3  0.408    34.7      1.70    0.1326
+  Avibacterium paragallinarum strain  0.410    29.6      2.61    0.1882
+  Mannheimia haemolytica strain 3859  0.410    29.8      1.73    0.2110
+  Actinobacillus pleuropneumoniae st  0.413    29.3      1.85    0.1223

@@ -232,3 +232,17 @@ Acidithiobacillus ferrooxidans
 Methylorubrum extorquens
 Tsukamurella paurometabola
 Cellulomonas fimi
+Leifsonia xyli
+Clavibacter michiganensis
+Curtobacterium flaccumfaciens
+Microbacterium testaceum
+Janibacter indicus
+Nocardiopsis dassonvillei
+Mannheimia haemolytica
+Actinobacillus pleuropneumoniae
+Histophilus somni
+Avibacterium paragallinarum
+Riemerella anatipestifer
+Ornithobacterium rhinotracheale
+Anaerostipes hadrus
+Dorea formicigenerans

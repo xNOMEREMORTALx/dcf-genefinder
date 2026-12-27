@@ -109,3 +109,8 @@
 | tools_dev/dcf_grade_L4297.py | `8ce91e95748c4eea2a383e9e3d8b50377746c08b084229946d3460cc5d44ff35` |
 
 **L4297 preflight (E71/E84): cleared before hashing.** First round gated by the new sample-size rule; P2 is declared in advance as a validity check whose failure makes P1 uninterpretable.
+| preregistrations/PREREGISTERED_L4301_bands.txt | `33e5b534efc3df592090cadca312882ee3def6c6cff2785c3b598db804d9671f` |
+| tools_dev/dcf_bands_L4301.py | `d33badcc13d207a3cf84a104e443c851da15f0c410653575a41cd716a28a764a` |
+| tools_dev/dcf_grade_L4301.py | `4808fe6e36075d880581766368de01eb76193700caa9d93c87da5418cecc68ac` |
+
+**L4301 pre-registration (E82/E83 re-run).** L4297 scored 0 of 4 because its own E84 gate fired: transient esearch failures left both bands under the sample-size floor. Fixes are confined to the fetcher (retry with backoff, 20 organisms per band); P1-P4 and their thresholds are copied verbatim from L4297 and were not retuned. L4297's failure stands.
