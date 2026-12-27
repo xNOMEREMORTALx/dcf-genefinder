@@ -1,0 +1,16 @@
+U1: Delta_median stays uncorrelated with the per-run rate: rho = +0.517, need |rho| < 0.4  [grades the E79 refutation] -> FAIL
+U2: phase S predicts the rate: rho = +0.650, need > 0.7 -> FAIL
+U3: GC predicts the rate: rho = +0.917, need > 0.7 -> PASS
+U4: discordant pairs where S and GC disagree: rate follows S in 2, GC in 7 -> FAIL
+TOTAL 1 of 4
+
+  organism                               GC       S   sw/1000  d_median    recoup
+  Rickettsia prowazekii strain Naple  0.290    45.7      1.46    0.2274     26.39
+  Ehrlichia chaffeensis str. Heartla  0.301    43.7      0.98    0.2456     24.43
+  Wolbachia pipientis strain WMelANU  0.352    30.3      1.66    0.1900     31.58
+  Anaplasma phagocytophilum strain S  0.417    31.6      1.43    0.2518     23.83
+  Xylella fastidiosa subsp. multiple  0.522    32.6      6.27    0.2391     25.09
+  Acidithiobacillus ferrooxidans str  0.585    41.9      8.21    0.2278     26.34
+  Methylorubrum extorquens strain FT  0.683    86.7     15.45    0.3247     18.48
+  Tsukamurella paurometabola strain   0.711   110.5     21.88    0.2678      22.4
+  Cellulomonas fimi strain Clb-11 ch  0.744   132.5     22.16    0.2824     21.25

@@ -223,3 +223,12 @@ Bifidobacterium longum
 Paenarthrobacter aurescens
 Kocuria rhizophila
 Saccharopolyspora erythraea
+Rickettsia prowazekii
+Wolbachia pipientis
+Ehrlichia chaffeensis
+Anaplasma phagocytophilum
+Xylella fastidiosa
+Acidithiobacillus ferrooxidans
+Methylorubrum extorquens
+Tsukamurella paurometabola
+Cellulomonas fimi

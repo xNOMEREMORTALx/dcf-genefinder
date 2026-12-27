@@ -62,3 +62,11 @@
   strength RISES with GC (27.1 to 117.0), so the "weaker coding signal" premise is wrong and no penalty change
   is proposed. Also found: the documented 105-491 per Mb understates the GC-rich case by ~50% (two genomes above
   700). Seven unseen genomes added; Arthrobacter -> Paenarthrobacter rename caught by content check.
+- **L4293 (1 of 4)**: **E80 closed - GC is the variable and phase strength S is its proxy.** rho(GC, per-run
+  rate) = +0.917 against rho(S, rate) = +0.650, and over pairs where S and GC rank oppositely the rate follows
+  GC 7 times to S's 2. S is scrambled below GC 0.5 (all four AT-rich genomes are reduced intracellular ones).
+  **E78's GC hinge stands.** **U1 failed and E79 is reopened**: Delta_median went from rho = +0.000 in
+  development (n=7) to **+0.517** here (n=9) - pre-registering my own negative is what caught it. Delta still
+  cannot be claimed as mechanism. Also: the documented 105-491 per Mb is wrong at **both** ends - observed range
+  across 19 genomes is ~59-841 (Ehrlichia 58.8, Cellulomonas 840.8). Third genus rename caught by content check
+  (Methylobacterium -> Methylorubrum). Nine unseen genomes added; three dropped, not swapped.
