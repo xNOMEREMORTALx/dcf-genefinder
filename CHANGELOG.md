@@ -41,3 +41,11 @@
 - v2.33 release candidate (dev/dcf_genefinder_v2.33dev_smallfs.py): frameshift scan from 100 kb (L4073: calibrated, 6/6 precise, ~4% recall on a 154 kb genome).
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
+
+## L4281 (26 December 2026)
+- **L4281 (3 of 3)**: measured the `--draft` frame-switch false-positive floor on composition-matched synthetic
+  sequence containing zero inserted switches. Floor is **0-2.3 per Mb** across GC 0.30-0.70, against the
+  **105-491 per Mb** the v2.35 notes report for clean real genomes - a 50-200x gap. **Composition accounts for
+  ~1% of the reported native-switch rate, so the "GC-rich model noise" attribution is wrong**, and a GC-indexed
+  threshold for the L4141 successor is ruled out. Floor is a lower bound (synthetic phase S 3.6-8.6 vs 16-111).
+  No genome downloaded; no accession consumed.

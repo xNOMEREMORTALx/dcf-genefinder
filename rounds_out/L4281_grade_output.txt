@@ -1,0 +1,4 @@
+N1: means per Mb by GC: {'0.3': 0.0, '0.4': 1.3333333333333333, '0.5': 0.0, '0.6': 0.6666666666666666, '0.7': 2.3333333333333335} -> PASS
+N2: GC 0.70 mean 2.3333333333333335 vs GC 0.30 mean 0.0 -> PASS
+N3: GC levels at or above 105 per Mb: none -> PASS
+TOTAL 3 of 3
