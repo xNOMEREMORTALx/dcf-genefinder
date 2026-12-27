@@ -1,0 +1,37 @@
+DCF L4285 - Lead E73: are the 105-491 "native" --draft switches gene-junction artifacts, and can they be
+masked using the finder's OWN predicted boundaries?
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE any of the three genomes was downloaded.
+
+WHY. L4281 showed the composition floor is 0-2.3 switches per Mb against the 105-491 per Mb the v2.35 notes
+ report for clean genomes. Composition therefore explains about 1%. L4281's lead E73 asked where the rest come
+ from. If they sit at gene junctions, the fix is a MASK, not a threshold - and the L4141 successor changes shape.
+
+DEVELOPMENT ALREADY SEEN, declared in full. E. coli K-12 MG1655 (NC_000913.3, 4,641,652 bp, GC 0.5079, 4,318
+ CDS) is in seen_accessions.txt AND seen_names.txt, so it is development and IS NOT GRADED and does not enter
+ the running record. On it: 4,002 genes predicted, 745 switches, 160.5 per Mb; 42.3% of switches within 25 bp of
+ an annotated CDS boundary against 8.4% of random positions (5.04x); median distance 40 bp against 231 bp.
+ Those numbers are why the thresholds below are set where they are. They are NOT evidence for anything.
+
+GENOMES TO BE GRADED - three unseen genera, chosen from seen_names.txt before download, spanning GC:
+   Borrelia burgdorferi (~28% GC), Coxiella burnetii (~42% GC), Thermobifida fusca (~67% GC).
+ Each is downloaded into its own fresh untrusted directory, read only with python3 -I, and IDENTIFIED BY
+ CONTENT (LOCUS, DEFINITION, length, GC, CDS count, md5), never by file name. Genus absence from seen_names.txt
+ is re-verified on arrival from the DEFINITION line. If any arrives as a seen genus it is dropped, not swapped.
+
+PREDICTIONS - all four must hold on ALL THREE genomes, not on average.
+ W1 SWITCHES CONCENTRATE AT ANNOTATED BOUNDARIES. Enrichment within 25 bp > 2.0x in each genome.
+    PASS iff all three. I rate this 80%. E. coli gave 5.04x but it is gene-dense and exceptionally annotated;
+    Borrelia is gene-sparse and the enrichment could collapse there.
+ W2 MEDIAN DISTANCE IS SHORTER for switches than for random positions, in each genome. PASS iff all three. 85%.
+ W3 THE EFFECT IS LARGE ENOUGH TO MATTER: at least 25% of switches lie within 25 bp of an annotated boundary,
+    in each genome. PASS iff all three. 70%. This is the one that decides whether a mask is worth building.
+ W4 IT WORKS WITHOUT ANNOTATION. Same enrichment > 2.0x when distance is measured to the finder's OWN PREDICTED
+    gene boundaries from pred.gff3, with no annotation used at all, in each genome. PASS iff all three. 65%.
+    W4 IS THE DECIDING PREDICTION. In real use there is no annotation. If W1-W3 pass and W4 FAILS, the effect is
+    real but NOT implementable, and I will report it as such rather than proposing a mask.
+
+CONSEQUENCE, written down now. If W1-W4 pass, the L4141 successor should be a junction mask on predicted
+ boundaries, not a GC-indexed threshold, and the "GC-rich model noise" wording in the v2.35 --draft note is
+ wrong and should be corrected. If W4 alone fails, no mask is proposed.
+NOT FOR MEDICAL USE. No genome file is committed. Accessions used are added to seen_accessions.txt afterwards.
+HARNESS dcf_junction_L4285.py; GRADER dcf_grade_L4285.py. Raw output committed before grading. Failures stand.

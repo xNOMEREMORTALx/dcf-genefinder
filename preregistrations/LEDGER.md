@@ -88,3 +88,8 @@
 | tools_dev/dcf_nullfloor_L4281.py | `4f250acf406f2fcbdef20f752798151b0e67dfba61513b55bff662dccac410f6` |
 | tools_dev/gen_null.py | `6aba5405c73d9353ee0efb674d932b5d69374f6a500b431b74c175b9e949c3ff` |
 | tools_dev/dcf_grade_L4281.py | `d3c82418ccdc164efbd5d66d5bd73ccdf9d8c84150aaab3a13f647e0fa530469` |
+| preregistrations/PREREGISTERED_L4285_junction.txt | `5582050f026f952bba98bccc800131639ff9b088ce7d76d2adf8a3c3baf8011a` |
+| tools_dev/dcf_junction_L4285.py | `3c8858101220640df05b58758ea93ab74793d317255c1759be15afa390c0c385` |
+| tools_dev/dcf_grade_L4285.py | `0f854cff06bf34da019b9cfd2e91381bc2e76e24a3c1d6c7ea6bf79e5e5d0e73` |
+
+**L4285 preflight (lead E71).** Harness, grader and pre-registration were passed through `dcf-math/tools/dcf_preflight.py` before hashing; it cleared all three. This is the first round to use the guard added after L4273 and L4277 were both lost to mechanical faults.
