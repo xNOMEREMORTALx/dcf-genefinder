@@ -213,3 +213,6 @@ Listeria welshimeri
 Anaeromyxobacter dehalogenans
 Chelativorans sp.
 Meiothermus ruber
+Borreliella burgdorferi
+Coxiella burnetii
+Thermobifida fusca

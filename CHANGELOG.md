@@ -49,3 +49,9 @@
   ~1% of the reported native-switch rate, so the "GC-rich model noise" attribution is wrong**, and a GC-indexed
   threshold for the L4141 successor is ruled out. Floor is a lower bound (synthetic phase S 3.6-8.6 vs 16-111).
   No genome downloaded; no accession consumed.
+- **L4285 (3 of 4)**: `--draft` switches concentrate at gene junctions below ~GC 0.5 (7.53x at GC 0.286, 6.31x at
+  0.427) and the effect is **stronger on the finder's own predicted boundaries than on annotation** (11.21x),
+  so a mask is implementable; a +-25 bp mask covers ~7% of the genome and captures up to 81.5% of switches.
+  **W3 failed at GC 0.675**: enrichment 2.40x, median distance 218 vs 227 bp, while the rate rises to 421/Mb -
+  a second, larger, spatially unstructured population that is the L4141 GC-rich failure and that the mask will
+  not fix. Three unseen genomes added to the seen lists. First round cleared by dcf_preflight.py.

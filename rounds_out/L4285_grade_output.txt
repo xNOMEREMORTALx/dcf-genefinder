@@ -1,0 +1,8 @@
+W1: enrichment at 25 bp > 2.0 (annotated boundaries) -> PASS
+W2: median switch distance < median random -> PASS
+W3: at least 25% of switches within 25 bp -> FAIL  (failed on: ['NC_007333.1'])
+W4: enrichment at 25 bp > 2.0 on PREDICTED boundaries -> PASS
+TOTAL 3 of 4
+  NC_001318.1                  GC 0.286    157 sw   172.4/Mb  enrich(ann) 7.529  enrich(pred) 11.214  median 25 vs 263  masked 0.070
+  NC_002971.4                  GC 0.427    256 sw   128.3/Mb  enrich(ann) 6.305  enrich(pred) 7.468   median 29 vs 257  masked 0.075
+  NC_007333.1                  GC 0.675   1534 sw   421.2/Mb  enrich(ann) 2.4    enrich(pred) 2.514   median 218 vs 227  masked 0.077
