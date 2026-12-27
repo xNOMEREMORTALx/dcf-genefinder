@@ -1,0 +1,197 @@
+{
+ "bp_each": 400000,
+ "rows": [
+  {
+   "gc_target": 0.3,
+   "gc_real": 0.3113,
+   "seed": 1,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 399,
+   "phase_S": 8.3
+  },
+  {
+   "gc_target": 0.3,
+   "gc_real": 0.3103,
+   "seed": 2,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 395,
+   "phase_S": 8.6
+  },
+  {
+   "gc_target": 0.3,
+   "gc_real": 0.3119,
+   "seed": 3,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 391,
+   "phase_S": 8.4
+  },
+  {
+   "gc_target": 0.4,
+   "gc_real": 0.4117,
+   "seed": 1,
+   "bp": 400000,
+   "switches": 1,
+   "per_Mb": 2.0,
+   "genes": 416,
+   "phase_S": 6.8
+  },
+  {
+   "gc_target": 0.4,
+   "gc_real": 0.4112,
+   "seed": 2,
+   "bp": 400000,
+   "switches": 1,
+   "per_Mb": 2.0,
+   "genes": 408,
+   "phase_S": 6.6
+  },
+  {
+   "gc_target": 0.4,
+   "gc_real": 0.4109,
+   "seed": 3,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 414,
+   "phase_S": 6.1
+  },
+  {
+   "gc_target": 0.5,
+   "gc_real": 0.5108,
+   "seed": 1,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 485,
+   "phase_S": 4.9
+  },
+  {
+   "gc_target": 0.5,
+   "gc_real": 0.51,
+   "seed": 2,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 499,
+   "phase_S": 5.0
+  },
+  {
+   "gc_target": 0.5,
+   "gc_real": 0.5114,
+   "seed": 3,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 486,
+   "phase_S": 5.2
+  },
+  {
+   "gc_target": 0.6,
+   "gc_real": 0.6078,
+   "seed": 1,
+   "bp": 400000,
+   "switches": 1,
+   "per_Mb": 2.0,
+   "genes": 810,
+   "phase_S": 4.1
+  },
+  {
+   "gc_target": 0.6,
+   "gc_real": 0.6089,
+   "seed": 2,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 794,
+   "phase_S": 4.5
+  },
+  {
+   "gc_target": 0.6,
+   "gc_real": 0.6085,
+   "seed": 3,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 852,
+   "phase_S": 4.6
+  },
+  {
+   "gc_target": 0.7,
+   "gc_real": 0.7056,
+   "seed": 1,
+   "bp": 400000,
+   "switches": 1,
+   "per_Mb": 2.0,
+   "genes": 825,
+   "phase_S": 3.7
+  },
+  {
+   "gc_target": 0.7,
+   "gc_real": 0.7058,
+   "seed": 2,
+   "bp": 400000,
+   "switches": 0,
+   "per_Mb": 0.0,
+   "genes": 853,
+   "phase_S": 3.6
+  },
+  {
+   "gc_target": 0.7,
+   "gc_real": 0.7053,
+   "seed": 3,
+   "bp": 400000,
+   "switches": 2,
+   "per_Mb": 5.0,
+   "genes": 897,
+   "phase_S": 3.9
+  }
+ ],
+ "by_gc": {
+  "0.3": {
+   "mean_per_Mb": 0.0,
+   "values": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "0.4": {
+   "mean_per_Mb": 1.3333333333333333,
+   "values": [
+    2.0,
+    2.0,
+    0.0
+   ]
+  },
+  "0.5": {
+   "mean_per_Mb": 0.0,
+   "values": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "0.6": {
+   "mean_per_Mb": 0.6666666666666666,
+   "values": [
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  "0.7": {
+   "mean_per_Mb": 2.3333333333333335,
+   "values": [
+    2.0,
+    0.0,
+    5.0
+   ]
+  }
+ }
+}
