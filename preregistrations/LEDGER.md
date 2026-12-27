@@ -98,3 +98,9 @@
 | tools_dev/dcf_grade_L4289.py | `60d634caffbfbf6c89faac617dc141f21424262313325bff802797ca39d73670` |
 
 **L4289 preflight (E71): cleared before hashing.**
+| preregistrations/PREREGISTERED_L4293_sdelta.txt | `71a414b65a2e032467a6c4d1b88eb5e3e6a4bcc7e991a0e1994e2174f76dccd8` |
+| tools_dev/dcf_sdelta_L4293.py | `5abd12426efce68ea6380aeb7f28a74d1d30fdaabfa57ac915db2feb523bc035` |
+| tools_dev/dcf_grade_L4293.py | `e964a3c813dbc965d71cf7c84ff32d6137a708266f983dcacf48152fa486765f` |
+| tools_dev/delta.py | `c2a6b8112e2975ebd40cb24428f4f6c5fd999aab50ed1ec5a6b17d15499022e5` |
+
+**L4293 preflight (E71): cleared before hashing.** U1 pre-registers the refutation of my own E79 mechanism, so the negative is graded rather than left as a development observation.

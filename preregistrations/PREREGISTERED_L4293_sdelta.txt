@@ -1,0 +1,48 @@
+DCF L4293 - Leads E79 (bury or keep) and E80 (is it S or is it GC?)
+Gary NOMEREMORTAL Mason - frozen 2026-12-27 BEFORE any of these genomes was fetched.
+
+WHY. L4289 left two things unresolved. First, my proposed mechanism for the GC-rich switch excess: a frame
+ switch pays a fixed -6 at a homopolymer and recoups it at the per-base gap between the best and second-best
+ frame score, so a larger gap means a shorter recoup and cheaper switches. Second, phase strength S and GC gave
+ IDENTICAL Spearman correlations of +0.964 with the per-run rate, so the round could not tell them apart.
+
+DEVELOPMENT ALREADY SEEN, declared in full. All seven L4289 genomes are now in the seen lists, so this is
+ development and IS NOT GRADED. I instrumented the finder's own scoring and measured the gap directly:
+   Spearman(Delta_median, per-run rate) = +0.000   <- EXACTLY zero
+   Spearman(recoup length, per-run rate) = +0.000   (a monotone function of Delta_median)
+   Spearman(Delta_mean,  per-run rate) = +0.464
+   Spearman(Delta_p75,   per-run rate) = +0.714
+   Spearman(phase S,     per-run rate) = +0.964
+   Spearman(GC,          per-run rate) = +0.964
+ So the quantity my mechanism actually names is uncorrelated with the outcome. I am NOT pre-registering that
+ mechanism, because development gives me no reason to expect it to hold. I am instead pre-registering its
+ REFUTATION as U1, so the negative result is graded rather than left as an untested observation.
+
+GENOMES: twelve unseen genera fetched BY ORGANISM NAME via esearch, chosen before any fetch and spanning GC
+ roughly 0.29-0.74 - Rickettsia prowazekii, Wolbachia pipientis, Ehrlichia chaffeensis, Anaplasma
+ phagocytophilum, Xylella fastidiosa, Acidithiobacillus ferrooxidans, Thiobacillus denitrificans,
+ Methylobacterium extorquens, Tsukamurella paurometabola, Frankia alni, Cellulomonas fimi, Blastococcus
+ saxobsidens. Accepted only on CONTENT checks (LOCUS, DEFINITION, >=400 kb, >=300 CDS) plus a genus re-check
+ against seen_names.txt read from the DEFINITION line. A genus that turns out to be seen is DROPPED, NOT
+ SWAPPED. Two genus renames have already been caught this way (Borrelia->Borreliella, Arthrobacter->
+ Paenarthrobacter), so the check is load-bearing.
+QUALITY GATES: fewer than 8 surviving genomes, or a GC span below 0.35, VOIDS the round.
+
+PREDICTIONS.
+ U1 E79 IS REFUTED. |Spearman(Delta_median, per-run rate)| < 0.4 on the new set. PASS iff so. I rate this 80%.
+    A pass BURIES the recoup-length mechanism on graded data. A FAIL would mean the development zero was a
+    seven-genome accident and E79 must be reopened - which is exactly why it is worth grading.
+ U2 PHASE S PREDICTS THE RATE: Spearman > 0.7. PASS iff so. 80%.
+ U3 GC PREDICTS THE RATE: Spearman > 0.7. PASS iff so. 80%. U2 and U3 are both expected to pass; they are
+    recorded separately so that U4 can be read against them.
+ U4 THE DISCRIMINATOR. Over all genome pairs where S and GC rank in OPPOSITE directions, the per-run rate
+    follows S strictly more often than it follows GC. PASS iff so. I rate this 50% - genuinely open. In L4289
+    there were two such pairs and they split one-one. If U4 passes, S is the variable and GC is its proxy, and
+    E78's premise that the hinge is a GC hinge is retired. If U4 fails, GC is the variable and S is ITS proxy,
+    and the hinge stays where E78 put it. EITHER WAY ONE OF TWO STANDING LEADS IS RETIRED, which is why this
+    round is worth running even though U2 and U3 are near-certain.
+
+CONSEQUENCE, written now. No change to the -6/-16 penalty is proposed in this round whatever the outcome; U1
+ only decides whether the recoup-length route stays open at all. Naming the mechanism needs its own round.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving accessions are added to the seen lists afterwards.
+HARNESS dcf_sdelta_L4293.py; GRADER dcf_grade_L4293.py. Raw output committed before grading. Failures stand.
