@@ -1,0 +1,34 @@
+DCF L4281 - gene-finder integration: what does --draft report on sequence with NO frame switches in it?
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE the graded runs.
+
+WHY. dcf_genefinder_mobile.py v2.35 states in its own notes (L4129): "native switches 105-491 per Mb in clean
+ genomes (gene junctions, GC-rich model noise)". That number has never been calibrated against a null. The open
+ lead from L4141 is "threshold not penalty" - and a threshold needs a floor. This round measures the floor
+ directly: synthetic sequence built with ORFs, table-11 starts and stops, matched GC, and ZERO inserted frame
+ switches. EVERY switch reported is a false positive by construction. This is the same discipline the number-
+ theory side has had to learn five rounds running (E47 size-matched control, E49 calibrate against the null).
+
+DEVELOPMENT ALREADY SEEN, declared: one probe at GC 0.50, 120 kb, seed 1 -> 0 switches, 162 genes, phase S 5.9.
+ That probe sized the round and is not graded. GC 0.30, 0.40, 0.60, 0.70 have NOT been run at any size.
+
+KNOWN LIMITATION, recorded now: synthetic codons are drawn at matched GC with no codon-usage bias, so phase
+ strength is ~5.9 against 16-111 for development genomes. The detector therefore has LESS structure to lock onto
+ than in a real genome. The floor measured here is a LOWER BOUND on the real false-positive floor, not an
+ estimate of it. I will not report it as an estimate.
+
+PREDICTIONS, blind: 400 kb per run, GC 0.30/0.40/0.50/0.60/0.70, seeds 1,2,3 (15 runs).
+ N1 THE FLOOR IS NOT ZERO EVERYWHERE. At least one GC level has mean > 0 switches per Mb. PASS iff so.
+    I rate this 75%: the GC 0.50 probe gave 0, but the code's own note blames "GC-rich model noise".
+ N2 THE FLOOR RISES WITH GC. mean per-Mb at GC 0.70 strictly exceeds mean at GC 0.30. PASS iff so. 70%.
+ N3 THE FLOOR DOES NOT ACCOUNT FOR THE REPORTED RANGE. Mean per-Mb at EVERY GC level stays below 105, the
+    bottom of the 105-491 range the code reports for clean real genomes. PASS iff all five below 105. 65%.
+    If N3 FAILS, a large part of that 105-491 is composition artifact and the --draft note needs rewriting.
+    If N3 PASSES, those native switches are gene-structure effects, not composition, and the L4141 successor
+    must threshold on something other than GC alone.
+ Either way the round is informative, which is why it is worth running. Both outcomes are written down here
+ BEFORE the run so neither can be presented afterwards as the one I expected.
+
+NOT FOR MEDICAL USE. Synthetic sequence only; no genome was downloaded for this round, so no accession is
+consumed and seen_accessions.txt is untouched.
+HARNESS dcf_nullfloor_L4281.py with gen_null.py; GRADER dcf_grade_L4281.py. Raw output committed before grading.
+Failures stand.
