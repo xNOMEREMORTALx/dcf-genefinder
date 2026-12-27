@@ -1,0 +1,45 @@
+DCF L4289 - Leads E77 and E78: what drives the GC-rich --draft switch excess, and what is the shape of the
+decline across GC? Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE any of these genomes was fetched.
+
+WHY. L4285 found two populations of false switches: junction artifacts below ~GC 0.5, and a larger, spatially
+ unstructured population above it (Thermobifida, GC 0.675, 421 per Mb, enrichment only 2.40x). E77 asked what
+ the second population is.
+
+DEVELOPMENT ALREADY SEEN, declared in full. All three L4285 genomes are now in the seen lists, so everything
+ below is development and IS NOT GRADED:
+  - Every one of Thermobifida's 1,534 switches sits on a homopolymer run of length >= 3 (70.3% at length 3).
+  - Local GC in a 200 bp window around switches is 0.690 against 0.680 for random positions - essentially flat.
+    Local GC is NOT the driver.
+  - It is not homopolymer OPPORTUNITY either, and the direction is the surprise: Thermobifida has FEWER runs
+    per Mb (46,852) than Borreliella (83,454) yet 4.3x the switches per 1,000 runs (8.99 against 2.07).
+  - It is not the RUN'S BASE: inside Thermobifida, AT-runs give 8.06 and GC-runs 9.15 per 1,000 - both elevated.
+    In Borreliella the two are 2.06 and 2.16, in Coxiella 2.01 and 1.58.
+ So the per-run switch rate looks GENOME-LEVEL. The candidate mechanism is the coding model itself: the switch
+ penalty is a fixed -6 at homopolymers and -16 elsewhere in units of the self-trained coding score, so if that
+ score's dynamic range shrinks in GC-rich genomes, a fixed penalty becomes relatively cheaper. The finder prints
+ its own codon-phase strength S, which is a proxy for that range.
+
+GENOMES: seven unseen genera fetched BY ORGANISM NAME via esearch, spanning GC - Leptospira interrogans,
+ Neisseria meningitidis, Brucella melitensis, Bifidobacterium longum, Arthrobacter aurescens, Saccharopolyspora
+ erythraea, Kocuria rhizophila. Each is accepted only after CONTENT checks (LOCUS, DEFINITION, >=400 kb,
+ >=300 CDS) and a genus re-check against seen_names.txt taken from the DEFINITION line. A genus that turns out
+ to be seen is DROPPED, NOT SWAPPED, and the drop is recorded in the output.
+QUALITY GATE: if fewer than 5 genomes survive, THE ROUND IS VOID and is not scored.
+
+PREDICTIONS - all must hold on the surviving set.
+ V1 THE RUN'S BASE DOES NOT MATTER. Inside each genome the AT-run and GC-run per-1,000 rates differ by less
+    than 2x. PASS iff every genome. 75%.
+ V2 IT IS NOT OPPORTUNITY. The highest-GC genome has FEWER homopolymer runs per Mb than the lowest-GC genome
+    and yet MORE switches per Mb. PASS iff both. 80%.
+ V3 THE PER-RUN RATE RISES WITH GC: highest-GC genome >= 2x the lowest-GC genome in switches per 1,000 runs.
+    PASS iff so. 75%.
+ V4 IT TRACKS THE CODING MODEL. Spearman correlation between the finder's reported codon-phase strength S and
+    the per-run switch rate is < -0.5 across the surviving genomes. PASS iff so. 60%.
+    V4 IS THE DECIDING PREDICTION. If V1-V3 pass and V4 FAILS, the effect is genome-level but I have NOT
+    identified the mechanism, and I will say exactly that rather than naming the coding model as the cause.
+
+CONSEQUENCE, written now. If V4 passes, the fix is to SCALE THE SWITCH PENALTY BY THE CODING SCORE'S OWN SPREAD
+ instead of using a fixed -6/-16, and the L4141 successor becomes a recalibration, not a filter. If V4 fails,
+ E77 stays open and no change to the penalty is proposed.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving accessions are added to the seen lists afterwards.
+HARNESS dcf_hprate_L4289.py; GRADER dcf_grade_L4289.py. Raw output committed before grading. Failures stand.

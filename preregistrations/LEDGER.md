@@ -93,3 +93,8 @@
 | tools_dev/dcf_grade_L4285.py | `0f854cff06bf34da019b9cfd2e91381bc2e76e24a3c1d6c7ea6bf79e5e5d0e73` |
 
 **L4285 preflight (lead E71).** Harness, grader and pre-registration were passed through `dcf-math/tools/dcf_preflight.py` before hashing; it cleared all three. This is the first round to use the guard added after L4273 and L4277 were both lost to mechanical faults.
+| preregistrations/PREREGISTERED_L4289_hprate.txt | `b3eaf1e88e0dfea48615a8e634342b6bbfc45832498d01ec20efb19d52d49352` |
+| tools_dev/dcf_hprate_L4289.py | `cb2ec1d41ad503e9c90b62d8e64a5ce6b4ecf9c3c6967d8061a2a5fe8d65c6df` |
+| tools_dev/dcf_grade_L4289.py | `60d634caffbfbf6c89faac617dc141f21424262313325bff802797ca39d73670` |
+
+**L4289 preflight (E71): cleared before hashing.**
