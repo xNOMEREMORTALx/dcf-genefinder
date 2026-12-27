@@ -1,0 +1,38 @@
+DCF L4297 - Leads E82 (does Delta have any signal of its own?) and E83 (why is phase S unstable below GC 0.5?)
+Gary NOMEREMORTAL Mason - frozen 2026-12-27 BEFORE any of these genomes was fetched.
+
+WHY. L4293 closed E80 - GC is the variable, S is its proxy - but left two things hanging. Delta_median
+ correlated with the per-run switch rate at +0.517, which may be entirely inherited from GC, since Delta is
+ itself GC-dependent. And S was scrambled below GC 0.5, where all four AT-rich genomes happened to be reduced
+ obligate intracellular species. A correlation across a wide GC range cannot separate any of this. Two NARROW
+ bands can: inside a band GC barely varies, so whatever still orders the rate is not GC in disguise.
+
+DEVELOPMENT ALREADY SEEN, declared: everything from L4285, L4289 and L4293 - nineteen genomes, all now in the
+ seen lists. Across the full GC range: rho(GC, rate) = +0.917, rho(S, rate) = +0.650, rho(Delta_median, rate)
+ = +0.517, and at n = 7 that last figure read +0.000. No narrow-band correlation has been computed at all.
+
+GENOMES: 28 unseen genera fetched BY ORGANISM NAME via esearch - 14 targeting GC 0.63-0.76 and 14 targeting
+ GC 0.28-0.43. Band membership is decided by MEASURED GC from the sequence, not by the target, so a genome that
+ lands outside both bands is reported and simply not scored. Table-4 genera (Ureaplasma, Spiroplasma) are
+ excluded by design because --draft is table 11 only. Accepted only on content checks plus a genus re-check from
+ the DEFINITION line; a seen genus is DROPPED, NOT SWAPPED. Three genus renames have been caught this way so far.
+QUALITY GATES (the E84 rule, now enforced by dcf_preflight.py): fewer than 10 genomes overall VOIDS the round.
+ A band with fewer than 10 members is NOT SCORED and its predictions FAIL rather than being quietly skipped -
+ I would rather lose the prediction than report a correlation at n = 8 again.
+
+PREDICTIONS.
+ P1 DELTA HAS NO SIGNAL OF ITS OWN. Within the GC-rich band, |rho(Delta_median, rate)| < 0.4. PASS iff so.
+    I rate this 65%. A pass means Delta's +0.517 was inherited from GC and E79 CLOSES NEGATIVE on an adequately
+    powered test. A fail means Delta survives GC control and E79 becomes the leading mechanism again.
+ P2 THE BAND IS NARROW ENOUGH TO BE A CONTROL. |rho(GC, rate)| < 0.5 within the GC-rich band. PASS iff so. 60%.
+    P2 IS THE VALIDITY CHECK. If P2 FAILS the band is not a control at all, and P1 CANNOT BE INTERPRETED either
+    way - I will say so and not read P1 as evidence about E79 in that case.
+ P3 S IS UNSTABLE AT LOW GC. Within the AT-rich band, |rho(S, rate)| < 0.5. PASS iff so. 60%.
+ P4 SOMETHING IS LEFT TO EXPLAIN. Within the GC-rich band the per-run rate still spans >= 3x from lowest to
+    highest. PASS iff so. 55%. A FAIL would mean GC explains essentially all of it inside a narrow band, which
+    would effectively CLOSE E77 - the GC-rich population would just be "GC", with no further mechanism to find.
+
+CONSEQUENCE, written now. P1 and P2 together decide E79. P4 decides whether E77 stays open at all. No change to
+ the -6/-16 penalty is proposed in this round whatever happens.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving accessions are added to the seen lists afterwards.
+HARNESS dcf_bands_L4297.py; GRADER dcf_grade_L4297.py. Raw output committed before grading. Failures stand.

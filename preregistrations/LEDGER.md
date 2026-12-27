@@ -104,3 +104,8 @@
 | tools_dev/delta.py | `c2a6b8112e2975ebd40cb24428f4f6c5fd999aab50ed1ec5a6b17d15499022e5` |
 
 **L4293 preflight (E71): cleared before hashing.** U1 pre-registers the refutation of my own E79 mechanism, so the negative is graded rather than left as a development observation.
+| preregistrations/PREREGISTERED_L4297_bands.txt | `ccfac45952ed66ac7ac8cfe466524c3b82bab454f2cdf0831822a357328fe5cc` |
+| tools_dev/dcf_bands_L4297.py | `187e8cf032954998206b00b71531e8f91ceae4dbcb2298b80814d04ce9dfa8b0` |
+| tools_dev/dcf_grade_L4297.py | `8ce91e95748c4eea2a383e9e3d8b50377746c08b084229946d3460cc5d44ff35` |
+
+**L4297 preflight (E71/E84): cleared before hashing.** First round gated by the new sample-size rule; P2 is declared in advance as a validity check whose failure makes P1 uninterpretable.
