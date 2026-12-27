@@ -75,3 +75,10 @@
   earlier, so all four predictions failed unscored. **The gate fired on the first round that used it.** No
   correlation from the 14 survivors is reported, not even as development. Re-run as L4301 with a retrying
   fetcher and 20 organisms per band; P1-P4 and all thresholds copied verbatim and not retuned.
+- **L4301 (1 of 4)**: **E83 answered - phase strength S is uninformative below GC 0.5**: rho(S, per-run rate) =
+  **-0.066** across 13 AT-rich genomes, with rho(GC, rate) = +0.044 inside the same band, so neither orders the
+  rate there. S ranges 27.7-49.9 while the rate stays 1.13-2.79 for 12 of 13. The degradation explanation is
+  refuted - the band spans free-living, host-associated and intracellular species alike. **The GC-rich band
+  failed to fill a second time (6 of 20), now from genome selection rather than transient failures** - the
+  retry fix worked, no esearch call failed - so **E82 remains untested after two attempts**. Narrow-band
+  flatness (1.71x and 2.5x against ~22x across the full range) noted as development only, not scored.

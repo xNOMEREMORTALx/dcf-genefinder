@@ -1,0 +1,34 @@
+P1: within the GC-rich band, Delta_median no longer orders the rate: rho = n/a (band n=6 < 10, not scored), need |rho| < 0.4  [decides E79] -> FAIL
+P2: the GC-rich band is narrow enough that GC itself no longer orders the rate: rho = n/a, need |rho| < 0.5 -> FAIL
+P3: within the AT-rich band, phase S is unstable: rho = -0.066, need |rho| < 0.5  [tests E83] -> PASS
+P4: the rate still varies within the GC-rich band: max/min = n/a, need >= 3.0  [is anything left to explain?] -> FAIL
+TOTAL 1 of 4
+
+band sizes: GC-rich 6, AT-rich 13, total 21
+GC-rich band also: rho(phase S, rate) = n/a
+AT-rich band also: rho(GC, rate) = +0.044
+
+  GC-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Brevundimonas subvibrioides strain  0.672    78.4     13.95    0.3262
+  Rhizorhabdus wittichii strain MPO2  0.679    99.6     22.61    0.2241
+  Rathayibacter tritici strain NCPPB  0.695   103.4     18.93    0.2466
+  Agromyces aureus strain AR33 chrom  0.704   123.0     23.83    0.2508
+  Intrasporangium calvum strain C5 c  0.708   109.3     17.49    0.3685
+  Cellulosimicrobium cellulans strai  0.743   134.4     22.54    0.2621
+
+  AT-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Orientia tsutsugamushi str. Karp c  0.308    28.4      4.33    0.2189
+  Elizabethkingia anophelis strain E  0.356    33.8      1.13    0.1753
+  Capnocytophaga canimorsus strain H  0.363    31.7      1.41    0.2398
+  Chryseobacterium indologenes strai  0.372    30.5      1.32    0.1839
+  Lachnospira eligens strain FDAARGO  0.377    49.9      1.73    0.2040
+  Haemophilus influenzae strain FDAA  0.382    38.6      1.23    0.1729
+  Glaesserella parasuis strain LSR01  0.396    33.2      1.89    0.1504
+  Gallibacterium anatis strain PA/Ck  0.396    31.4      2.79    0.2390
+  Pasteurella multocida strain FDAAR  0.404    32.3      1.13    0.1432
+  Bibersteinia trehalosi strain SKBR  0.409    35.0      1.63    0.1710
+  Neorickettsia risticii strain KY18  0.413    27.7      1.28    0.1553
+  Coprococcus comes ATCC 27758 chrom  0.425    36.5      1.79    0.0997
+  Roseburia intestinalis strain L1 8  0.427    34.7      1.69    0.1100
