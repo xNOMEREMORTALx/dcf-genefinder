@@ -1,0 +1,14 @@
+V1: AT-run and GC-run rates within 2x inside each genome -> PASS
+V2: highest-GC genome has FEWER runs/Mb (38210 vs 76147) but MORE switches/Mb (708.7 vs 105.4) -> PASS
+V3: per-run rate at highest GC >= 2x lowest (18.55 vs 1.38) -> PASS
+V4: Spearman(phase S, per-run rate) = 0.964, target < -0.5 -> FAIL
+TOTAL 3 of 4
+
+  tag        organism                               GC       S     sw/Mb   runs/Mb  sw/1000      AT      GC
+  u1914851958 Leptospira interrogans serovar Bat  0.352    27.1     105.4     76147     1.38   1.328   1.787
+  u1444219910 Neisseria meningitidis strain M222  0.514    46.4     306.8     61923     4.95   4.739   5.422
+  u1475616306 Brucella melitensis strain CIT43 c  0.572    49.3     334.6     44843     7.46   7.401   7.514
+  u3386785862 Bifidobacterium longum strain YIT1  0.600    82.8     397.9     32892    12.10   9.458  13.475
+  u2796359538 Paenarthrobacter aurescens strain   0.620    61.4     392.2     44624     8.79   8.857   8.754
+  u2861490015 Kocuria rhizophila strain NBC_0086  0.705   117.0     731.7     47457    15.42  12.231  15.546
+  u1983698509 Saccharopolyspora erythraea strain  0.711   106.0     708.7     38210    18.55  12.858  18.986

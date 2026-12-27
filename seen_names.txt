@@ -216,3 +216,10 @@ Meiothermus ruber
 Borreliella burgdorferi
 Coxiella burnetii
 Thermobifida fusca
+Leptospira interrogans
+Neisseria meningitidis
+Brucella melitensis
+Bifidobacterium longum
+Paenarthrobacter aurescens
+Kocuria rhizophila
+Saccharopolyspora erythraea

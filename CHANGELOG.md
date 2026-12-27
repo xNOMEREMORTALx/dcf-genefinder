@@ -55,3 +55,10 @@
   **W3 failed at GC 0.675**: enrichment 2.40x, median distance 218 vs 227 bp, while the rate rises to 421/Mb -
   a second, larger, spatially unstructured population that is the L4141 GC-rich failure and that the mask will
   not fix. Three unseen genomes added to the seen lists. First round cleared by dcf_preflight.py.
+- **L4289 (3 of 4)**: the GC-rich `--draft` excess is neither homopolymer opportunity nor the run's base. Run
+  base is irrelevant within every genome (1.01-1.48x) and the highest-GC genome has half the run density of the
+  lowest with 6.7x the switches/Mb; the per-run rate spans **13.4x** (1.38 to 18.55 per 1,000 runs). **V4 failed
+  in the opposite direction: Spearman(phase S, per-run rate) = +0.964 against a predicted -0.5** - phase
+  strength RISES with GC (27.1 to 117.0), so the "weaker coding signal" premise is wrong and no penalty change
+  is proposed. Also found: the documented 105-491 per Mb understates the GC-rich case by ~50% (two genomes above
+  700). Seven unseen genomes added; Arthrobacter -> Paenarthrobacter rename caught by content check.
