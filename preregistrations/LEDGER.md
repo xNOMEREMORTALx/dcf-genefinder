@@ -129,3 +129,10 @@
 | tools_dev/dcf_grade_L4309.py | `2e93acc26a2b28aa60dfecfdeba5dc2ecee1586b4717b2c8d6251a86b2444a7e` |
 
 **L4309 preflight (E71): cleared before hashing.** L4305 successor; only the map-ordering rule changes (largest loops file first). Predictions, gate and method copied verbatim.
+
+| preregistrations/PREREGISTERED_L4313_newtissue_hic.txt | `b82c9e658d4556ddffc2ebaf0951e59796dbb45d892edf8a60fdfbaed1091bcd` |
+| tools_dev/dcf_select_L4313.py | `97ec558225f597854f9f19c8047003105255ad5d5cc84a9565fc5666e8e9515f` |
+| tools_dev/dcf_newcell_L4313.sh | `0fef538187b79ac26e389ae60fa789b235ac05b7028c09eda46bad2305e4ab2d` |
+| tools_dev/dcf_grade_L4313.py | `6f163ad5d1717fd852af9f82df16d750f9cdce89f04f36873123ad9bb6e50994` |
+
+**L4313 preflight (E71): cleared before hashing.** Lineage-aware successor to L4309: exclusion by ontology lineage, classification, organ and size; predictions and method verbatim.
