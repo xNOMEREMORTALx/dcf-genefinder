@@ -114,3 +114,10 @@
 | tools_dev/dcf_grade_L4301.py | `4808fe6e36075d880581766368de01eb76193700caa9d93c87da5418cecc68ac` |
 
 **L4301 pre-registration (E82/E83 re-run).** L4297 scored 0 of 4 because its own E84 gate fired: transient esearch failures left both bands under the sample-size floor. Fixes are confined to the fetcher (retry with backoff, 20 organisms per band); P1-P4 and their thresholds are copied verbatim from L4297 and were not retuned. L4297's failure stands.
+
+| preregistrations/PREREGISTERED_L4305_newcell_hic.txt | `471c7e5f7fe3185bfcc38e293d371914b18c8cd595a2c6f49309d6b4c34abc77` |
+| tools_dev/dcf_select_L4305.py | `b528ec3932bda35f188aaf0101376e94845c6e26c4dd1c56c52b445510d7ffc4` |
+| tools_dev/dcf_newcell_L4305.sh | `4bb9187e2f515a921daab41055cabc85f9f57d1a60d49a4d70ed82f20007497f` |
+| tools_dev/dcf_grade_L4305.py | `6187b4d007714abca11f2816ac92818748802571c2588d7d6bfa9ccbb99e5268` |
+
+**L4305 preflight (E71): cleared before hashing.** Manuscript 3 out-of-sample extension on two never-seen ENCODE intact Hi-C maps chosen by frozen code. The four ENCODE files Gary re-supplied on 28 Dec are md5-identical to those scored in L4117/L4121; they serve only as the fixed references, not as test data.

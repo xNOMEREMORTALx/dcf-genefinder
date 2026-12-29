@@ -1,0 +1,43 @@
+DCF L4305 - PRE-REGISTRATION (frozen 28 December 2026, before any candidate map is listed or downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. Manuscript 3 (v3.0 frozen); out-of-sample extension.
+
+WHY THIS ROUND. Gary re-supplied ENCFF483FUL, ENCFF258BCQ, ENCFF174NVV and ENCFF108FUH on 28 Dec 2026. Their md5s
+(6a50200c..., 426f57fc..., 249eb65e..., 1ae35275...) are IDENTICAL to the files already scored in L4117 (void) and
+L4121 (3 of 6). They are seen data and cannot be re-scored as blind. They are used here only as the two FIXED
+REFERENCES, exactly as in L4121. The test is run on two NEW, never-seen ENCODE intact Hi-C maps.
+
+QUESTION: do two unseen cell types' intact Hi-C maps carry the Manuscript 3 tissue pattern - pore-forming K+ genes in
+EXCESS at CTCF-anchored loops and in DEFICIT across all loops - as neurons/glia/gut/muscle/T-cell Hi-C did and HUVEC
+(L4121) did not?
+
+MAP SELECTION (frozen code tools_dev/dcf_select_L4305.py; no candidate has been listed before this freeze):
+  ENCODE released GRCh38 File objects, output_type "loops", file_format bedpe, assay_title "intact Hi-C".
+  Excluded: any accession written in dcf-math or dcf-genefinder; any biosample term name of a dataset those accessions
+  belong to; the Manuscript 3 cell-type names hard-coded in the selector. Per remaining biosample: preferred_default,
+  then largest file, then lowest accession. Biosamples ordered by dataset accession; the first TWO are MAP1, MAP2.
+  Fewer than two -> round void. md5 checked against ENCODE metadata on download (mismatch -> void).
+
+REFERENCES (fixed, seen, as L4121): Rp T-cell 36 h CTCF peaks ENCFF258BCQ (md5 426f57fc7d7bd80d9f2ba18b6d4ae30e);
+  Rc T-cell 36 h CTCF ChIA-PET anchors, top 28,270 loops of ENCFF483FUL (md5 6a50200c42216bd95b8b55c8b276e58a).
+GENES: GENCODE v49 basic GTF, header date 2025-07-08 (md5 of the copy used: 544c7badad30a5428efee84bd7eb0553).
+
+METHOD: dcf_anchor.py UNCHANGED; ALL loops read; CTCF-anchored = both anchors overlap the reference; TSS +-5 kb;
+  50 matched genes; pool exclusions = genesets/M3_pool_exclude.regex (frozen since L4121); 10,000 sets; seed 4305.
+  Gene sets genesets/M3_KPORE (79), M3_Kaux (17), M3_Kv (40), M3_nonKv (39). Runner tools_dev/dcf_newcell_L4305.sh.
+  Harness check (development, seen data): the runner on HUVEC ENCFF174NVV reproduces L4121 exactly in loop and kept
+  counts (106,239 / 27,123 / 21,171) and T_obs 0.3418; p differs only by seed (0.194 vs 0.192).
+
+QC GATE (per map; a failing map is void, the other is still graded): >= 20,000 loops; >= 2,000 loops kept under EACH
+  reference; gene sets resolve as 79/17/40/39.
+
+PREDICTIONS (per map m = 1, 2; 6 in total)
+  Mm.1 KPORE, peaks-both: excess, p_upper < 0.05
+  Mm.2 KPORE, all loops:  deficit, p_lower < 0.05
+  Mm.3 KPORE excess > Kaux excess, peaks-both      [Pore vs auxiliary]
+  Descriptive only (not graded): KPORE chiapet-both; Kv vs nonKv peaks-both.
+PASS RULE (a prediction counts as a pass iff its inequality holds): each prediction passes iff its stated inequality holds in the grader output; Mm.1 passes iff p_upper < 0.05,
+  Mm.2 passes iff p_lower < 0.05, Mm.3 passes iff excess(KPORE) > excess(Kaux). Round claim "the tissue pattern
+  generalises" passes iff M1.1, M1.2, M2.1 and M2.2 all pass (on non-void maps).
+PROBABILITIES stated before data: Mm.2 ~70% each, Mm.3 ~70% each (both held in HUVEC); Mm.1 ~40% each (failed in
+  HUVEC at p = 0.19, positive in 10 of 10 ChIA-PET cell types but significant in 4); round claim ~10%.
+Failures stand. Grader tools_dev/dcf_grade_L4305.py, applied literally.
