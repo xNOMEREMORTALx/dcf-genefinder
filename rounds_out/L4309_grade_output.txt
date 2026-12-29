@@ -1,0 +1,11 @@
+MAP1 /home/claude/untrusted_L4309/ENCFF188KGZ/ENCFF188KGZ.bedpe.gz QC loops/peaks-kept/chiapet-kept (133802, 32099, 31138) gene sets {'KPORE': 79, 'Kaux': 17, 'Kv': 40, 'nonKv': 39} -> OK
+M1.1 KPORE peaks-both p_upper < 0.05 FAIL
+M1.2 KPORE all-loops p_lower < 0.05 PASS
+M1.3 KPORE excess > Kaux excess (peaks-both) FAIL
+  descriptive: KPORE chiapet-both excess +0.0638 p_upper 0.1146; Kv +0.0305 vs nonKv -0.0484 (peaks-both)
+MAP2 /home/claude/untrusted_L4309/ENCFF810NRJ/ENCFF810NRJ.bedpe.gz QC loops/peaks-kept/chiapet-kept (122622, 35063, 32312) gene sets {'KPORE': 79, 'Kaux': 17, 'Kv': 40, 'nonKv': 39} -> OK
+M2.1 KPORE peaks-both p_upper < 0.05 FAIL
+M2.2 KPORE all-loops p_lower < 0.05 PASS
+M2.3 KPORE excess > Kaux excess (peaks-both) PASS
+  descriptive: KPORE chiapet-both excess +0.0681 p_upper 0.1000; Kv +0.0538 vs nonKv +0.0173 (peaks-both)
+TOTAL 3 of 6 graded

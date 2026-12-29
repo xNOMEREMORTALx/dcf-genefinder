@@ -42,6 +42,15 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4305-L4309 (28 December 2026)
+- **L4305 (void)**: Manuscript 3 tissue pattern on unseen ENCODE intact Hi-C maps chosen by frozen code; both picked
+  maps (uterus 5,938 loops, esophagus squamous epithelium 9,391) fell under the 20,000-loop gate. Not counted.
+  The four ENCODE files re-supplied on 28 Dec are md5-identical to L4117/L4121's and served only as references.
+- **L4309 (3 of 6)**: same test, size-ordered selection. Activated Th1 (ENCFF188KGZ, 133,802 loops) and naive CD4+
+  T cell (ENCFF810NRJ, 122,622): all-loop K+ pore deficit replicated (p = 0.0007, 0.0001); the CTCF-anchored
+  excess failed in both (p = 0.60, 0.27). The name-based exclusion let two T-cell subtypes through, so this repeats
+  the known T-cell exception blind rather than testing new tissues; lineage-aware selection is lead L4313.
+
 ## L4281 (26 December 2026)
 - **L4281 (3 of 3)**: measured the `--draft` frame-switch false-positive floor on composition-matched synthetic
   sequence containing zero inserted switches. Floor is **0-2.3 per Mb** across GC 0.30-0.70, against the
