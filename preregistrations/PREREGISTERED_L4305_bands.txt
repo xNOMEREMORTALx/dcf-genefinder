@@ -1,0 +1,77 @@
+DCF L4305 - Lead E87 (select genomes by measured property, not by name) applied to E82 (does Delta have any
+ signal of its own?), third attempt.
+Gary NOMEREMORTAL Mason - frozen 2026-12-29 BEFORE any genome was selected, fetched or measured.
+
+WHY THIS ROUND EXISTS. E82 has now failed to be TESTED twice. L4297 scored 0 of 4 when transient esearch
+ failures left both bands under the E84 sample-size floor. L4301 fixed the network failure - not one esearch
+ call failed - and then lost the GC-rich band anyway, 6 of 20, because the organisms had been CHOSEN BY NAME
+ from memory and the rare actinobacterial type strains picked have no RefSeq record titled as a complete
+ genome. BOTH FAILURES STAND: L4297 at 0 of 4, L4301 at 1 of 4. The fault in L4301 was the organism list, and
+ lead E87 names the fix: stop guessing which organisms have complete genomes, and select on a MEASURED
+ PROPERTY instead. That is the only thing this round changes.
+
+WHAT CHANGES, AND WHAT DOES NOT. The fetcher is replaced. NOTHING ELSE IS. The measurement code - ident(),
+ delta_of(), analyse(), the genus re-check and the drop-not-swap rule - is copied BYTE-FOR-BYTE from
+ dcf_bands_L4301.py. PREDICTIONS P1-P4, THEIR THRESHOLDS AND THEIR STATED PROBABILITIES ARE UNCHANGED from
+ L4297 and L4301, copied verbatim and NOT retuned across three attempts.
+
+THE E87 SELECTION RULE, frozen here in full. No organism name appears anywhere in this round's harness.
+ 1. Query https://api.ncbi.nlm.nih.gov/datasets/v2alpha/genome/taxon/2/dataset_report
+    with filters.assembly_level=complete_genome, filters.reference_only=true, returned_content=COMPLETE,
+    page_size=100, paging through EVERY page via next_page_token. Bacteria only (taxon 2).
+ 2. From each report keep accession, organism_name, assembly_stats.gc_percent, total_sequence_length.
+ 3. Discard any record missing gc_percent, missing organism_name, or with total_sequence_length < 1,000,000
+    or > 12,000,000.
+ 4. BAND ASSIGNMENT FOR SELECTION ONLY, from the API's reported gc_percent:
+      GC-rich candidates  63.0 <= gc_percent <= 76.0
+      AT-rich candidates  28.0 <= gc_percent <= 43.0
+    SCORING BAND MEMBERSHIP IS NOT DECIDED HERE. It is decided by GC RECOMPUTED FROM THE FETCHED SEQUENCE,
+    exactly as in L4301, using the same thresholds in fraction form (0.63-0.76 and 0.28-0.43). A genome whose
+    measured GC lands outside both bands is reported and simply not scored.
+ 5. Drop any genus already in seen_names.txt (case-insensitive match on the first whitespace-delimited token
+    of organism_name). A seen genus is DROPPED, NOT SWAPPED.
+ 6. Drop by design the table-4 (Mollicutes) genera, because --draft is table 11 only:
+    Mycoplasma, Mycoplasmopsis, Metamycoplasma, Mesomycoplasma, Malacoplasma, Ureaplasma, Spiroplasma,
+    Mesoplasma, Entomoplasma, Acholeplasma, Hepatoplasma, Candidatus.
+ 7. Keep at most ONE candidate per genus: the one whose accession sorts first as a string.
+ 8. Sort the survivors of each band by accession ascending and take the FIRST 20. This is deterministic and
+    reproducible from the frozen rule alone.
+ 9. For each selected accession, resolve its sequence via
+    /genome/accession/{acc}/sequence_reports, take the assembled-molecule record of greatest length, and
+    efetch that refseq_accession from nuccore with rettype=gbwithparts. Accept only on the SAME content
+    checks as L4301 (LOCUS and DEFINITION present, >= 400,000 bp, >= 300 CDS) plus the genus re-check from
+    the DEFINITION line, which has already caught three NCBI genus renames.
+ The full candidate list and every selection decision are written to the raw output for audit.
+
+DEVELOPMENT ALREADY SEEN, declared: everything through L4301 - the genomes in seen_names.txt and
+ seen_accessions.txt, 269 and 258 lines at the time of freezing. Across the full GC range the development
+ figures stand as recorded: rho(GC, rate) = +0.917, rho(S, rate) = +0.650, rho(Delta_median, rate) = +0.517.
+ From L4301, within the AT-rich band rho(S, rate) = -0.066 and rho(GC, rate) = +0.044 at n = 13; and the
+ six-genome GC-rich spread of 1.71x is development only and is NOT used to set any threshold here.
+
+QUALITY GATES (the E84 rule, enforced by dcf_preflight.py): fewer than 10 genomes overall VOIDS the round.
+ A band with fewer than 10 members is NOT SCORED and its predictions FAIL rather than being quietly skipped.
+
+PREDICTIONS.
+ P1 DELTA HAS NO SIGNAL OF ITS OWN. Within the GC-rich band, |rho(Delta_median, rate)| < 0.4. PASS iff so.
+    I rate this 65%. A pass means Delta's +0.517 was inherited from GC and E79 CLOSES NEGATIVE on an adequately
+    powered test. A fail means Delta survives GC control and E79 becomes the leading mechanism again.
+ P2 THE BAND IS NARROW ENOUGH TO BE A CONTROL. |rho(GC, rate)| < 0.5 within the GC-rich band. PASS iff so. 60%.
+    P2 IS THE VALIDITY CHECK. If P2 FAILS the band is not a control at all, and P1 CANNOT BE INTERPRETED either
+    way - I will say so and not read P1 as evidence about E79 in that case.
+ P3 S IS UNSTABLE AT LOW GC. Within the AT-rich band, |rho(S, rate)| < 0.5. PASS iff so. 60%.
+ P4 SOMETHING IS LEFT TO EXPLAIN. Within the GC-rich band the per-run rate still spans >= 3x from lowest to
+    highest. PASS iff so. 55%. A FAIL would mean GC explains essentially all of it inside a narrow band, which
+    would effectively CLOSE E77 - the GC-rich population would just be "GC", with no further mechanism to find.
+
+ P5 IS NEW AND TESTS E87 ITSELF, not the science. The GC-rich band reaches at least 10 scored genomes.
+    PASS iff so. I rate this 85%. L4301 reached 6 of 20 selecting by name; if selecting on measured GC and
+    assembly level does not fix that, E87 is wrong and the next attempt must change something else. P5 is
+    declared a METHOD prediction: it can pass while P1-P4 fail, and a P5 failure makes P1, P2 and P4
+    uninterpretable in the same way a P2 failure does.
+
+CONSEQUENCE, written now. P1 and P2 together decide E79. P4 decides whether E77 stays open at all. P5 decides
+ whether E87 is the right fix for the selection problem. No change to the -6/-16 penalty is proposed in this
+ round whatever happens.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving accessions are added to the seen lists afterwards.
+HARNESS dcf_bands_L4305.py; GRADER dcf_grade_L4305.py. Raw output committed before grading. Failures stand.

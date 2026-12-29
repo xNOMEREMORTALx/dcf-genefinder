@@ -114,3 +114,8 @@
 | tools_dev/dcf_grade_L4301.py | `4808fe6e36075d880581766368de01eb76193700caa9d93c87da5418cecc68ac` |
 
 **L4301 pre-registration (E82/E83 re-run).** L4297 scored 0 of 4 because its own E84 gate fired: transient esearch failures left both bands under the sample-size floor. Fixes are confined to the fetcher (retry with backoff, 20 organisms per band); P1-P4 and their thresholds are copied verbatim from L4297 and were not retuned. L4297's failure stands.
+| preregistrations/PREREGISTERED_L4305_bands.txt | `452a6f067d28b303026abe3c9b0964e59f3f61dab2530a6526c82b89530e79b5` |
+| tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
+| tools_dev/dcf_grade_L4305.py | `1c0bf4f738ab9a97376463eae22a1fd0a4eff77581c959f0afd37a9b4624520a` |
+
+**L4305 pre-registration (E87 selection fix, E82 third attempt).** L4301 scored 1 of 4: the retry fix worked and not one esearch call failed, but the GC-rich band still filled only 6 of 20 because the organisms had been chosen by name from memory. L4305 changes **only the fetcher**: genomes are selected on measured GC and assembly level via the NCBI Datasets API, and no organism name appears in the harness. P1-P4 and their thresholds are copied verbatim from L4297/L4301 for the third time and were not retuned; P5 is new and grades the E87 fix itself. L4297 (0 of 4) and L4301 (1 of 4) both stand.
