@@ -121,3 +121,11 @@
 | tools_dev/dcf_grade_L4305.py | `6187b4d007714abca11f2816ac92818748802571c2588d7d6bfa9ccbb99e5268` |
 
 **L4305 preflight (E71): cleared before hashing.** Manuscript 3 out-of-sample extension on two never-seen ENCODE intact Hi-C maps chosen by frozen code. The four ENCODE files Gary re-supplied on 28 Dec are md5-identical to those scored in L4117/L4121; they serve only as the fixed references, not as test data.
+
+**L4305 result: VOID** by its own quality gate (both chosen maps under 20,000 loops: 5,938 and 9,391). Predictions never scored; raw output committed and not read.
+| preregistrations/PREREGISTERED_L4309_newcell_hic.txt | `8346affbe0e0c65946e85a0626c1adb097c625deb33882cae53990d022dff5cd` |
+| tools_dev/dcf_select_L4309.py | `ad1ac01e33f6421b0e56eebf789af13beb9aa311670de46ef0882d2d6aabe393` |
+| tools_dev/dcf_newcell_L4309.sh | `606834ff5709e9b4f6989af4c2afe0e5e896996d235d6b97ab7e02732182761d` |
+| tools_dev/dcf_grade_L4309.py | `2e93acc26a2b28aa60dfecfdeba5dc2ecee1586b4717b2c8d6251a86b2444a7e` |
+
+**L4309 preflight (E71): cleared before hashing.** L4305 successor; only the map-ordering rule changes (largest loops file first). Predictions, gate and method copied verbatim.

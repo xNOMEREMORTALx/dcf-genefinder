@@ -1,0 +1,3 @@
+MAP1 /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz QC loops/peaks-kept/chiapet-kept (5938, 2953, 2853) gene sets {'KPORE': 79, 'Kaux': 17, 'Kv': 40, 'nonKv': 39} -> VOID
+MAP2 /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz QC loops/peaks-kept/chiapet-kept (9391, 5218, 4744) gene sets {'KPORE': 79, 'Kaux': 17, 'Kv': 40, 'nonKv': 39} -> VOID
+TOTAL 0 of 0 graded
