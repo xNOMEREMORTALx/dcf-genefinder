@@ -167,3 +167,10 @@
 | tools_dev/dcf_grade_L4329.py | `b0b3131136f065b2ff14c54790fff8d60d611013068157a9166825cd8ae7ec48` |
 
 **L4329 preflight (E71): cleared before hashing.** Muscle/non-muscle split of the all-loop deficit, labels from ENCODE ontology before any map is seen.
+
+| preregistrations/PREREGISTERED_L4333_colonref.txt | `f053898dd16b304d5f1f5aab6ffc8a388dc2e869a7e7249329157e3acfa523f8` |
+| tools_dev/dcf_select_L4333.py | `98b648c6c7fec07d2662747e070824c3a6c17e073faf5e105140ad25bc6e9c86` |
+| tools_dev/dcf_matchedref_L4333.py | `df06d742a2107cf3370b847fb64f040c768f094cd7add4db5e047f130fb9eaa3` |
+| tools_dev/dcf_grade_L4333.py | `75deeea60d76e337188478dfa18cc42972dee2884d2290973803b58222c3be4c` |
+
+**L4333 preflight (E71): cleared before hashing.** Colon tissue Hi-C against a colon-lineage (Caco-2) CTCF ChIA-PET reference; reference files fixed by a largest-file rule from metadata.

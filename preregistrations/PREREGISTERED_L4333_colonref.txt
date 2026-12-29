@@ -1,0 +1,33 @@
+DCF L4333 - PRE-REGISTRATION (frozen 28 December 2026, before any L4333 test map is listed or downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. Manuscript 3; lead [L4333 cell-matched ChIA-PET reference].
+
+QUESTION. Every blind Hi-C map so far was scored against T-cell CTCF references. The pore-forming K+ (KPORE) excess
+appears at ChIA-PET-confirmed anchors, not at peak-only anchors (gap 7 of 8 blind; size control 2 of 3). Does the
+excess hold when the reference comes from a MATCHED lineage? Colon is the one tissue with an ENCODE CTCF ChIA-PET
+reference from its own lineage (Caco-2, colorectal adenocarcinoma).
+
+REFERENCE METADATA SEEN BEFORE FREEZE (metadata only, no content): ENCODE experiment ENCSR185PEE (Caco-2 CTCF ChIA-PET),
+released GRCh38 files: loops bedpe ENCFF631POS (4.87 MB) and ENCFF973ATA (5.06 MB); peaks bed ENCFF739OAR (8.45 MB)
+and ENCFF985WQH (8.14 MB). Frozen rule: the LARGEST of each -> colon loops reference ENCFF973ATA (top 28,270 loops by
+column-7 score, as the T-cell reference) and colon peaks reference ENCFF739OAR. md5 checked against ENCODE on download.
+T-cell references: the L4321 files (hashes in LEDGER under L4325).
+
+TEST MAPS: tools_dev/dcf_select_L4333.py = L4317 eligibility (new term, non-immune, non-endothelial, not a cell line,
+>= 1.1 MB) restricted to organ slims colon or large intestine; the two largest terms. Zero -> void; one -> graded alone.
+DEVELOPMENT DATA ALREADY SEEN: everything in L4305-L4329, including sigmoid colon ENCFF894VKQ (now excluded as seen).
+
+METHOD: tools_dev/dcf_matchedref_L4333.py (dcf_anchor.py functions unchanged, in-process; GENCODE v49 basic md5
+544c7badad30a5428efee84bd7eb0553; KPORE 79; 50 matched; 10,000 sets; seed 4333). Four references per map: T-cell peaks,
+T-cell ChIA-PET, colon peaks, colon ChIA-PET. QC per map: >= 20,000 loops and >= 2,000 kept under EACH reference.
+
+PREDICTIONS (per graded map m)
+  C1-m  KPORE excess at colon-ChIA-PET-anchored loops, p_upper < 0.05          [the decisive matched test]
+  C2-m  excess(colon ChIA-PET) > excess(colon peaks)                           [the gap, matched lineage]
+  C3-m  excess(colon ChIA-PET) > excess(T-cell ChIA-PET)                       [matched beats unmatched]
+  D-m   KPORE all-loops deficit, p_lower < 0.05
+PASS RULE (a prediction counts as a pass iff its inequality holds): C1 passes iff p_upper < 0.05; C2 and C3 pass iff
+  the stated excess is strictly larger; D passes iff p_lower < 0.05. Void maps are not graded.
+PROBABILITIES before data: C1 ~40%; C2 ~70%; C3 ~50%; D ~75%.
+Interpretation fixed in advance: C1 passing in every graded map supports a lineage-general excess at ChIA-PET-confirmed
+CTCF loops; C1 failing with C2 passing means the gap is a reference-type effect without a significant excess.
+Failures stand. Grader tools_dev/dcf_grade_L4333.py, applied literally.
