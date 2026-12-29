@@ -1,0 +1,12 @@
+######## REFERENCE RWPE1 ENCSR030KAB ENCFF479KLF ENCFF752PUB
+colon peaks rows 572454
+colon chiapet loops used 28270
+genes 79
+######## MAP /home/claude/untrusted_L4337/ENCFF104UKJ/ENCFF104UKJ.bedpe.gz
+QC loops 26665 tpeaks-kept 10359 tchiapet-kept 8471 cpeaks-kept 22395 cchiapet-kept 6746
+EX tpeaks +0.02410 p_upper 0.3363
+EX tchiapet +0.07520 p_upper 0.0492
+EX cpeaks -0.15727 p_upper 0.9986
+EX cchiapet +0.04831 p_upper 0.1377
+EX all -0.17064 p_lower 0.0019
+END

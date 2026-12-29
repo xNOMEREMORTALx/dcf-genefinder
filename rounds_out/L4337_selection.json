@@ -1,0 +1,74 @@
+{
+ "n_seen_accessions": 172,
+ "n_seen_terms": 43,
+ "seen_organs": [
+  "arterial blood vessel",
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "breast",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vagina",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "immune": 30,
+  "seen term": 98,
+  "cell line": 54,
+  "too small": 80,
+  "seen accession": 23,
+  "eligible": 10
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF104UKJ",
+   "term": "prostate gland",
+   "organ": "prostate gland",
+   "organs": [
+    "prostate gland"
+   ],
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR557QRO/",
+   "size": 1485106,
+   "md5": "a0a621b84316e4681f0446952cca3724",
+   "href": "/files/ENCFF104UKJ/@@download/ENCFF104UKJ.bedpe.gz",
+   "ref_term": "RWPE1",
+   "ref_exp": "ENCSR030KAB",
+   "ref_loops": {
+    "accession": "ENCFF479KLF",
+    "md5": "1bda04c962ee7a0e2610d317c07300ce",
+    "href": "/files/ENCFF479KLF/@@download/ENCFF479KLF.bedpe.gz"
+   },
+   "ref_peaks": {
+    "accession": "ENCFF752PUB",
+    "md5": "da4dee135f2b978bf31a9f74aac57e8c",
+    "href": "/files/ENCFF752PUB/@@download/ENCFF752PUB.bed.gz"
+   }
+  }
+ ],
+ "void": false
+}
