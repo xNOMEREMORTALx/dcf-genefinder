@@ -1,0 +1,78 @@
+{
+ "n_seen_accessions": 153,
+ "n_seen_terms": 35,
+ "seen_organs": [
+  "arterial blood vessel",
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vagina",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "immune": 30,
+  "cell line": 56,
+  "too small": 93,
+  "seen term": 65,
+  "seen accession": 16,
+  "eligible": 35
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF196RRU",
+   "term": "cardiac septum",
+   "organ": "heart",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR556QHB/",
+   "size": 2190554,
+   "md5": "99bf78ef9f9af673121a461468457105",
+   "href": "/files/ENCFF196RRU/@@download/ENCFF196RRU.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF641ZDO",
+   "term": "psoas muscle",
+   "organ": "musculature of body",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR173QPK/",
+   "size": 2135160,
+   "md5": "821a27cd8f786b7863ffc77c78d86057",
+   "href": "/files/ENCFF641ZDO/@@download/ENCFF641ZDO.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF956KNN",
+   "term": "aorta",
+   "organ": "arterial blood vessel",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR797MWY/",
+   "size": 1799471,
+   "md5": "5d3526d7c1878bd52f95df80413ba47a",
+   "href": "/files/ENCFF956KNN/@@download/ENCFF956KNN.bedpe.gz"
+  }
+ ],
+ "void": false
+}

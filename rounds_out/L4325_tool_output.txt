@@ -1,0 +1,23 @@
+genes 79
+######## MAP /home/claude/untrusted_L4325/ENCFF196RRU/ENCFF196RRU.bedpe.gz
+QC loops 38072 peaks-kept 12199 chiapet-kept 10374 shared 8018
+EX peaks +0.06199 p_upper 0.1208
+EX chiapet +0.09302 p_upper 0.0240
+EX all -0.08221 p_lower 0.0810
+DRAWS mean +0.05523 sd 0.01682 min +0.00367 max +0.08838
+PERCENTILE 1.000
+######## MAP /home/claude/untrusted_L4325/ENCFF641ZDO/ENCFF641ZDO.bedpe.gz
+QC loops 36674 peaks-kept 11446 chiapet-kept 9588 shared 7606
+EX peaks +0.05486 p_upper 0.1452
+EX chiapet +0.12430 p_upper 0.0037
+EX all -0.03961 p_lower 0.2744
+DRAWS mean +0.05087 sd 0.01560 min +0.01145 max +0.07944
+PERCENTILE 1.000
+######## MAP /home/claude/untrusted_L4325/ENCFF956KNN/ENCFF956KNN.bedpe.gz
+QC loops 31271 peaks-kept 10022 chiapet-kept 8581 shared 6732
+EX peaks +0.09683 p_upper 0.0224
+EX chiapet +0.09389 p_upper 0.0204
+EX all -0.08132 p_lower 0.0886
+DRAWS mean +0.08337 sd 0.02068 min +0.02789 max +0.11748
+PERCENTILE 0.660
+END
