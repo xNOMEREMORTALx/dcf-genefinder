@@ -1,0 +1,57 @@
+{
+ "n_seen_accessions": 141,
+ "n_seen_terms": 29,
+ "seen_organs": [
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "seen organ": 120,
+  "immune": 30,
+  "cell line": 56,
+  "too small": 23,
+  "seen term": 55,
+  "seen accession": 10,
+  "eligible": 1
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF925TQK",
+   "term": "vagina",
+   "organ": "vagina",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR886JAM/",
+   "size": 1128350,
+   "md5": "9339ee7d2600f3135d756aab815368a9",
+   "href": "/files/ENCFF925TQK/@@download/ENCFF925TQK.bedpe.gz"
+  }
+ ],
+ "void": true
+}

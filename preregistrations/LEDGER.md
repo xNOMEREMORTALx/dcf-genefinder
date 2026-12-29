@@ -136,3 +136,11 @@
 | tools_dev/dcf_grade_L4313.py | `6f163ad5d1717fd852af9f82df16d750f9cdce89f04f36873123ad9bb6e50994` |
 
 **L4313 preflight (E71): cleared before hashing.** Lineage-aware successor to L4309: exclusion by ontology lineage, classification, organ and size; predictions and method verbatim.
+
+**L4313 result: VOID at selection** (1 eligible map under the organ clause). Nothing downloaded or scored.
+| preregistrations/PREREGISTERED_L4317_newtissue_hic.txt | `3ab439f7fbb9f9f8fff06079d1eae3e8ebe4152b5c07eff7afea6b1c5866a3c5` |
+| tools_dev/dcf_select_L4317.py | `f53839d91853f6e238a0ba2caf8eda0646a77137c3b11876ae08645eb0e7a971` |
+| tools_dev/dcf_newcell_L4317.sh | `ffd89173ddb918234770992163039c0406cba85a9ce70209d77f46848cee812e` |
+| tools_dev/dcf_grade_L4317.py | `2001322fed817a71a9a80d061fe84f598f222028c071b05bbc6f7fa904b28f65` |
+
+**L4317 preflight (E71): cleared before hashing.** L4313 minus the seen-organ clause; predictions and method verbatim.

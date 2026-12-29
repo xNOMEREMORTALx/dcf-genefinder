@@ -1,0 +1,2 @@
+L4313 VOID at selection: exactly 1 eligible map (vagina ENCFF925TQK) under the frozen lineage+organ+size rule; nothing downloaded or scored.
+Exclusion counts: seen organ 120, cell line 56, seen term 55, immune 30, too small 23, seen accession 10, eligible 1.
