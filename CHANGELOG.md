@@ -42,6 +42,14 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4313-L4317 (28 December 2026)
+- **L4313 (void at selection)**: lineage-aware selector (ontology immune/endothelial/cell-line exclusion, seen organs,
+  size >= 1.1 MB) left one eligible map; nothing scored.
+- **L4317 (4 of 6)**: organ clause dropped. Chondrocyte (ENCFF690AIY, 58,453 loops) and ascending aorta (ENCFF871QSX,
+  59,418): all-loop K+ pore deficit p = 0.0045 in both; pore > auxiliary in both; CTCF-peak-anchored excess failed
+  in both (p = 0.14, 0.46). Across the five newest Hi-C maps the deficit is 5/5, the peak-anchored excess 0/5, and
+  the ChIA-PET reference gives the larger excess 5/5 (descriptive; lead L4321).
+
 ## L4305-L4309 (28 December 2026)
 - **L4305 (void)**: Manuscript 3 tissue pattern on unseen ENCODE intact Hi-C maps chosen by frozen code; both picked
   maps (uterus 5,938 loops, esophagus squamous epithelium 9,391) fell under the 20,000-loop gate. Not counted.
