@@ -42,6 +42,13 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4333-L4337 (28 December 2026)
+- **L4333 (void at selection)**: colon Hi-C vs Caco-2 CTCF ChIA-PET; no unseen colon map remained.
+- **L4337 (2 of 4)**: lineage-matched references from a frozen organ table; one eligible map (prostate gland
+  ENCFF104UKJ vs RWPE1). Matched ChIA-PET excess +0.048 (p = 0.14), below the T-cell ChIA-PET excess (+0.075);
+  all-loop deficit p = 0.0019. The matched-gap pass is uninformative: the RWPE1 ChIA-PET peak call covered 84% of
+  loops (design error, recorded). Unseen ENCODE intact Hi-C maps are nearly exhausted (10 eligible).
+
 ## L4329 (28 December 2026)
 - **L4329 (3 of 4; half void)**: muscle split of the all-loop K+ pore deficit. Both non-muscle maps (breast epithelium,
   posterior vena cava) voided by the QC gate (7-11% of loops kept). Muscle side 1 of 2: esophagus muscularis lacked

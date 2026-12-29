@@ -1,0 +1,6 @@
+MAP1 /home/claude/untrusted_L4337/ENCFF104UKJ/ENCFF104UKJ.bedpe.gz tpeaks +0.0241 (p 0.3363) tchiapet +0.0752 (p 0.0492) cpeaks -0.1573 (p 0.9986) cchiapet +0.0483 (p 0.1377) all -0.1706 (p 0.0019)
+C1-1 KPORE excess at matched-ChIA-PET-anchored loops, p_upper < 0.05 FAIL
+C2-1 excess(matched ChIA-PET) > excess(matched peaks) PASS
+C3-1 excess(matched ChIA-PET) > excess(T-cell ChIA-PET) FAIL
+D-1 KPORE all-loops p_lower < 0.05 PASS
+TOTAL 2 of 4 graded
