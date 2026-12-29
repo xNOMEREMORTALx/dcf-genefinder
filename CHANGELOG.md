@@ -42,6 +42,12 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4321 (28 December 2026)
+- **L4321 (6 of 7)**: reference-gap test on three unseen tissue Hi-C maps (heart RV ENCFF792PIL, sigmoid colon
+  ENCFF894VKQ, prefrontal cortex ENCFF100GHD). KPORE excess larger with the ChIA-PET-anchor reference than the
+  CTCF-peak reference in 3 of 3 (gaps +0.014, +0.070, +0.058; mean +0.047). All-loop deficit held in colon and
+  cortex, failed in heart (p = 0.19) - its first miss in 8 blind Hi-C maps.
+
 ## L4313-L4317 (28 December 2026)
 - **L4313 (void at selection)**: lineage-aware selector (ontology immune/endothelial/cell-line exclusion, seen organs,
   size >= 1.1 MB) left one eligible map; nothing scored.

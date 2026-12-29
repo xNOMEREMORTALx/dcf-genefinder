@@ -1,0 +1,14 @@
+MAP1 /home/claude/untrusted_L4321/ENCFF792PIL/ENCFF792PIL.bedpe.gz QC (42566, 13128, 10947) -> OK
+  KPORE excess chiapet +0.0942 (p 0.0241) peaks +0.0804 (p 0.0610) gap +0.0138; all-loops -0.0526 p_lower 0.1930
+MAP2 /home/claude/untrusted_L4321/ENCFF894VKQ/ENCFF894VKQ.bedpe.gz QC (41336, 13199, 11002) -> OK
+  KPORE excess chiapet +0.0811 (p 0.0481) peaks +0.0108 (p 0.4544) gap +0.0703; all-loops -0.2031 p_lower 0.0002
+MAP3 /home/claude/untrusted_L4321/ENCFF100GHD/ENCFF100GHD.bedpe.gz QC (39624, 13396, 11091) -> OK
+  KPORE excess chiapet +0.0607 (p 0.1102) peaks +0.0027 (p 0.5207) gap +0.0580; all-loops -0.1704 p_lower 0.0013
+G1 gap = excess(chiapet) - excess(peaks) > 0 PASS
+D1 KPORE all-loops p_lower < 0.05 FAIL
+G2 gap = excess(chiapet) - excess(peaks) > 0 PASS
+D2 KPORE all-loops p_lower < 0.05 PASS
+G3 gap = excess(chiapet) - excess(peaks) > 0 PASS
+D3 KPORE all-loops p_lower < 0.05 PASS
+P  mean gap over the three maps > 0.02 (mean +0.0474) PASS
+TOTAL 6 of 7 graded
