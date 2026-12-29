@@ -1,0 +1,78 @@
+{
+ "n_seen_accessions": 147,
+ "n_seen_terms": 32,
+ "seen_organs": [
+  "arterial blood vessel",
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vagina",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "too small": 95,
+  "immune": 30,
+  "cell line": 56,
+  "seen term": 58,
+  "seen accession": 13,
+  "eligible": 43
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF792PIL",
+   "term": "right ventricle myocardium inferior",
+   "organ": "heart",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR921BHU/",
+   "size": 2492910,
+   "md5": "b0e5ee6d039777dd461ffc790b99bae3",
+   "href": "/files/ENCFF792PIL/@@download/ENCFF792PIL.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF894VKQ",
+   "term": "sigmoid colon",
+   "organ": "colon",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR123ZFD/",
+   "size": 2377958,
+   "md5": "e4478b9df133f7be552a01f122b380b5",
+   "href": "/files/ENCFF894VKQ/@@download/ENCFF894VKQ.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF100GHD",
+   "term": "dorsolateral prefrontal cortex",
+   "organ": "brain",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR165UJN/",
+   "size": 2253612,
+   "md5": "2c90359beccb6ee09e4ed6b73745b2ff",
+   "href": "/files/ENCFF100GHD/@@download/ENCFF100GHD.bedpe.gz"
+  }
+ ],
+ "void": false
+}
