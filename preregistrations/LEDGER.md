@@ -144,3 +144,10 @@
 | tools_dev/dcf_grade_L4317.py | `2001322fed817a71a9a80d061fe84f598f222028c071b05bbc6f7fa904b28f65` |
 
 **L4317 preflight (E71): cleared before hashing.** L4313 minus the seen-organ clause; predictions and method verbatim.
+
+| preregistrations/PREREGISTERED_L4321_refgap.txt | `03c05e290d4ea8b11ff98f8c6649bd7710f6422b5242024faada4e39ac86ed9f` |
+| tools_dev/dcf_select_L4321.py | `4cfac25a98f24e7b4121f27c45bd3238eef6ec072b179ba98e178fc609dc3b23` |
+| tools_dev/dcf_newcell_L4321.sh | `9bae5afa851a9ecaf5ff673248812261ad5cd9c3c4bb1698d7d6a322ec60120a` |
+| tools_dev/dcf_grade_L4321.py | `da6179ebf4ddf1185069abb978d8efbfc314e905756217186d1e1e71e96c97b5` |
+
+**L4321 preflight (E71): cleared before hashing.** Reference-gap test on three unseen Hi-C maps; the 5-of-5 descriptive gap is development and is not counted.

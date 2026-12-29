@@ -1,0 +1,26 @@
+DCF L4321 - PRE-REGISTRATION (frozen 28 December 2026, before any L4321 candidate is listed or downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. Manuscript 3; lead [L4321 reference-gap test].
+
+QUESTION. In the five newest blind Hi-C maps (HUVEC L4121; Th1, naive CD4+ T L4309; chondrocyte, aorta L4317) the
+pore-forming K+ (KPORE) excess at CTCF-anchored loops was LARGER with the T-cell ChIA-PET-anchor reference than with
+the T-cell CTCF-peak reference, 5 of 5 times (gaps +0.025, +0.071, +0.032, +0.042, +0.043). That pattern was noticed
+after looking, so it is DEVELOPMENT data and is not counted. This round tests it on three unseen maps.
+
+DEVELOPMENT DATA ALREADY SEEN: everything in L4305-L4317 (selection metadata, the six maps chosen there, their
+outputs), the HUVEC harness check, and the gap values above. No L4321 candidate has been listed.
+
+SELECTION: tools_dev/dcf_select_L4321.py = the L4317 rule unchanged (new biosample term, non-immune, non-endothelial,
+not a cell line, >= 1.1 MB, distinct first organ slims, largest first), taking the first THREE. Fewer -> void.
+REFERENCES, GENES, METHOD, QC GATE: verbatim from L4317 (T-cell 36 h peaks ENCFF258BCQ and ChIA-PET ENCFF483FUL top
+28,270; GENCODE v49 basic md5 544c7badad30a5428efee84bd7eb0553; dcf_anchor.py unchanged; seed 4321; gate >= 20,000
+loops and >= 2,000 kept per reference; KPORE resolves to 79). Runner tools_dev/dcf_newcell_L4321.sh.
+
+PREDICTIONS (7, numeric)
+  G1-G3 per map: gap = excess(KPORE, chiapet-both) - excess(KPORE, peaks-both) > 0
+  D1-D3 per map: KPORE all-loops deficit, p_lower < 0.05
+  P     mean gap over the three maps > 0.02 (only if no map is void)
+PASS RULE (a prediction counts as a pass iff its inequality holds): each G passes iff gap > 0; each D passes iff
+  p_lower < 0.05; P passes iff the mean of the three gaps > 0.02. A void map's predictions are not graded.
+PROBABILITIES before data: each G ~75%; each D ~85%; P ~60%.
+A 3-of-3 gap pass would bring the blind tally to 3 of 3 (sign-test p = 0.125 alone); the descriptive 5-of-5 is not
+added to it. Failures stand. Grader tools_dev/dcf_grade_L4321.py, applied literally.
