@@ -174,3 +174,12 @@
 | tools_dev/dcf_grade_L4333.py | `75deeea60d76e337188478dfa18cc42972dee2884d2290973803b58222c3be4c` |
 
 **L4333 preflight (E71): cleared before hashing.** Colon tissue Hi-C against a colon-lineage (Caco-2) CTCF ChIA-PET reference; reference files fixed by a largest-file rule from metadata.
+
+**L4333 result: VOID at selection** (no eligible colon map remained). Caco-2 references downloaded, md5-verified, unused.
+| preregistrations/PREREGISTERED_L4337_matchedref.txt | `a3012014d4f4a8378614e686703f2e3867b12157a3100f49c7b668efe4349b03` |
+| tools_dev/dcf_select_L4337.py | `22707ab1d3736602967b74ff04d3953b34bcc9a5a90e5ca64779722e24b933c4` |
+| tools_dev/dcf_run_L4337.py | `ca0f94d2297f864abbfc0a27642aa6b11c451ffa8230339fcd0795bbda815ccc` |
+| tools_dev/dcf_matchedref_L4337.py | `29c74eb01e4332683108268bc7d366cbd37ae6b710b2e114c2d4a60ac7b48a6f` |
+| tools_dev/dcf_grade_L4337.py | `5c704e64c3dcf38e7c5800c7fa707ab561227ed65afb8437cf1857292c3642fe` |
+
+**L4337 preflight (E71): cleared before hashing.** Lineage-matched CTCF ChIA-PET references for every organ in a frozen table.

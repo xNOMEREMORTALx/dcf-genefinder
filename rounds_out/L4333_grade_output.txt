@@ -1,0 +1,1 @@
+L4333 VOID at selection: zero eligible colon / large-intestine maps remain under the L4317 eligibility rule (exclusion counts in L4333_selection.json). Colon references (Caco-2 ENCFF973ATA, ENCFF739OAR) downloaded and md5-verified but not used.
