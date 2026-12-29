@@ -160,3 +160,10 @@
 | work_L4321/ref_chiapet.bedpe.gz | `33a633ad55184afa15e80592e35ce473a2060f9fd674449c2efa511b056f108c` |
 
 **L4325 preflight (E71): cleared before hashing.** Size-matched control for the ChIA-PET/peak reference gap; development on the eight seen maps is committed as NOT GRADED. The two reference files (built by the L4321 runner, not committed) are hashed above.
+
+| preregistrations/PREREGISTERED_L4329_musclesplit.txt | `ddeea9a5454cd3a4c7a424afaedfac376eac3d041fc95cb35baa2d61b1d99cf6` |
+| tools_dev/dcf_select_L4329.py | `7ef488cc8c0ee60d9c6c64848c232a61336cec9270634dc42a7ed416b11c505f` |
+| tools_dev/dcf_sizematch_L4329.py | `e6b9e836bca1db0b85ce28198fab91f08c5be4059a86a5824f484b3c688226e3` |
+| tools_dev/dcf_grade_L4329.py | `b0b3131136f065b2ff14c54790fff8d60d611013068157a9166825cd8ae7ec48` |
+
+**L4329 preflight (E71): cleared before hashing.** Muscle/non-muscle split of the all-loop deficit, labels from ENCODE ontology before any map is seen.

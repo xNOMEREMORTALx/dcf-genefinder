@@ -1,0 +1,28 @@
+DCF L4329 - PRE-REGISTRATION (frozen 28 December 2026, before any L4329 candidate is listed or downloaded)
+Author: Gary NOMEREMORTAL Mason. Not for medical use. Manuscript 3; lead [L4329 muscle split].
+
+QUESTION. In blind Hi-C maps the pore-forming K+ (KPORE) all-loop deficit held in 7 of 8 non-L4325 maps but failed in
+all three L4325 maps (cardiac septum, psoas, aorta) and in heart RV (L4321) - all muscle. Muscle maps also had the
+largest peak-reference excesses. Noticed after looking -> development. This round tests the split blind, with the
+muscle label assigned from ENCODE ontology BEFORE any L4329 map is seen.
+
+DEVELOPMENT DATA ALREADY SEEN: everything in L4305-L4325 (eleven maps, their outputs, the eight-map size-matched check).
+
+SELECTION: tools_dev/dcf_select_L4329.py. L4317 eligibility unchanged (new term, non-immune, non-endothelial, not a cell
+  line, >= 1.1 MB). MUSCLE iff organ_slims meets {heart, musculature of body, arterial blood vessel} or a cell slim
+  contains 'muscle' or the term contains 'muscle'/'myocard'. Two largest per class from distinct first organ slims.
+  Fewer than two in either class -> void. Runner order: MUSCLE1, MUSCLE2, NONMUSCLE1, NONMUSCLE2 (size order in class).
+METHOD: tools_dev/dcf_sizematch_L4329.py = the L4325 harness with seed 4329 (dcf_anchor.py functions unchanged; the
+  two reference files built by the L4321 runner, hashes in LEDGER under L4325; GENCODE v49 basic md5
+  544c7badad30a5428efee84bd7eb0553; 10,000 sets; 100 size-matched draws). QC gate as L4325.
+
+PREDICTIONS (9)
+  M1, M2   muscle maps:     KPORE all-loop deficit ABSENT, p_lower >= 0.05
+  N1, N2   non-muscle maps: KPORE all-loop deficit PRESENT, p_lower < 0.05
+  G1-G4    every map: gap = excess(chiapet) - excess(peaks) > 0
+  C        mean peak-reference KPORE excess, muscle pair > non-muscle pair (only if no map is void)
+PASS RULE (a prediction counts as a pass iff its inequality holds): M passes iff p_lower >= 0.05; N passes iff
+  p_lower < 0.05; G passes iff gap > 0; C passes iff mean(muscle) > mean(non-muscle). Void maps are not graded.
+PROBABILITIES before data: each M ~60%; each N ~75%; each G ~80%; C ~65%.
+Interpretation fixed in advance: the muscle split is supported iff M1, M2, N1, N2 all pass. Failures stand.
+Grader tools_dev/dcf_grade_L4329.py, applied literally. Descriptive only: the size-matched percentile per map.
