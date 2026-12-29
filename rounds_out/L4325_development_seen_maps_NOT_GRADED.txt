@@ -1,0 +1,8 @@
+ENCFF174NVV.bedpe.gz | peaks 27123 chiapet 21171 shared 15942 (0.75 of chiapet) | ex_peaks +0.0496 ex_chiapet +0.0738 | size-matched peak draws mean +0.0534 sd 0.0135 | ex_chiapet percentile 0.980 | 27s
+ENCFF188KGZ.bedpe.gz | peaks 32099 chiapet 31138 shared 19617 (0.63 of chiapet) | ex_peaks -0.0080 ex_chiapet +0.0627 | size-matched peak draws mean -0.0079 sd 0.0045 | ex_chiapet percentile 1.000 | 26s
+ENCFF810NRJ.bedpe.gz | peaks 35063 chiapet 32312 shared 21599 (0.67 of chiapet) | ex_peaks +0.0359 ex_chiapet +0.0667 | size-matched peak draws mean +0.0298 sd 0.0093 | ex_chiapet percentile 1.000 | 21s
+ENCFF690AIY.bedpe.gz | peaks 19624 chiapet 14446 shared 11584 (0.80 of chiapet) | ex_peaks +0.0586 ex_chiapet +0.1009 | size-matched peak draws mean +0.0516 sd 0.0187 | ex_chiapet percentile 1.000 | 16s
+ENCFF871QSX.bedpe.gz | peaks 14230 chiapet 12947 shared 9081 (0.70 of chiapet) | ex_peaks +0.0113 ex_chiapet +0.0544 | size-matched peak draws mean +0.0086 sd 0.0117 | ex_chiapet percentile 1.000 | 16s
+ENCFF100GHD.bedpe.gz | peaks 13396 chiapet 11091 shared 8598 (0.78 of chiapet) | ex_peaks +0.0034 ex_chiapet +0.0599 | size-matched peak draws mean +0.0026 sd 0.0169 | ex_chiapet percentile 1.000 | 16s
+ENCFF792PIL.bedpe.gz | peaks 13128 chiapet 10947 shared 8546 (0.78 of chiapet) | ex_peaks +0.0809 ex_chiapet +0.0938 | size-matched peak draws mean +0.0671 sd 0.0189 | ex_chiapet percentile 0.960 | 17s
+ENCFF894VKQ.bedpe.gz | peaks 13199 chiapet 11002 shared 8440 (0.77 of chiapet) | ex_peaks +0.0109 ex_chiapet +0.0804 | size-matched peak draws mean +0.0037 sd 0.0175 | ex_chiapet percentile 1.000 | 17s

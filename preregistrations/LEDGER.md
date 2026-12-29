@@ -151,3 +151,12 @@
 | tools_dev/dcf_grade_L4321.py | `da6179ebf4ddf1185069abb978d8efbfc314e905756217186d1e1e71e96c97b5` |
 
 **L4321 preflight (E71): cleared before hashing.** Reference-gap test on three unseen Hi-C maps; the 5-of-5 descriptive gap is development and is not counted.
+
+| preregistrations/PREREGISTERED_L4325_sizematch.txt | `1c66fcb0c7cf749f2d63550bb68f3f364721a3411d6ef212e59c40b7946e30af` |
+| tools_dev/dcf_select_L4325.py | `befc5ed25acbe03160dff45f717ca06c539b980a34b33f0544d916b651246aed` |
+| tools_dev/dcf_sizematch_L4325.py | `bc05d38906752c1437e9d8797a368f130628a17b27cbd75c60881b3c8fee388b` |
+| tools_dev/dcf_grade_L4325.py | `01a29eb4e527b70b5d73f0157c97c831fb5ef5f5a17ad96bf86a01d08a5b2133` |
+| work_L4321/ref_peaks.bedpe.gz | `09dc7079121d910d3abb92641b0c58d9948e04c23cfc8d9348848857bb3547c5` |
+| work_L4321/ref_chiapet.bedpe.gz | `33a633ad55184afa15e80592e35ce473a2060f9fd674449c2efa511b056f108c` |
+
+**L4325 preflight (E71): cleared before hashing.** Size-matched control for the ChIA-PET/peak reference gap; development on the eight seen maps is committed as NOT GRADED. The two reference files (built by the L4321 runner, not committed) are hashed above.
