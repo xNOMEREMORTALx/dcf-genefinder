@@ -1,0 +1,27 @@
+{
+ "n_seen_accessions": 133,
+ "n_seen_terms": 33,
+ "n_candidates_raw": 295,
+ "n_eligible": 203,
+ "chosen": [
+  {
+   "accession": "ENCFF710BVY",
+   "term": "uterus",
+   "dataset": "/experiments/ENCSR008CUR/",
+   "size": 322389,
+   "preferred": true,
+   "md5": "56158f7989bc6e84dc1bda573020b0d3",
+   "href": "/files/ENCFF710BVY/@@download/ENCFF710BVY.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF759VFU",
+   "term": "esophagus squamous epithelium",
+   "dataset": "/experiments/ENCSR015CVF/",
+   "size": 507936,
+   "preferred": true,
+   "md5": "0bbed64ecc9e5bcb7dc666fe6246dea6",
+   "href": "/files/ENCFF759VFU/@@download/ENCFF759VFU.bedpe.gz"
+  }
+ ],
+ "void": false
+}

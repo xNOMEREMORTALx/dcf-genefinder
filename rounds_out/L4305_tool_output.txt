@@ -1,0 +1,81 @@
+QC map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz loops 5938
+QC   ref ref_peaks.bedpe.gz both-anchor loops kept 2953
+QC   ref ref_chiapet.bedpe.gz both-anchor loops kept 2853
+QC map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz loops 9391
+QC   ref ref_peaks.bedpe.gz both-anchor loops kept 5218
+QC   ref ref_chiapet.bedpe.gz both-anchor loops kept 4744
+######## MAP /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz
+== KPORE peaks-both
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.0932
+genes 79 (missing from GTF: none)
+T_obs 0.1266 null mean 0.0873 sd 0.0315 excess +0.0392 p_upper 0.1480 p_lower 0.9182
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.1097 (L4053)
+== KPORE chiapet-both
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.0914
+genes 79 (missing from GTF: none)
+T_obs 0.1392 null mean 0.0815 sd 0.0307 excess +0.0577 p_upper 0.0535 p_lower 0.9748
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.0318 (L4053)
+== KPORE all-loops
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.1782
+genes 79 (missing from GTF: none)
+T_obs 0.2025 null mean 0.1754 sd 0.0423 excess +0.0272 p_upper 0.3024 p_lower 0.7905
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.2630 (L4053)
+== Kaux peaks-both
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.0932
+genes 17 (missing from GTF: none)
+T_obs 0.0000 null mean 0.0873 sd 0.0668 excess -0.0873 p_upper 1.0000 p_lower 0.2034
+balance (members minus matched controls, SD units): z log length +0.014, z log density -0.005
+effective distinct controls 836.2 for 17 genes; variance-inflated p_upper_adj 0.9023 (L4053)
+== Kv peaks-both
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.0932
+genes 40 (missing from GTF: none)
+T_obs 0.1250 null mean 0.0935 sd 0.0454 excess +0.0315 p_upper 0.3153 p_lower 0.8368
+balance (members minus matched controls, SD units): z log length +0.008, z log density -0.003
+effective distinct controls 1531.4 for 40 genes; variance-inflated p_upper_adj 0.2465 (L4053)
+== nonKv peaks-both
+map /home/claude/untrusted_L4305/ENCFF710BVY/ENCFF710BVY.bedpe.gz anchor share (all genes) 0.0932
+genes 39 (missing from GTF: none)
+T_obs 0.1282 null mean 0.0802 sd 0.0429 excess +0.0480 p_upper 0.1943 p_lower 0.9134
+balance (members minus matched controls, SD units): z log length +0.002, z log density -0.011
+effective distinct controls 1826.4 for 39 genes; variance-inflated p_upper_adj 0.1337 (L4053)
+######## MAP /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz
+== KPORE peaks-both
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.1373
+genes 79 (missing from GTF: none)
+T_obs 0.2152 null mean 0.1278 sd 0.0374 excess +0.0874 p_upper 0.0200 p_lower 0.9895
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.0106 (L4053)
+== KPORE chiapet-both
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.1245
+genes 79 (missing from GTF: none)
+T_obs 0.2405 null mean 0.1095 sd 0.0346 excess +0.1310 p_upper 0.0008 p_lower 1.0000
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.0001 (L4053)
+== KPORE all-loops
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.2355
+genes 79 (missing from GTF: none)
+T_obs 0.2785 null mean 0.2332 sd 0.0471 excess +0.0453 p_upper 0.2066 p_lower 0.8597
+balance (members minus matched controls, SD units): z log length +0.005, z log density -0.007
+effective distinct controls 2910.9 for 79 genes; variance-inflated p_upper_adj 0.1714 (L4053)
+== Kaux peaks-both
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.1373
+genes 17 (missing from GTF: none)
+T_obs 0.1176 null mean 0.1436 sd 0.0846 excess -0.0260 p_upper 0.7241 p_lower 0.5460
+balance (members minus matched controls, SD units): z log length +0.014, z log density -0.005
+effective distinct controls 836.2 for 17 genes; variance-inflated p_upper_adj 0.6194 (L4053)
+== Kv peaks-both
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.1373
+genes 40 (missing from GTF: none)
+T_obs 0.2500 null mean 0.1379 sd 0.0537 excess +0.1121 p_upper 0.0403 p_lower 0.9839
+balance (members minus matched controls, SD units): z log length +0.008, z log density -0.003
+effective distinct controls 1531.4 for 40 genes; variance-inflated p_upper_adj 0.0198 (L4053)
+== nonKv peaks-both
+map /home/claude/untrusted_L4305/ENCFF759VFU/ENCFF759VFU.bedpe.gz anchor share (all genes) 0.1373
+genes 39 (missing from GTF: none)
+T_obs 0.1795 null mean 0.1173 sd 0.0513 excess +0.0622 p_upper 0.1689 p_lower 0.9230
+balance (members minus matched controls, SD units): z log length +0.002, z log density -0.011
+effective distinct controls 1826.4 for 39 genes; variance-inflated p_upper_adj 0.1149 (L4053)
+END
