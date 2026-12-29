@@ -1,0 +1,67 @@
+{
+ "n_seen_accessions": 143,
+ "n_seen_terms": 30,
+ "seen_organs": [
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vagina",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "too small": 95,
+  "immune": 30,
+  "cell line": 56,
+  "seen term": 56,
+  "seen accession": 11,
+  "eligible": 47
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF690AIY",
+   "term": "chondrocyte",
+   "organ": "connective tissue",
+   "classification": "in vitro differentiated cells",
+   "dataset": "/experiments/ENCSR317GNS/",
+   "size": 3537787,
+   "md5": "dce5c0c51c069469c32331aa226065ee",
+   "href": "/files/ENCFF690AIY/@@download/ENCFF690AIY.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF871QSX",
+   "term": "ascending aorta",
+   "organ": "arterial blood vessel",
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR464RYO/",
+   "size": 3514721,
+   "md5": "0436ecaeab948809eabbac4ffdd99e94",
+   "href": "/files/ENCFF871QSX/@@download/ENCFF871QSX.bedpe.gz"
+  }
+ ],
+ "void": false
+}
