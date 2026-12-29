@@ -1,0 +1,27 @@
+{
+ "n_seen_accessions": 137,
+ "n_seen_terms": 35,
+ "n_candidates_raw": 295,
+ "n_eligible": 199,
+ "chosen": [
+  {
+   "accession": "ENCFF188KGZ",
+   "term": "activated t-helper 1 cell",
+   "dataset": "/experiments/ENCSR902BCW/",
+   "size": 8825130,
+   "preferred": false,
+   "md5": "ee65b532d7a6d2ddf71eada4cca61307",
+   "href": "/files/ENCFF188KGZ/@@download/ENCFF188KGZ.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF810NRJ",
+   "term": "naive thymus-derived cd4-positive, alpha-beta t cell",
+   "dataset": "/experiments/ENCSR458VJJ/",
+   "size": 8210189,
+   "preferred": false,
+   "md5": "91311cae977b626c146fc4cfd5d99307",
+   "href": "/files/ENCFF810NRJ/@@download/ENCFF810NRJ.bedpe.gz"
+  }
+ ],
+ "void": false
+}
