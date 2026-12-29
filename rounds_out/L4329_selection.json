@@ -1,0 +1,92 @@
+{
+ "n_seen_accessions": 159,
+ "n_seen_terms": 38,
+ "seen_organs": [
+  "arterial blood vessel",
+  "blood",
+  "blood vessel",
+  "bodily fluid",
+  "brain",
+  "colon",
+  "connective tissue",
+  "endocrine gland",
+  "epithelium",
+  "esophagus",
+  "exocrine gland",
+  "extraembryonic component",
+  "heart",
+  "intestine",
+  "kidney",
+  "large intestine",
+  "limb",
+  "liver",
+  "lung",
+  "mammary gland",
+  "musculature of body",
+  "penis",
+  "placenta",
+  "prostate gland",
+  "skin of body",
+  "spinal cord",
+  "uterus",
+  "vagina",
+  "vasculature",
+  "vein"
+ ],
+ "n_candidates_raw": 295,
+ "exclusion_counts": {
+  "too small": 90,
+  "immune": 30,
+  "cell line": 56,
+  "seen term": 72,
+  "seen accession": 19,
+  "eligible": 28
+ },
+ "chosen": [
+  {
+   "accession": "ENCFF803NGZ",
+   "term": "heart right ventricle",
+   "organ": "heart",
+   "muscle": true,
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR591SNM/",
+   "size": 1867006,
+   "md5": "d2be4cd3f8361ed80620cfb136a71a8b",
+   "href": "/files/ENCFF803NGZ/@@download/ENCFF803NGZ.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF205VCR",
+   "term": "esophagus muscularis mucosa",
+   "organ": "esophagus",
+   "muscle": true,
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR274FJN/",
+   "size": 1432059,
+   "md5": "97744a6b95d4c64c8ee35bcf85ade0c7",
+   "href": "/files/ENCFF205VCR/@@download/ENCFF205VCR.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF130RBO",
+   "term": "breast epithelium",
+   "organ": "breast",
+   "muscle": false,
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR326YHP/",
+   "size": 1759249,
+   "md5": "c8b47473b8f1e6aa3f3d7bd4fee5bc4d",
+   "href": "/files/ENCFF130RBO/@@download/ENCFF130RBO.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF741TCB",
+   "term": "posterior vena cava",
+   "organ": "blood vessel",
+   "muscle": false,
+   "classification": "tissue",
+   "dataset": "/experiments/ENCSR500AJN/",
+   "size": 1739456,
+   "md5": "1c2e03573884ee36369273edaa8555f2",
+   "href": "/files/ENCFF741TCB/@@download/ENCFF741TCB.bedpe.gz"
+  }
+ ],
+ "void": false
+}
