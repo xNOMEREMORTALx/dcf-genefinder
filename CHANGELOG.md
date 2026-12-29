@@ -42,6 +42,12 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4329 (28 December 2026)
+- **L4329 (3 of 4; half void)**: muscle split of the all-loop K+ pore deficit. Both non-muscle maps (breast epithelium,
+  posterior vena cava) voided by the QC gate (7-11% of loops kept). Muscle side 1 of 2: esophagus muscularis lacked
+  the deficit, a second heart RV map (ENCFF803NGZ) showed it (p = 0.012) - the muscle pattern looks like sample
+  variation. Reference gap held in both maps: 7 of 8 blind across L4321-L4329.
+
 ## L4325 (28 December 2026)
 - **L4325 (4 of 9)**: size-matched control for the ChIA-PET/peak reference gap on three unseen muscle-tissue maps
   (cardiac septum ENCFF196RRU, psoas ENCFF641ZDO, aorta ENCFF956KNN). ChIA-PET excess beat all 100 size-matched

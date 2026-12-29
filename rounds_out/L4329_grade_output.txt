@@ -1,0 +1,9 @@
+MUSCLE1    /home/claude/untrusted_L4329/ENCFF803NGZ/ENCFF803NGZ.bedpe.gz ex_peaks +0.0245 ex_chiapet +0.0791 pct 1.000 all -0.1328 p_lower 0.0116
+MUSCLE2    /home/claude/untrusted_L4329/ENCFF205VCR/ENCFF205VCR.bedpe.gz ex_peaks +0.0772 ex_chiapet +0.1006 pct 0.970 all -0.0373 p_lower 0.2865
+NONMUSCLE1 /home/claude/untrusted_L4329/ENCFF130RBO/ENCFF130RBO.bedpe.gz VOID
+NONMUSCLE2 /home/claude/untrusted_L4329/ENCFF741TCB/ENCFF741TCB.bedpe.gz VOID
+M-MUSCLE1 all-loop deficit ABSENT, p_lower >= 0.05 FAIL
+G-MUSCLE1 gap excess(chiapet) - excess(peaks) > 0 PASS
+M-MUSCLE2 all-loop deficit ABSENT, p_lower >= 0.05 PASS
+G-MUSCLE2 gap excess(chiapet) - excess(peaks) > 0 PASS
+TOTAL 3 of 4 graded
