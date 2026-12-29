@@ -42,6 +42,12 @@
 - dcf_visualmic: rolling mode uses a 31-frame median reference and can calibrate ROW_FRACTION from a known tone (L4065).
 - v2.33 adopted (L4085-L4093 report): frameshift scan from 100 kb; gene calls byte-identical to v2.32 on NC_000932 and NC_005816.
 
+## L4325 (28 December 2026)
+- **L4325 (4 of 9)**: size-matched control for the ChIA-PET/peak reference gap on three unseen muscle-tissue maps
+  (cardiac septum ENCFF196RRU, psoas ENCFF641ZDO, aorta ENCFF956KNN). ChIA-PET excess beat all 100 size-matched
+  peak subsets in septum and psoas (identity, not count), not in aorta; gap 2 of 3 (5 of 6 blind overall); the
+  all-loop deficit failed in all three muscle maps (descriptive muscle-split lead L4329).
+
 ## L4321 (28 December 2026)
 - **L4321 (6 of 7)**: reference-gap test on three unseen tissue Hi-C maps (heart RV ENCFF792PIL, sigmoid colon
   ENCFF894VKQ, prefrontal cortex ENCFF100GHD). KPORE excess larger with the ChIA-PET-anchor reference than the
