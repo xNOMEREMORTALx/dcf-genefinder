@@ -1,0 +1,53 @@
+DCF L4333 - Leads E99 (where does the Delta effect switch on?), E79 (third independent set), E91 (does S add
+ to GC at high GC, at n = 40?) and E98 (is the rate sub-linear in Delta?).
+Gary NOMEREMORTAL Mason - frozen 2027-01-01 BEFORE any genome for this round was selected, fetched or measured.
+
+LABELS. E98 and E99 were first written as E92 and E93 in the L4329 report; those labels were already used in
+ dcf-math, so they were relabelled with an erratum before this round. The E-series is shared by both repos.
+
+WHY THIS ROUND EXISTS. L4329 (4 of 6) replicated L4305: in the GC-rich band Delta_median orders the switch rate
+ after GC control (partial rho = +0.576, p = 0.004). It failed in the AT-rich band (-0.170) and failed the E79
+ proportionality test (ln-ln slope 0.255, CI [-0.037, 0.604], not containing 1). E91 passed only at p = 0.0527.
+ The open questions are (a) whether the effect is present in the middle of the GC range, (b) whether it holds
+ a third time, (c) whether S adds to GC with more power, and (d) whether the slope is reliably below 1.
+ ALL L4305 AND L4329 FIGURES ARE DEVELOPMENT DATA. Thresholds below are conventional (p < 0.05) or
+ mechanism-implied (slope 1). The DIRECTION of P4 (S adds positively) is taken from the development data and
+ that is declared here; its threshold is conventional.
+
+DATA, SELECTION. tools_dev/dcf_select.py (E90 library; SHA-256 checked by the harness), unchanged since L4329:
+ all complete, reference-only bacterial assemblies (taxon 2), 1-12 Mb; drop genera in seen_names.txt (now 350
+ lines, including all L4305 and L4329 genera) and table-4 genera, dropped not swapped; one assembly per genus
+ (accession sorting first); sort by accession; take the first N.
+   MID band:     reported gc_percent 45.0-58.0, N = 30
+   GC-rich band: reported gc_percent 63.0-76.0, N = 40
+ Each download goes into its own new directory; accepted only on content checks and the genus re-check.
+ SCORING BAND MEMBERSHIP from GC recomputed from the sequence: MID 0.45-0.58, GC-rich 0.63-0.76.
+
+MEASUREMENT. ident(), genus_seen(), analyse() imported unmodified from tools_dev/dcf_bands_L4305.py (SHA-256
+ checked). Rate = switches per 1,000 homopolymer runs, dcf_genefinder_mobile.py v2.35 --draft.
+
+STATISTICS. Identical to L4329 except the seed: partial Spearman = Pearson of residuals after regressing
+ rank(x) and rank(rate) on rank(GC); 10,000 permutations of the x-residuals; ln-ln OLS slope with 2,000
+ bootstrap resamples of genomes; seed 4333 throughout.
+
+QUALITY GATES (E84). Fewer than 10 scored genomes overall VOIDS the round. MID predictions need MID n >= 10;
+ GC-rich predictions (P3-P6) need GC-rich n >= 30 (the point of this round is power); below that they FAIL.
+
+PREDICTIONS.
+ P1 [E99] In the MID band, partial rho(Delta_median, rate | GC) > 0 with one-sided p < 0.05. 40%.
+ P2 [validity for P1] In the MID band, |rho(GC, rate)| < 0.5. 50%. If P2 fails, P1 is reported, not interpreted.
+ P3 [E79, third set] In the GC-rich band, partial rho(Delta_median, rate | GC) > 0, one-sided p < 0.05. 75%.
+ P4 [E91 at n = 40] In the GC-rich band, partial rho(phase_S, rate | GC) > 0, one-sided p < 0.05. 60%.
+    This is the REVERSE of L4329's P3 (which predicted redundancy). I am now predicting S adds to GC.
+ P5 [E98 sub-linear] In the GC-rich band, ln(rate)-on-ln(Delta_median) slope point estimate > 0 AND 95%
+    bootstrap CI upper bound < 1. 65%. A pass means the rate is reliably less than proportional to Delta.
+ P6 [validity for P3-P5] In the GC-rich band, |rho(GC, rate)| < 0.5. 55%. If P6 fails, P3-P5 are reported,
+    and the partial correlations (which remove GC explicitly) are still read; P5 is not interpreted.
+ P7 [method] MID n >= 10 and GC-rich n >= 30 scored. 85%.
+
+CONSEQUENCE. P1 with P2 decides whether the Delta effect extends into mid GC (E99). P3 decides whether E79's
+ ordering claim holds on a third set. P4 decides E91. P5 decides E98. No change to the gene finder (v2.35)
+ or its penalties follows from this round; it is diagnostic.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving genera and accessions are added to the seen lists.
+SELECTOR dcf_select.py; HARNESS dcf_mid_L4333.py; GRADER dcf_grade_L4333.py. Raw output committed to
+ rounds_out/ before grading. Failures stand.

@@ -45,8 +45,12 @@ The selector found **489 unseen GC-rich and 506 unseen AT-rich genera** after dr
 - **Round scores 4 of 6. Gene finder unchanged (v2.35).**
 
 ## Potential leads for future research
-- **[E92 sub-linear mechanism]** The slope is ~0.3 on two sets, not 1. Pre-register a model where the penalty is paid against Δ *only over the homopolymer run length*, predicting slope = mean run length / recoup length. Fix the prediction from first principles before fetching.
-- **[E93 why only at high GC]** Δ orders the rate above GC 0.63 and not below 0.43. Test the intermediate band (0.45–0.58) with the E90 selector: predict where the effect switches on.
+- **[E98 sub-linear mechanism]** The slope is ~0.3 on two sets, not 1. Pre-register a model where the penalty is paid against Δ *only over the homopolymer run length*, predicting slope = mean run length / recoup length. Fix the prediction from first principles before fetching.
+- **[E99 why only at high GC]** Δ orders the rate above GC 0.63 and not below 0.43. Test the intermediate band (0.45–0.58) with the E90 selector: predict where the effect switches on.
 - **[E91 re-test at n = 40]** Pool not allowed (L4305 is seen). Run a fresh 40-genome GC-rich set; the current borderline p needs more power, not another n = 20 draw.
 - **[E88 carried]** *Orientia* repetitive-genome outlier still unexplained; select ≥ 10 repetitive genomes on a measured repeat statistic via `dcf_select.py` plus a post-fetch repeat filter.
 - **[Record]** The running total (720 of 1,001 at 12 Dec) still needs a refresh from both LEDGERs; L4329 adds 4 passes of 6.
+
+
+---
+**Erratum (1 January 2027, before L4333).** The two new leads above were first labelled E92 and E93, which were already in use in dcf-math (the E-series is shared across both repos). They are relabelled **E98** and **E99**. No graded content is affected.

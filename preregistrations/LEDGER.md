@@ -131,3 +131,15 @@
 | tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
 
 **L4329 pre-registration (E89/E79/E91, first round using the E90 selector library).** Measurement is imported unmodified from the frozen L4305 harness (hash re-listed above and checked at run time). Thresholds are conventional (p < 0.05) or mechanism-implied (slope = 1), none set from L4305 figures. Declared: after the pre-registration text was written and before hashing, the grader was dry-run on the seen L4305 output to check it runs (development, not graded; it reproduced L4305 plain rho values); the predictions were not edited after that dry run.
+
+## L4333 (frozen 1 Jan 2027, before any genome for this round was selected or fetched)
+
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4333_midband.txt | `e2a9019c556456cd8a8681a3e7ef6fc98062c771d3e6d6d54325531ffac1b0db` |
+| tools_dev/dcf_select.py | `15343b826827c2424b299e4d9f8f2204ff6616217669f0f2dc70cec221d8b1cc` |
+| tools_dev/dcf_mid_L4333.py | `a3f0c4b3c9e3021afdf8ab5bbca162d914c731d154693fad27ebee4f8b75d9d9` |
+| tools_dev/dcf_grade_L4333.py | `1b4b40b8533483d247b09d64e38b774791fa32a7aee20f65e7b031cf1121a951` |
+| tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
+
+**L4333 pre-registration (E99 mid band, E79 third set, E91 at n = 40, E98 sub-linear slope).** Selector and measurement unchanged and hash-checked at run time. E98/E99 relabelled from the colliding E92/E93 in the L4329 report (erratum appended there). The grader was not run on any data before hashing.
