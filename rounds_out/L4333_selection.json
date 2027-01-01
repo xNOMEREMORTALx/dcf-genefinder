@@ -1,0 +1,446 @@
+{
+ "selection_log": {
+  "pages_scanned": 70,
+  "candidates_after_length_filter": 6666,
+  "mid": {
+   "in_band": 1445,
+   "dropped_excluded": 29,
+   "dropped_genus_seen": 392,
+   "distinct_unseen_genera": 553,
+   "taken": 30
+  },
+  "gc_rich": {
+   "in_band": 1920,
+   "dropped_excluded": 7,
+   "dropped_genus_seen": 920,
+   "distinct_unseen_genera": 468,
+   "taken": 40
+  }
+ },
+ "selected": {
+  "mid": [
+   {
+    "accession": "GCF_000006925.2",
+    "organism_name": "Shigella flexneri 2a str. 301",
+    "gc_percent": 50.5,
+    "length": 4828820
+   },
+   {
+    "accession": "GCF_000006945.2",
+    "organism_name": "Salmonella enterica subsp. enterica serovar Typhimurium str. LT2",
+    "gc_percent": 52.0,
+    "length": 4951383
+   },
+   {
+    "accession": "GCF_000008465.1",
+    "organism_name": "Idiomarina loihiensis L2TR",
+    "gc_percent": 47.0,
+    "length": 2839318
+   },
+   {
+    "accession": "GCF_000009065.1",
+    "organism_name": "Yersinia pestis CO92",
+    "gc_percent": 47.5,
+    "length": 4829855
+   },
+   {
+    "accession": "GCF_000009365.1",
+    "organism_name": "Alcanivorax borkumensis SK2",
+    "gc_percent": 54.5,
+    "length": 3120143
+   },
+   {
+    "accession": "GCF_000010085.1",
+    "organism_name": "Sodalis glossinidius str. 'morsitans'",
+    "gc_percent": 54.5,
+    "length": 4292502
+   },
+   {
+    "accession": "GCF_000012485.1",
+    "organism_name": "Pelodictyon luteolum DSM 273",
+    "gc_percent": 57.5,
+    "length": 2364842
+   },
+   {
+    "accession": "GCF_000012805.1",
+    "organism_name": "Nitrosococcus oceani ATCC 19707",
+    "gc_percent": 50.5,
+    "length": 3522111
+   },
+   {
+    "accession": "GCF_000012985.1",
+    "organism_name": "Hahella chejuensis KCTC 2396",
+    "gc_percent": 54.0,
+    "length": 7215267
+   },
+   {
+    "accession": "GCF_000013665.1",
+    "organism_name": "Saccharophagus degradans 2-40",
+    "gc_percent": 46.0,
+    "length": 5057531
+   },
+   {
+    "accession": "GCF_000013705.1",
+    "organism_name": "Methylobacillus flagellatus KT",
+    "gc_percent": 55.5,
+    "length": 2971517
+   },
+   {
+    "accession": "GCF_000014865.1",
+    "organism_name": "Magnetococcus marinus MC-1",
+    "gc_percent": 54.0,
+    "length": 4719581
+   },
+   {
+    "accession": "GCF_000016285.1",
+    "organism_name": "Allorhizobium ampelinum S4",
+    "gc_percent": 57.5,
+    "length": 6320946
+   },
+   {
+    "accession": "GCF_000016345.1",
+    "organism_name": "Polynucleobacter asymbioticus QLW-P1DMWA-1",
+    "gc_percent": 45.0,
+    "length": 2159490
+   },
+   {
+    "accession": "GCF_000016745.1",
+    "organism_name": "Geotalea uraniireducens Rf4",
+    "gc_percent": 54.0,
+    "length": 5136364
+   },
+   {
+    "accession": "GCF_000018045.1",
+    "organism_name": "Citrobacter koseri ATCC BAA-895",
+    "gc_percent": 54.0,
+    "length": 4735357
+   },
+   {
+    "accession": "GCF_000018105.1",
+    "organism_name": "Acaryochloris marina MBIC11017",
+    "gc_percent": 47.0,
+    "length": 8361599
+   },
+   {
+    "accession": "GCF_000018885.1",
+    "organism_name": "Renibacterium salmoninarum ATCC 33209",
+    "gc_percent": 56.5,
+    "length": 3155250
+   },
+   {
+    "accession": "GCF_000019165.1",
+    "organism_name": "Heliomicrobium modesticaldum Ice1",
+    "gc_percent": 57.0,
+    "length": 3075407
+   },
+   {
+    "accession": "GCF_000019225.1",
+    "organism_name": "Cellvibrio japonicus Ueda107",
+    "gc_percent": 52.0,
+    "length": 4576573
+   },
+   {
+    "accession": "GCF_000019665.1",
+    "organism_name": "Methylacidiphilum infernorum V4",
+    "gc_percent": 45.5,
+    "length": 2287145
+   },
+   {
+    "accession": "GCF_000019845.1",
+    "organism_name": "Beijerinckia indica subsp. indica ATCC 9039",
+    "gc_percent": 57.0,
+    "length": 4418616
+   },
+   {
+    "accession": "GCF_000020385.1",
+    "organism_name": "Trichlorobacter lovleyi SZ",
+    "gc_percent": 54.5,
+    "length": 3994874
+   },
+   {
+    "accession": "GCF_000020525.1",
+    "organism_name": "Chloroherpeton thalassium ATCC 35110",
+    "gc_percent": 45.0,
+    "length": 3293456
+   },
+   {
+    "accession": "GCF_000020625.1",
+    "organism_name": "Prosthecochloris aestuarii DSM 271",
+    "gc_percent": 50.0,
+    "length": 2579695
+   },
+   {
+    "accession": "GCF_000020945.1",
+    "organism_name": "Coprothermobacter proteolyticus DSM 5265",
+    "gc_percent": 45.0,
+    "length": 1424912
+   },
+   {
+    "accession": "GCF_000023065.1",
+    "organism_name": "Tolumonas auensis DSM 9187",
+    "gc_percent": 49.0,
+    "length": 3471292
+   },
+   {
+    "accession": "GCF_000023125.1",
+    "organism_name": "Dyadobacter fermentans DSM 18053",
+    "gc_percent": 51.5,
+    "length": 6967790
+   },
+   {
+    "accession": "GCF_000023445.1",
+    "organism_name": "Maridesulfovibrio salexigens DSM 2638",
+    "gc_percent": 47.0,
+    "length": 4289847
+   },
+   {
+    "accession": "GCF_000023565.1",
+    "organism_name": "Dickeya chrysanthemi Ech1591",
+    "gc_percent": 54.5,
+    "length": 4813854
+   }
+  ],
+  "gc_rich": [
+   {
+    "accession": "GCF_000024845.1",
+    "organism_name": "Rhodothermus marinus DSM 4252",
+    "gc_percent": 64.5,
+    "length": 3386737
+   },
+   {
+    "accession": "GCF_000024865.1",
+    "organism_name": "Streptosporangium roseum DSM 43021",
+    "gc_percent": 71.0,
+    "length": 10369518
+   },
+   {
+    "accession": "GCF_000024905.1",
+    "organism_name": "Thermanaerovibrio acidaminovorans DSM 6589",
+    "gc_percent": 64.0,
+    "length": 1848474
+   },
+   {
+    "accession": "GCF_000024925.1",
+    "organism_name": "Sanguibacter keddieii DSM 10542",
+    "gc_percent": 72.0,
+    "length": 4253413
+   },
+   {
+    "accession": "GCF_000024965.1",
+    "organism_name": "Xylanimonas cellulosilytica DSM 15894",
+    "gc_percent": 72.5,
+    "length": 3831380
+   },
+   {
+    "accession": "GCF_000024985.1",
+    "organism_name": "Sphaerobacter thermophilus DSM 20745",
+    "gc_percent": 68.0,
+    "length": 3993764
+   },
+   {
+    "accession": "GCF_000025265.1",
+    "organism_name": "Conexibacter woesei DSM 14684",
+    "gc_percent": 72.5,
+    "length": 6359369
+   },
+   {
+    "accession": "GCF_000025345.1",
+    "organism_name": "Geodermatophilus obscurus DSM 43160",
+    "gc_percent": 74.0,
+    "length": 5322497
+   },
+   {
+    "accession": "GCF_000025485.1",
+    "organism_name": "Allochromatium vinosum DSM 180",
+    "gc_percent": 64.0,
+    "length": 3669074
+   },
+   {
+    "accession": "GCF_000025965.1",
+    "organism_name": "Aromatoleum aromaticum EbN1",
+    "gc_percent": 64.5,
+    "length": 4727255
+   },
+   {
+    "accession": "GCF_000055785.1",
+    "organism_name": "Chromohalobacter israelensis DSM 3043",
+    "gc_percent": 64.0,
+    "length": 3696649
+   },
+   {
+    "accession": "GCF_000069185.1",
+    "organism_name": "Mycobacteroides abscessus ATCC 19977",
+    "gc_percent": 64.0,
+    "length": 5090491
+   },
+   {
+    "accession": "GCF_000091125.1",
+    "organism_name": "Sphingobium indicum UT26S",
+    "gc_percent": 65.0,
+    "length": 4424862
+   },
+   {
+    "accession": "GCF_000092425.1",
+    "organism_name": "Truepera radiovictrix DSM 17093",
+    "gc_percent": 68.0,
+    "length": 3260398
+   },
+   {
+    "accession": "GCF_000092645.1",
+    "organism_name": "Thermobispora bispora DSM 43833",
+    "gc_percent": 72.5,
+    "length": 4189976
+   },
+   {
+    "accession": "GCF_000092825.1",
+    "organism_name": "Segniliparus rotundus DSM 44985",
+    "gc_percent": 67.0,
+    "length": 3157527
+   },
+   {
+    "accession": "GCF_000092885.1",
+    "organism_name": "Paraburkholderia atlantica",
+    "gc_percent": 63.5,
+    "length": 7884858
+   },
+   {
+    "accession": "GCF_000092925.1",
+    "organism_name": "Ancylobacter novellus DSM 506",
+    "gc_percent": 68.0,
+    "length": 4765023
+   },
+   {
+    "accession": "GCF_000143845.1",
+    "organism_name": "Olsenella uli DSM 7084",
+    "gc_percent": 64.5,
+    "length": 2051896
+   },
+   {
+    "accession": "GCF_000143965.1",
+    "organism_name": "Desulfarculus baarsii DSM 2075",
+    "gc_percent": 65.5,
+    "length": 3655731
+   },
+   {
+    "accession": "GCF_000145235.1",
+    "organism_name": "Micromonospora aurantiaca ATCC 27029",
+    "gc_percent": 73.0,
+    "length": 7025559
+   },
+   {
+    "accession": "GCF_000166135.1",
+    "organism_name": "Pseudofrankia inefficax",
+    "gc_percent": 72.5,
+    "length": 8815781
+   },
+   {
+    "accession": "GCF_000176035.2",
+    "organism_name": "Mesorhizobium opportunistum WSM2075",
+    "gc_percent": 63.0,
+    "length": 6884444
+   },
+   {
+    "accession": "GCF_000176855.2",
+    "organism_name": "Paracidovorax avenae ATCC 19860",
+    "gc_percent": 69.0,
+    "length": 5482170
+   },
+   {
+    "accession": "GCF_000183745.1",
+    "organism_name": "Oceanithermus profundus DSM 14977",
+    "gc_percent": 70.0,
+    "length": 2439291
+   },
+   {
+    "accession": "GCF_000184435.1",
+    "organism_name": "Mycolicibacterium gilvum Spyr1",
+    "gc_percent": 68.0,
+    "length": 5783292
+   },
+   {
+    "accession": "GCF_000184705.1",
+    "organism_name": "Thermaerobacter marianensis DSM 12885",
+    "gc_percent": 72.5,
+    "length": 2844696
+   },
+   {
+    "accession": "GCF_000189295.2",
+    "organism_name": "Pseudodesulfovibrio mercurii",
+    "gc_percent": 65.0,
+    "length": 3858580
+   },
+   {
+    "accession": "GCF_000192745.1",
+    "organism_name": "Polymorphum gilvum SL003B-26A1",
+    "gc_percent": 67.0,
+    "length": 4718963
+   },
+   {
+    "accession": "GCF_000195335.1",
+    "organism_name": "Marinithermus hydrothermalis DSM 14884",
+    "gc_percent": 68.0,
+    "length": 2269167
+   },
+   {
+    "accession": "GCF_000202835.1",
+    "organism_name": "Acidiphilium multivorum AIU301",
+    "gc_percent": 67.0,
+    "length": 4214744
+   },
+   {
+    "accession": "GCF_000204645.1",
+    "organism_name": "Alicycliphilus denitrificans K601",
+    "gc_percent": 68.0,
+    "length": 5070751
+   },
+   {
+    "accession": "GCF_000215705.1",
+    "organism_name": "Ramlibacter tataouinensis TTB310",
+    "gc_percent": 70.0,
+    "length": 4070193
+   },
+   {
+    "accession": "GCF_000220945.1",
+    "organism_name": "Amycolatopsis mediterranei S699",
+    "gc_percent": 71.5,
+    "length": 10236779
+   },
+   {
+    "accession": "GCF_000224005.2",
+    "organism_name": "Marichromatium purpuratum 984",
+    "gc_percent": 68.0,
+    "length": 3779112
+   },
+   {
+    "accession": "GCF_000233915.3",
+    "organism_name": "Pseudoxanthomonas spadix BD-a59",
+    "gc_percent": 67.5,
+    "length": 3452554
+   },
+   {
+    "accession": "GCF_000236665.1",
+    "organism_name": "Azospira oryzae PS",
+    "gc_percent": 65.5,
+    "length": 3806980
+   },
+   {
+    "accession": "GCF_000237305.1",
+    "organism_name": "Streptantibioticus cattleyicolor NRRL 8057 = DSM 46488",
+    "gc_percent": 73.0,
+    "length": 8092553
+   },
+   {
+    "accession": "GCF_000242255.2",
+    "organism_name": "Frateuria aurantia DSM 6220",
+    "gc_percent": 63.5,
+    "length": 3603458
+   },
+   {
+    "accession": "GCF_000255295.1",
+    "organism_name": "Corallococcus coralloides DSM 2259",
+    "gc_percent": 70.0,
+    "length": 10080619
+   }
+  ]
+ }
+}
