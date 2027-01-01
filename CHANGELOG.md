@@ -89,3 +89,8 @@
 ## 2026-12-31 — L4329 (diagnostic round, no version change)
 - New `tools_dev/dcf_select.py`: the E87 measured-property genome selector as a reusable library (lead E90).
 - L4329 scored 4 of 6: Δ orders the switch rate after GC control on a fresh GC-rich set (partial ρ = +0.576), but the rate is not proportional to Δ (slope 0.26) and there is no Δ effect at low GC. Gene finder stays v2.35.
+
+## 2027-01-01 — L4333 (diagnostic round, no version change)
+- L4333 scored 1 of 7 on 70 unseen genomes (28 mid-GC and 39 GC-rich scored). E79 (Δ orders the switch rate after GC control) failed its third GC-rich replication (partial ρ = +0.069). E91 (S) showed nothing beyond GC, and the E98 slope was negative. Both control bands failed (ρ(GC, rate) 0.819 mid, 0.503 GC-rich). Only the selector fill check passed.
+- Three MID genomes (NC_010337, NC_004337, NC_007712) had been seen before: the selector checks genus names, not accessions, and missed "Heliobacterium (Heliomicrobium)". Excluding them (development, not graded) changes no verdict. Fix proposed as lead E100.
+- The L4329 report's leads were relabelled E92 to E98 and E93 to E99 to avoid a collision with dcf-math; an erratum was added.

@@ -1,0 +1,93 @@
+P1: MID band: partial rho(Delta, rate | GC): partial rho = +0.247, one-sided p = 0.1037, two-sided p = 0.2065, n = 28; need rho > 0 and one-sided p < 0.05  [E99] -> FAIL
+P2: MID band is a control: rho(GC, rate) = +0.819, need |rho| < 0.5  [validity for P1] -> FAIL
+P3: GC-rich band: partial rho(Delta, rate | GC): partial rho = +0.069, one-sided p = 0.3418, two-sided p = 0.6759, n = 39; need rho > 0 and one-sided p < 0.05  [E79, third set] -> FAIL
+P4: GC-rich band: partial rho(S, rate | GC): partial rho = -0.007, one-sided p = 0.5161, two-sided p = 0.9660, n = 39; need rho > 0 and one-sided p < 0.05  [E91 at n = 40] -> FAIL
+P5: GC-rich band: ln(rate) on ln(Delta) slope = -0.079, CI [-0.310, 0.218]; need point > 0 and 95% CI upper < 1  [E98 sub-linear] -> FAIL
+P6: GC-rich band is a control: rho(GC, rate) = +0.503, need |rho| < 0.5  [validity for P3-P5] -> FAIL
+P7: selector fills bands: MID 28 (need >= 10), GC-rich 39 (need >= 30)  [method] -> PASS
+TOTAL 1 of 7
+
+band sizes: MID 28, GC-rich 39, total 70
+MID plain rho: Delta +0.448, GC +0.819, S +0.663, rho(GC,Delta) +0.388
+GC-rich plain rho: Delta -0.044, GC +0.503, S +0.378, rho(GC,Delta) -0.204
+
+selection log: {"pages_scanned": 70, "candidates_after_length_filter": 6666, "mid": {"in_band": 1445, "dropped_excluded": 29, "dropped_genus_seen": 392, "distinct_unseen_genera": 553, "taken": 30}, "gc_rich": {"in_band": 1920, "dropped_excluded": 7, "dropped_genus_seen": 920, "distinct_unseen_genera": 468, "taken": 40}}
+dropped after selection: 0
+
+  MID band
+  organism                               GC       S   sw/1000  d_median
+  Chloroherpeton thalassium ATCC 351  0.450    32.7      3.20    0.1474
+  Methylacidiphilum infernorum V4, c  0.455    23.3      1.91    0.1898
+  Saccharophagus degradans 2-40, com  0.458    31.0      0.99    0.2670
+  Idiomarina loihiensis L2TR, comple  0.470    32.5      1.91    0.2710
+  Maridesulfovibrio salexigens DSM 2  0.471    41.0      2.69    0.2874
+  Acaryochloris marina MBIC11017, co  0.472    25.1      2.37    0.1627
+  Yersinia pestis CO92, complete seq  0.476    29.6      3.31    0.2115
+  Tolumonas auensis DSM 9187, comple  0.490    37.0      3.17    0.1713
+  Prosthecochloris aestuarii DSM 271  0.501    38.3      3.75    0.2153
+  Nitrosococcus oceani ATCC 19707, c  0.503    28.1      2.35    0.1791
+  Shigella flexneri 2a str. 301 chro  0.509    32.2      3.80    0.2643
+  Dyadobacter fermentans DSM 18053,   0.515    50.1      5.91    0.3001
+  Cellvibrio japonicus Ueda107, comp  0.520    40.3      4.08    0.2253
+  Salmonella enterica subsp. enteric  0.522    38.9      4.10    0.2464
+  Citrobacter koseri ATCC BAA-895, c  0.538    45.1      4.23    0.2832
+  Hahella chejuensis KCTC 2396, comp  0.539    42.7      5.11    0.3227
+  Magnetococcus marinus MC-1, comple  0.542    41.1      3.30    0.2788
+  Geotalea uraniireducens Rf4, compl  0.542    52.9      6.37    0.2673
+  Dickeya chrysanthemi Ech1591, comp  0.545    44.5      5.90    0.2900
+  Sodalis glossinidius str. 'morsita  0.547    28.0     11.37    0.2940
+  Alcanivorax borkumensis SK2, compl  0.547    40.3      3.11    0.2829
+  Trichlorobacter lovleyi SZ, comple  0.548    45.9      6.54    0.2414
+  Methylobacillus flagellatus KT, co  0.557    48.4      8.23    0.3898
+  Renibacterium salmoninarum ATCC 33  0.563    31.0      5.21    0.2707
+  Heliomicrobium modesticaldum Ice1,  0.570    59.6      6.60    0.3128
+  Beijerinckia indica subsp. indica   0.571    44.5      5.90    0.1589
+  Pelodictyon luteolum DSM 273, comp  0.573    57.3      6.73    0.3015
+  Allorhizobium ampelinum S4 chromos  0.577    49.8      7.84    0.1801
+
+  GC-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Frateuria aurantia DSM 6220, compl  0.634    60.3     10.06    0.3147
+  Thermanaerovibrio acidaminovorans   0.638    92.2      8.60    0.3085
+  Chromohalobacter israelensis DSM 3  0.639    79.0     14.28    0.4141
+  Paraburkholderia atlantica chromos  0.641    78.9     17.51    0.1809
+  Mycobacteroides abscessus ATCC 199  0.641    58.2     12.43    0.3197
+  Allochromatium vinosum DSM 180, co  0.644    75.7     12.91    0.3449
+  Rhodothermus marinus DSM 4252, com  0.645    80.2      7.44    0.2577
+  Olsenella uli DSM 7084, complete s  0.647   101.7     15.10    0.4472
+  Sphingobium indicum UT26S chromoso  0.648    74.7     15.62    0.3094
+  Aromatoleum aromaticum EbN1, compl  0.651    76.8     15.84    0.2665
+  Pseudodesulfovibrio mercurii, comp  0.652   130.8     12.04    0.3732
+  Azospira oryzae PS, complete seque  0.654   103.9     11.89    0.6325
+  Desulfarculus baarsii DSM 2075, co  0.657    95.5     16.83    0.6255
+  Segniliparus rotundus DSM 44985, c  0.668    73.2     17.77    0.3445
+  Polymorphum gilvum SL003B-26A1, co  0.672    94.1     17.75    0.2984
+  Acidiphilium multivorum AIU301, co  0.676    88.9     17.33    0.2037
+  Pseudoxanthomonas spadix BD-a59, c  0.676    87.3     18.25    0.4780
+  Mycolicibacterium gilvum Spyr1, co  0.679    89.7     20.69    0.2045
+  Marichromatium purpuratum 984 chro  0.679    95.0     14.43    0.2795
+  Ancylobacter novellus DSM 506, com  0.679   104.8     22.01    0.4085
+  Alicycliphilus denitrificans K601,  0.680   105.5     21.52    0.4689
+  Marinithermus hydrothermalis DSM 1  0.681    94.8     12.58    0.3663
+  Sphaerobacter thermophilus DSM 207  0.681    93.9     10.51    0.3574
+  Truepera radiovictrix DSM 17093, c  0.681    96.3     11.78    0.3187
+  Paracidovorax avenae ATCC 19860, c  0.688    98.6     20.34    0.4349
+  Corallococcus coralloides DSM 2259  0.699   115.0     14.89    0.3817
+  Ramlibacter tataouinensis TTB310,   0.700   111.6     19.97    0.4526
+  Oceanithermus profundus DSM 14977,  0.700   118.0     15.57    0.3245
+  Streptosporangium roseum DSM 43021  0.709   110.4     16.45    0.1938
+  Amycolatopsis mediterranei S699, c  0.713   109.0     18.90    0.2934
+  Sanguibacter keddieii DSM 10542, c  0.719   130.2     21.44    0.3858
+  Pseudofrankia inefficax, complete   0.723   110.8     16.80    0.2356
+  Thermobispora bispora DSM 43833, c  0.724   124.7     16.03    0.2925
+  Thermaerobacter marianensis DSM 12  0.725    99.9     12.66    0.2019
+  Xylanimonas cellulosilytica DSM 15  0.725   125.8     22.80    0.3248
+  Conexibacter woesei DSM 14684, com  0.727   122.5     26.90    0.1840
+  Micromonospora aurantiaca ATCC 270  0.728   108.3     18.98    0.2684
+  Streptantibioticus cattleyicolor N  0.729   110.6     15.57    0.3340
+  Geodermatophilus obscurus DSM 4316  0.740   114.9     20.81    0.1860
+
+  measured GC outside scoring bands (reported, not scored): 3
+  Polynucleobacter asymbioticus QLW-  0.448  (API 45.0%)
+  Coprothermobacter proteolyticus DS  0.448  (API 45.0%)
+  Mesorhizobium opportunistum WSM207  0.629  (API 63.0%)
