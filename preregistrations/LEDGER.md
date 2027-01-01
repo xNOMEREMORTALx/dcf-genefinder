@@ -119,3 +119,15 @@
 | tools_dev/dcf_grade_L4305.py | `1c0bf4f738ab9a97376463eae22a1fd0a4eff77581c959f0afd37a9b4624520a` |
 
 **L4305 pre-registration (E87 selection fix, E82 third attempt).** L4301 scored 1 of 4: the retry fix worked and not one esearch call failed, but the GC-rich band still filled only 6 of 20 because the organisms had been chosen by name from memory. L4305 changes **only the fetcher**: genomes are selected on measured GC and assembly level via the NCBI Datasets API, and no organism name appears in the harness. P1-P4 and their thresholds are copied verbatim from L4297/L4301 for the third time and were not retuned; P5 is new and grades the E87 fix itself. L4297 (0 of 4) and L4301 (1 of 4) both stand.
+
+## L4329 (frozen 31 Dec 2026, before any genome for this round was selected or fetched)
+
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4329_partial.txt | `d633aa618bc7fb3ac527234d13acce9cf4806e72bf6ff925a90a515668c7bcc9` |
+| tools_dev/dcf_select.py | `15343b826827c2424b299e4d9f8f2204ff6616217669f0f2dc70cec221d8b1cc` |
+| tools_dev/dcf_partial_L4329.py | `4842f23a79343b57c3425e5615d7b3e6c3a3568c450f967cbcc4824feb168c40` |
+| tools_dev/dcf_grade_L4329.py | `3bc11ab6f410de0559e2ef04898f13c7721ad0e8abd5194556d9984f41be095f` |
+| tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
+
+**L4329 pre-registration (E89/E79/E91, first round using the E90 selector library).** Measurement is imported unmodified from the frozen L4305 harness (hash re-listed above and checked at run time). Thresholds are conventional (p < 0.05) or mechanism-implied (slope = 1), none set from L4305 figures. Declared: after the pre-registration text was written and before hashing, the grader was dry-run on the seen L4305 output to check it runs (development, not graded; it reproduced L4305 plain rho values); the predictions were not edited after that dry run.

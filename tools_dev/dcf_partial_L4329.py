@@ -1,0 +1,62 @@
+"""dcf_partial_L4329.py - DCF L4329 harness (leads E89, E79, E91, E90).
+
+Selection: tools_dev/dcf_select.py (lead E90), the E87 rule as a library. No organism name in this file.
+Measurement: ident(), genus_seen() and analyse() are IMPORTED, unmodified, from the frozen L4305 harness
+tools_dev/dcf_bands_L4305.py. Its SHA-256 is checked at start-up against the value in LEDGER.md and the
+run aborts if it differs, so the measurement is byte-identical to L4305 by construction.
+
+Gary NOMEREMORTAL Mason. Not for medical use.
+"""
+import hashlib, json, os, sys, time
+sys.path.insert(0, '/home/claude/dcf-genefinder/tools_dev')
+sys.path.insert(0, '/home/claude/dcf-genefinder')
+
+H_L4305 = '514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de'
+_p = '/home/claude/dcf-genefinder/tools_dev/dcf_bands_L4305.py'
+assert hashlib.sha256(open(_p, 'rb').read()).hexdigest() == H_L4305, 'L4305 harness changed - abort'
+
+import dcf_bands_L4305 as M      # measurement code, frozen
+import dcf_select as S           # selection code, E90
+
+BANDS = {'gc_rich': (63.0, 76.0), 'at_rich': (28.0, 43.0)}
+PER_BAND = 20
+
+if __name__ == '__main__':
+    wd = sys.argv[1]; os.makedirs(wd, exist_ok=True)
+    rows, dropped, log = [], [], {}
+    cands = S.scan_candidates(log)
+    picked = S.select(cands, BANDS, PER_BAND, log)
+    json.dump({'selection_log': log, 'selected': picked}, open(os.path.join(wd, 'selection.json'), 'w'), indent=1)
+    print('SELECTION', json.dumps(log), flush=True)
+    for band in ('gc_rich', 'at_rich'):
+        for c in picked[band]:
+            acc = c['accession']
+            try:
+                sa = S.resolve_sequence_accession(acc); time.sleep(0.5)
+            except Exception as e:
+                dropped.append([acc, 'sequence_reports failed: %s' % e]); continue
+            if not sa:
+                dropped.append([acc, 'no assembled-molecule accession']); continue
+            gdir = os.path.join(wd, 'dl_' + sa.replace('.', '_'))      # one fresh directory per download
+            os.makedirs(gdir, exist_ok=True)
+            p = os.path.join(gdir, 'genome.gb')
+            try:
+                S.efetch_acc(sa, p); time.sleep(1.5)
+            except Exception as e:
+                dropped.append([acc, 'efetch %s failed: %s' % (sa, e)]); continue
+            info = M.ident(p)
+            if info is None:
+                dropped.append([acc, '%s failed content checks' % sa]); continue
+            seen, g = M.genus_seen(info['definition'])
+            if seen:
+                dropped.append([acc, 'genus %s is SEEN - dropped, not swapped' % g]); continue
+            r = M.analyse(info, gdir, sa.replace('.', '_'))
+            r['assembly'] = acc; r['seq_accession'] = sa
+            r['api_gc_percent'] = c['gc_percent']; r['sel_band'] = band
+            rows.append(r)
+            print(json.dumps(r), flush=True)
+            for f in ('genome.gb', sa.replace('.', '_') + '.fasta'):
+                try: os.remove(os.path.join(gdir, f))
+                except Exception: pass
+    json.dump({'rows': rows, 'dropped': dropped, 'selection_log': log}, open(sys.argv[2], 'w'), indent=1)
+    print('dropped:', json.dumps(dropped))

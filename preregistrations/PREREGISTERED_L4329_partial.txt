@@ -1,0 +1,58 @@
+DCF L4329 - Leads E89 (test structure, not range), E79 (slope, not correlation), E91 (is S redundant with GC at
+ high GC?) and E90 (the E87 selector as a standing library).
+Gary NOMEREMORTAL Mason - frozen 2026-12-31 BEFORE any genome for this round was selected, fetched or measured.
+
+WHY THIS ROUND EXISTS. L4305 scored 3 of 5. Its P1 failed narrowly: within the GC-rich band Delta_median ordered
+ the switch rate at rho = +0.429 while GC itself ordered it at only +0.171, and rho(GC, Delta) = -0.362 there.
+ E79 reopened. L4305's P4 tested the RANGE of the residual spread, which was the wrong instrument (E89).
+ ALL L4305 FIGURES ARE DEVELOPMENT DATA. NONE OF THEM IS USED TO SET A THRESHOLD BELOW. Every threshold here
+ is a conventional significance level (p < 0.05) or the value a stated mechanism implies (slope = 1).
+
+DATA, SELECTION (E90). tools_dev/dcf_select.py, which is the L4305 E87 rule moved into a library unchanged:
+ every complete, reference-only bacterial assembly (taxon 2) from the NCBI Datasets v2alpha dataset_report,
+ length 1-12 Mb; selection bands on the API's reported gc_percent, GC-rich 63.0-76.0 and AT-rich 28.0-43.0;
+ drop genera in seen_names.txt (which now includes all 40 L4305 genera) and the table-4 genera, dropped not
+ swapped; one assembly per genus (accession sorting first); sort by accession; take the FIRST 20 per band.
+ Each download goes into its own new directory. Accept only on content (LOCUS and DEFINITION present,
+ >= 400,000 bp, >= 300 CDS) plus the genus re-check from the DEFINITION line.
+ SCORING BAND MEMBERSHIP is decided by GC recomputed from the fetched sequence: 0.63-0.76 and 0.28-0.43.
+
+MEASUREMENT. ident(), genus_seen() and analyse() are IMPORTED UNMODIFIED from the frozen L4305 harness
+ tools_dev/dcf_bands_L4305.py, whose SHA-256 (514971e7...20a) the harness checks at start-up and aborts on
+ mismatch. Rate = switches per 1,000 homopolymer runs (sw_per_1000_runs) from dcf_genefinder_mobile.py v2.35
+ --draft. A development re-run of one seen genome (Chromobacterium violaceum, NC_005085.1) reproduced L4305's
+ row exactly (rate 21.799, Delta_median 0.47998) before freezing; that is development only.
+
+STATISTICS, frozen. Partial Spearman of x with rate controlling for GC = Pearson correlation of the residuals
+ after regressing rank(x) and rank(rate) on rank(GC). p-values from 10,000 permutations of the x-residuals,
+ seed 4329. Slope = OLS of ln(rate) on ln(Delta_median); 95% CI = 2.5th-97.5th percentiles of 2,000 bootstrap
+ resamples of genomes, seed 4329.
+
+QUALITY GATES (E84). Fewer than 10 scored genomes overall VOIDS the round. A band with fewer than 10 members
+ is not scored and every prediction on it FAILS.
+
+PREDICTIONS.
+ P1 [E89/E79] STRUCTURE EXISTS. In the GC-rich band, partial rho(Delta_median, rate | GC) > 0 with one-sided
+    permutation p < 0.05. PASS iff both. I rate this 45%. A pass means Delta orders the residual after GC on
+    a fresh set, and E79 stands as the leading mechanism. A fail, with P2 passing, closes the L4305 +0.429
+    as a narrow chance result and E79 goes back to "not supported".
+ P2 [validity] THE BAND IS A CONTROL. In the GC-rich band |rho(GC, rate)| < 0.5. PASS iff so. 65%.
+    If P2 FAILS, P1, P3 and P4 are reported but NOT INTERPRETED.
+ P3 [E91] S IS REDUNDANT WITH GC AT HIGH GC. In the GC-rich band, partial rho(phase_S, rate | GC) has
+    two-sided permutation p >= 0.05. PASS iff so. 55%.
+ P4 [E79 proportionality] THE MECHANISM'S SLOPE. E79 says a switch must recoup a fixed -6 penalty at Delta per
+    base, so the switch rate should scale as 1/recoup = Delta/6, i.e. rate proportional to Delta: log-log
+    slope = 1. In the GC-rich band the 95% bootstrap CI of the ln(rate)-on-ln(Delta_median) slope must lie
+    entirely above 0 AND contain 1. PASS iff both. 30%. A CI above 0 that excludes 1 means Delta matters but
+    not in the way E79 says.
+ P5 [E89 generality] In the AT-rich band, partial rho(Delta_median, rate | GC) > 0 with one-sided permutation
+    p < 0.05. PASS iff both. 40%.
+ P6 [E90 method] The library selector fills BOTH scoring bands with at least 10 genomes. PASS iff so. 90%.
+    A method prediction: a P6 failure makes every prediction on the short band uninterpretable.
+
+CONSEQUENCE, written now. P1 with P2 decides whether E79 survives a second, independent set. P4 decides whether
+ it survives as a quantitative mechanism. P3 decides E91. No change to the gene finder, its -6/-16 penalties or
+ its version (v2.35) follows from this round whatever happens; this is a diagnostic round.
+NOT FOR MEDICAL USE. No genome file is committed. Surviving genera and accessions are added to the seen lists.
+SELECTOR dcf_select.py; HARNESS dcf_partial_L4329.py; GRADER dcf_grade_L4329.py. Raw output committed to
+ rounds_out/ before grading. Failures stand.
