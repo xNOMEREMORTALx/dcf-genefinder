@@ -1,0 +1,266 @@
+{
+ "selection_log": {
+  "pages_scanned": 70,
+  "candidates_after_length_filter": 6666,
+  "gc_rich": {
+   "in_band": 1920,
+   "dropped_excluded": 7,
+   "dropped_genus_seen": 851,
+   "distinct_unseen_genera": 489,
+   "taken": 20
+  },
+  "at_rich": {
+   "in_band": 2200,
+   "dropped_excluded": 126,
+   "dropped_genus_seen": 1076,
+   "distinct_unseen_genera": 506,
+   "taken": 20
+  }
+ },
+ "selected": {
+  "gc_rich": [
+   {
+    "accession": "GCF_000019725.1",
+    "organism_name": "Methylobacterium radiotolerans JCM 2831",
+    "gc_percent": 71.0,
+    "length": 6899110
+   },
+   {
+    "accession": "GCF_000019785.1",
+    "organism_name": "Leptothrix cholodnii SP-6",
+    "gc_percent": 69.0,
+    "length": 4909403
+   },
+   {
+    "accession": "GCF_000019965.1",
+    "organism_name": "Opitutus terrae PB90-1",
+    "gc_percent": 65.5,
+    "length": 5957605
+   },
+   {
+    "accession": "GCF_000021685.1",
+    "organism_name": "Thermomicrobium roseum DSM 5159",
+    "gc_percent": 64.5,
+    "length": 2920744
+   },
+   {
+    "accession": "GCF_000021745.1",
+    "organism_name": "Methylocella silvestris BL2",
+    "gc_percent": 63.0,
+    "length": 4305430
+   },
+   {
+    "accession": "GCF_000021765.1",
+    "organism_name": "Thauera aminoaromatica",
+    "gc_percent": 68.5,
+    "length": 4574586
+   },
+   {
+    "accession": "GCF_000021985.1",
+    "organism_name": "Thioalkalivibrio sulfidiphilus HL-EbGr7",
+    "gc_percent": 65.0,
+    "length": 3464554
+   },
+   {
+    "accession": "GCF_000022025.1",
+    "organism_name": "Pseudarthrobacter chlorophenolicus A6",
+    "gc_percent": 66.0,
+    "length": 4980870
+   },
+   {
+    "accession": "GCF_000022305.1",
+    "organism_name": "[Acidovorax] ebreus TPSY",
+    "gc_percent": 67.0,
+    "length": 3796573
+   },
+   {
+    "accession": "GCF_000023105.1",
+    "organism_name": "Beutenbergia cavernae DSM 12333",
+    "gc_percent": 73.0,
+    "length": 4669183
+   },
+   {
+    "accession": "GCF_000023245.1",
+    "organism_name": "Actinosynnema mirum DSM 43827",
+    "gc_percent": 73.5,
+    "length": 8248144
+   },
+   {
+    "accession": "GCF_000023265.1",
+    "organism_name": "Acidimicrobium ferrooxidans DSM 10331",
+    "gc_percent": 68.5,
+    "length": 2158157
+   },
+   {
+    "accession": "GCF_000023865.1",
+    "organism_name": "Saccharomonospora viridis DSM 43017",
+    "gc_percent": 67.5,
+    "length": 4308349
+   },
+   {
+    "accession": "GCF_000024025.1",
+    "organism_name": "Catenulispora acidiphila DSM 44928",
+    "gc_percent": 70.0,
+    "length": 10467782
+   },
+   {
+    "accession": "GCF_000024345.1",
+    "organism_name": "Kribbella flavida DSM 17836",
+    "gc_percent": 70.5,
+    "length": 7579488
+   },
+   {
+    "accession": "GCF_000024365.1",
+    "organism_name": "Nakamurella multipartita DSM 44233",
+    "gc_percent": 71.0,
+    "length": 6060298
+   },
+   {
+    "accession": "GCF_000024385.1",
+    "organism_name": "Thermomonospora curvata DSM 43183",
+    "gc_percent": 71.5,
+    "length": 5639016
+   },
+   {
+    "accession": "GCF_000024545.1",
+    "organism_name": "Stackebrandtia nassauensis DSM 44728",
+    "gc_percent": 68.0,
+    "length": 6841557
+   },
+   {
+    "accession": "GCF_000024785.1",
+    "organism_name": "Gordonia bronchialis DSM 43247",
+    "gc_percent": 67.0,
+    "length": 5290012
+   },
+   {
+    "accession": "GCF_000024805.1",
+    "organism_name": "Haliangium ochraceum DSM 14365",
+    "gc_percent": 69.5,
+    "length": 9446314
+   }
+  ],
+  "at_rich": [
+   {
+    "accession": "GCF_000020965.1",
+    "organism_name": "Dictyoglomus thermophilum H-6-12",
+    "gc_percent": 33.5,
+    "length": 1959987
+   },
+   {
+    "accession": "GCF_000021805.1",
+    "organism_name": "Rippkaea orientalis PCC 8801",
+    "gc_percent": 40.0,
+    "length": 4787694
+   },
+   {
+    "accession": "GCF_000021825.1",
+    "organism_name": "Gloeothece citriformis PCC 7424",
+    "gc_percent": 38.5,
+    "length": 6554169
+   },
+   {
+    "accession": "GCF_000023325.1",
+    "organism_name": "Kosmotoga olearia TBF 19.5.1",
+    "gc_percent": 41.5,
+    "length": 2302126
+   },
+   {
+    "accession": "GCF_000023465.1",
+    "organism_name": "Zunongwangia profunda SM-A87",
+    "gc_percent": 36.0,
+    "length": 5128187
+   },
+   {
+    "accession": "GCF_000023825.1",
+    "organism_name": "Pedobacter heparinus DSM 2366",
+    "gc_percent": 42.0,
+    "length": 5167383
+   },
+   {
+    "accession": "GCF_000023905.1",
+    "organism_name": "Leptotrichia buccalis C-1013-b",
+    "gc_percent": 29.5,
+    "length": 2465610
+   },
+   {
+    "accession": "GCF_000024105.1",
+    "organism_name": "Anaerococcus prevotii DSM 20548",
+    "gc_percent": 35.5,
+    "length": 1998633
+   },
+   {
+    "accession": "GCF_000024205.1",
+    "organism_name": "Desulfofarcimen acetoxidans DSM 771",
+    "gc_percent": 41.5,
+    "length": 4545624
+   },
+   {
+    "accession": "GCF_000024405.1",
+    "organism_name": "Sebaldella termitidis ATCC 33386",
+    "gc_percent": 33.5,
+    "length": 4486650
+   },
+   {
+    "accession": "GCF_000025725.1",
+    "organism_name": "Denitrovibrio acetiphilus DSM 12809",
+    "gc_percent": 42.5,
+    "length": 3222077
+   },
+   {
+    "accession": "GCF_000026085.1",
+    "organism_name": "Pseudoalteromonas translucida",
+    "gc_percent": 40.0,
+    "length": 3850272
+   },
+   {
+    "accession": "GCF_000060345.1",
+    "organism_name": "Christiangramia forsetii KT0803",
+    "gc_percent": 36.5,
+    "length": 3798465
+   },
+   {
+    "accession": "GCF_000069965.1",
+    "organism_name": "Proteus mirabilis HI4320",
+    "gc_percent": 39.0,
+    "length": 4099895
+   },
+   {
+    "accession": "GCF_000092845.1",
+    "organism_name": "Brachyspira murdochii DSM 12563",
+    "gc_percent": 28.0,
+    "length": 3241804
+   },
+   {
+    "accession": "GCF_000092965.1",
+    "organism_name": "Thermoanaerobacter thermocopriae",
+    "gc_percent": 34.5,
+    "length": 2306092
+   },
+   {
+    "accession": "GCF_000093025.1",
+    "organism_name": "Methylotenera versatilis 301",
+    "gc_percent": 42.5,
+    "length": 3059871
+   },
+   {
+    "accession": "GCF_000145035.1",
+    "organism_name": "Butyrivibrio proteoclasticus B316",
+    "gc_percent": 40.0,
+    "length": 4404886
+   },
+   {
+    "accession": "GCF_000145615.1",
+    "organism_name": "Thermoanaerobacterium thermosaccharolyticum DSM 571",
+    "gc_percent": 34.0,
+    "length": 2785752
+   },
+   {
+    "accession": "GCF_000153485.2",
+    "organism_name": "Psychroflexus torquis ATCC 700755",
+    "gc_percent": 34.5,
+    "length": 4321832
+   }
+  ]
+ }
+}
