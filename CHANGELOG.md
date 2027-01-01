@@ -85,3 +85,7 @@
   failed to fill a second time (6 of 20), now from genome selection rather than transient failures** - the
   retry fix worked, no esearch call failed - so **E82 remains untested after two attempts**. Narrow-band
   flatness (1.71x and 2.5x against ~22x across the full range) noted as development only, not scored.
+
+## 2026-12-31 — L4329 (diagnostic round, no version change)
+- New `tools_dev/dcf_select.py`: the E87 measured-property genome selector as a reusable library (lead E90).
+- L4329 scored 4 of 6: Δ orders the switch rate after GC control on a fresh GC-rich set (partial ρ = +0.576), but the rate is not proportional to Δ (slope 0.26) and there is no Δ effect at low GC. Gene finder stays v2.35.

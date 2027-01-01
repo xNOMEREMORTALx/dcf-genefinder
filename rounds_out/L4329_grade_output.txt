@@ -1,0 +1,62 @@
+P1: GC-rich band: Delta orders the rate controlling for GC: partial rho = +0.576, one-sided p = 0.0036, two-sided p = 0.0068, n = 20; need rho > 0 and one-sided p < 0.05  [E89/E79] -> PASS
+P2: GC-rich band is a control: rho(GC, rate) = +0.478, need |rho| < 0.5  [validity] -> PASS
+P3: GC-rich band: S adds nothing to GC: partial rho = +0.444, one-sided p = 0.0263, two-sided p = 0.0527, n = 20; need two-sided p >= 0.05  [E91] -> PASS
+P4: GC-rich band: ln(rate) vs ln(Delta) slope = 0.255, CI [-0.037, 0.604]; need 95% CI above 0 and containing 1  [E79 proportionality] -> FAIL
+P5: AT-rich band: Delta orders the rate controlling for GC: partial rho = -0.170, one-sided p = 0.7607, two-sided p = 0.4755, n = 19; need rho > 0 and one-sided p < 0.05  [E89 generality] -> FAIL
+P6: E90 selector fills both bands: GC-rich 20, AT-rich 19, need >= 10 each  [method] -> PASS
+TOTAL 4 of 6
+
+band sizes: GC-rich 20, AT-rich 19, total 40
+GC-rich plain rho: Delta +0.347, GC +0.478, S +0.614, rho(GC,Delta) -0.287
+AT-rich plain rho: Delta -0.130, GC +0.394, S +0.211, rho(GC,Delta) +0.067
+
+selection log: {"pages_scanned": 70, "candidates_after_length_filter": 6666, "gc_rich": {"in_band": 1920, "dropped_excluded": 7, "dropped_genus_seen": 851, "distinct_unseen_genera": 489, "taken": 20}, "at_rich": {"in_band": 2200, "dropped_excluded": 126, "dropped_genus_seen": 1076, "distinct_unseen_genera": 506, "taken": 20}}
+dropped after selection: 0
+
+  GC-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Methylocella silvestris BL2, compl  0.631    59.9     10.42    0.3049
+  Thermomicrobium roseum DSM 5159, c  0.636    51.4      8.60    0.1550
+  Thioalkalivibrio sulfidiphilus HL-  0.651    87.1     14.03    0.5828
+  Opitutus terrae PB90-1, complete s  0.653    77.4     10.06    0.1962
+  Pseudarthrobacter chlorophenolicus  0.663    87.2     12.60    0.3831
+  [Acidovorax] ebreus TPSY, complete  0.668    88.5     18.75    0.5067
+  Gordonia bronchialis DSM 43247, co  0.671    78.7     17.30    0.2786
+  Saccharomonospora viridis DSM 4301  0.673    79.5     14.87    0.1987
+  Stackebrandtia nassauensis DSM 447  0.681   103.2     17.23    0.3243
+  Acidimicrobium ferrooxidans DSM 10  0.683    75.4     14.92    0.2644
+  Thauera aminoaromatica, complete s  0.684   112.2     20.61    0.4021
+  Leptothrix cholodnii SP-6, complet  0.689   110.0     24.90    0.3962
+  Haliangium ochraceum DSM 14365, co  0.695   117.7     20.49    0.4546
+  Catenulispora acidiphila DSM 44928  0.698   106.0     16.96    0.2436
+  Kribbella flavida DSM 17836, compl  0.706   104.1     18.74    0.1466
+  Nakamurella multipartita DSM 44233  0.709   103.3     17.88    0.2914
+  Methylobacterium radiotolerans JCM  0.715   111.4     15.00    0.2113
+  Thermomonospora curvata DSM 43183,  0.716   109.1     12.97    0.2463
+  Beutenbergia cavernae DSM 12333, c  0.731   121.3     21.75    0.2288
+  Actinosynnema mirum DSM 43827, com  0.737   126.1     14.44    0.1677
+
+  AT-RICH band
+  organism                               GC       S   sw/1000  d_median
+  Leptotrichia buccalis C-1013-b, co  0.296    41.6      1.21    0.1850
+  Sebaldella termitidis ATCC 33386,   0.335    33.4      1.73    0.2473
+  Dictyoglomus thermophilum H-6-12,   0.337    42.3      2.58    0.2021
+  Thermoanaerobacterium thermosaccha  0.341    37.8      2.06    0.1262
+  Thermoanaerobacter thermocopriae,   0.343    42.4      2.33    0.1821
+  Psychroflexus torquis ATCC 700755,  0.345    31.1      0.96    0.2132
+  Anaerococcus prevotii DSM 20548, c  0.361    45.0      2.46    0.2240
+  Zunongwangia profunda SM-A87, comp  0.362    34.3      0.94    0.2041
+  Christiangramia forsetii KT0803, c  0.366    35.1      0.99    0.1684
+  Gloeothece citriformis PCC 7424, c  0.386    32.0      0.78    0.2631
+  Proteus mirabilis HI4320, complete  0.389    36.1      3.14    0.2233
+  Rippkaea orientalis PCC 8801, comp  0.398    30.8      1.04    0.2625
+  Butyrivibrio proteoclasticus B316   0.402    45.8      1.80    0.1887
+  Pseudoalteromonas translucida chro  0.402    34.5      1.31    0.0913
+  Kosmotoga olearia TBF 19.5.1, comp  0.415    31.9      2.85    0.1676
+  Desulfofarcimen acetoxidans DSM 77  0.415    28.5      2.54    0.2104
+  Pedobacter heparinus DSM 2366, com  0.420    33.6      2.11    0.2445
+  Denitrovibrio acetiphilus DSM 1280  0.425    37.2      3.27    0.1926
+  Methylotenera versatilis 301, comp  0.426    32.9      2.72    0.2181
+
+  measured GC outside both bands (reported, not scored): 1
+  Brachyspira murdochii DSM 12563, c  0.278
