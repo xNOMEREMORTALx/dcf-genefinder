@@ -164,3 +164,11 @@ Frozen before any genome for this round was selected or fetched. Seen lists as o
 | preregistrations/PREREGISTERED_L4345_E103_model.txt | `5c94c0ec1e36d5f3420efb53a7d8e3fcc767fe4fa279527b967c68e8f254230c` |
 | tools_dev/dcf_model_L4345.py | `372522c4fee1d567c9f08d703688c2754888259f60217bf94b92fe0392416cb2` |
 | tools_dev/dcf_grade_L4345.py | `fd1eb01931ce56f2a798ae4099ef7b52903b6912ea1bfc5977484394674c6558` |
+
+## L4385 (2 January 2027; leads E107, E106, E104)
+Frozen before any genome for this round was selected or fetched. Seen lists as of commit 9172720. The model fits and a grader dry run on seen rounds are development only.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4385_E107_E104.txt | `d196099cae6104a4fb1b8a340f56a94713a045953ece45be20131fff921916b1` |
+| tools_dev/dcf_model_L4385.py | `64609bac089f310a32f32ac1e4129658740bcc11c5d80c898aa2203b85713df5` |
+| tools_dev/dcf_grade_L4385.py | `29b89e1186609cde313eb3c8666ad635698cbef275a2511da02cc8adcedcadf5` |
