@@ -1,0 +1,8 @@
+scored: planctomycetes n = 17 (gate >= 10), controls n = 30 (gate >= 20)
+P1: planctomycete mean residual vs control model = -0.7181; need < -0.25 -> PASS
+P2: share of planctomycetes below the control model = 1.000; need >= 0.75 -> PASS
+P3: planctomycete minus blind-control mean residual = -0.7014, one-sided permutation p = 0.0000; need < -0.25 and p < 0.05 -> PASS
+P4: blind-control mean residual = -0.0167; need |.| <= 0.15 -> PASS
+TOTAL 4 of 4
+
+extra: C_gc residuals planct -0.7866, controls -0.0337; planct GC 0.462-0.674; control GC 0.507-0.698
