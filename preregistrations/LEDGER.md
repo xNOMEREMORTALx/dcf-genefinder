@@ -172,3 +172,12 @@ Frozen before any genome for this round was selected or fetched. Seen lists as o
 | preregistrations/PREREGISTERED_L4385_E107_E104.txt | `d196099cae6104a4fb1b8a340f56a94713a045953ece45be20131fff921916b1` |
 | tools_dev/dcf_model_L4385.py | `64609bac089f310a32f32ac1e4129658740bcc11c5d80c898aa2203b85713df5` |
 | tools_dev/dcf_grade_L4385.py | `29b89e1186609cde313eb3c8666ad635698cbef275a2511da02cc8adcedcadf5` |
+
+## L4389 (2 January 2027; leads E104b, E110, E109)
+Frozen before any genome for this round was selected or fetched. Seen lists as of commit a7ed751. Model fits, an offline selector test and a grader dry run on seen genomes are development only.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4389_E104b_E110_E109.txt | `e51461bc3799644b4e4102a2f10f1e51a42f796a31a3e08a96a591aefe7b235e` |
+| tools_dev/dcf_model_L4389.py | `c456e7a94589e67830afa8002cb3f2076b004b3b4d00aa4becb2c9cd6d79adf6` |
+| tools_dev/dcf_grade_L4389.py | `9b91e9f6334d470821557b2237d534bc0efb699981c33cacc77a71c319c1bb9a` |
+| tools_dev/dcf_select_v3.py | `40f7d9e7174cb6135941f3fb9cf4771c9ea5cc8a80577f0b2ed9caf51023afdb` |
