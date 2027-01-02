@@ -1,0 +1,32 @@
+PRE-REGISTRATION L4345 - E103: a frozen GC + ln S model of the --draft switch rate, on new GC-rich genomes
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027, before any genome for this round is selected or fetched
+
+BACKGROUND
+L4337 (4 of 6) found that codon-phase strength S orders the switch rate after GC is held constant
+(partial rho +0.401, p = 0.0002, n = 79). E103 asks whether that is useful: does a frozen model with S
+predict each new genome's switch rate better than GC alone?
+
+FROZEN MODELS (fitted on the 79 L4337 genomes with measured GC 0.63-0.76; development data)
+  GC + ln S : ln(rate) = -0.1542 + 0.5476*GC + 0.5655*ln(S)     (residual SD 0.190; LOO MAE 0.149)
+  GC only   : ln(rate) =  0.1362 + 3.8896*GC                     (LOO MAE 0.163)
+rate = sw_per_1000_runs from --draft (frozen analyse() in dcf_bands_L4305.py); S = phase_S; GC = measured.
+Development transfer (seen rounds, not graded): MAE GC vs GC+lnS = L4305 0.234/0.206, L4329 0.184/0.157,
+L4333 0.191/0.198.
+
+DATA
+70 complete reference genomes, one per unseen genus, chosen by tools_dev/dcf_select_v2.py (select_checked:
+genus aliases, species check, seen-accession skip) from the NCBI Datasets API with reported GC 63-76%,
+accession-sorted, against seen_names.txt / seen_accessions.txt as of commit 7c7b05b. Scored if measured GC is
+0.63-0.76. Harness tools_dev/dcf_model_L4345.py (the L4337 harness with n = 70); grader tools_dev/dcf_grade_L4345.py.
+
+QUALITY GATE: fewer than 40 scored genomes -> round void.
+
+PREDICTIONS
+P1 GC + ln S has lower mean absolute error in ln(rate) than GC only, one-sided paired sign-flip p < 0.05 (20,000 flips, seed 4345).  55%
+P2 Spearman(predicted, observed) >= 0.45.                                                                                        65%
+P3 MAE of GC + ln S <= 0.21 (typical error within about 23% of the rate).                                                        75%
+P4 |mean bias| (observed - predicted) <= 0.10.                                                                                   75%
+P5 At least 85% of genomes within +/-0.38 (2 x residual SD) of the GC + ln S prediction.                                         75%
+Expected about 3.5 of 5. P1 is the test of E103; P2-P5 test calibration and accuracy.
+
+Failures stand. Not for medical use.

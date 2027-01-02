@@ -156,3 +156,11 @@
 | tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
 
 **L4337 pre-registration (one blind GC-rich set of 80 after the E101 development pool; E79, E91, E98, E102, E100).** New selector dcf_select_v2.py (E100), dry-run on seen data: removes exactly the three previously seen L4333 genomes. dcf_pool_E101.py is development only (not graded). The grader was dry-run on seen L4333 output before hashing (1 of 6, development).
+
+## L4345 (1 January 2027; lead E103)
+Frozen before any genome for this round was selected or fetched. Seen lists as of commit 7c7b05b. A grader dry run on the seen L4337 output is development only.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4345_E103_model.txt | `5c94c0ec1e36d5f3420efb53a7d8e3fcc767fe4fa279527b967c68e8f254230c` |
+| tools_dev/dcf_model_L4345.py | `372522c4fee1d567c9f08d703688c2754888259f60217bf94b92fe0392416cb2` |
+| tools_dev/dcf_grade_L4345.py | `fd1eb01931ce56f2a798ae4099ef7b52903b6912ea1bfc5977484394674c6558` |
