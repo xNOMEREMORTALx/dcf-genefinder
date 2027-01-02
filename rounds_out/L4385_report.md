@@ -1,5 +1,7 @@
-# L4385: S stops helping in GC-rich genomes and starts helping below GC 0.5
+# L4385-G: S stops helping in GC-rich genomes and starts helping below GC 0.5
 
+
+*Recorded as **L4385-G**: dcf-math used L4385 for a different round the same day (see the collision note in LEDGER.md).*
 **Gary NOMEREMORTAL Mason** · Digital Cosmos Framework · 2 January 2027
 
 **Result: 4 of 7 passed.** Frozen and hashed in LEDGER.md (freeze commit f01176b). The raw output was committed in 155378f before grading. Both quality gates passed (band A 45 scored, band B 64). No genome was dropped; one band-B genome (*Spirosoma linguale*, measured GC 0.502) was reported but not scored. Not for medical use.

@@ -189,3 +189,10 @@ Frozen before any genome for this round was selected or fetched. Seen lists as o
 | preregistrations/PREREGISTERED_L4393_E110b_planct.txt | `5f17c57e88835695a20b27e3a4a1bcd90013633a583174542ef9fa127b12e66c` |
 | tools_dev/dcf_model_L4393.py | `f8190bd6a3541497188f672ca6168e2e331e997afaa66e94213fca13350e101a` |
 | tools_dev/dcf_grade_L4393.py | `bf181f5d9d36964c0938c99b7265f36d9914955c5cb3dbf55f72f651a70df490` |
+
+## Round-number collision note (2 January 2027)
+dcf-math used L4385 (frozen 00:59), L4389 (01:38) and L4393 (01:44) on 2 January for number-theory rounds. This repository froze
+its own L4385 (00:47, commit f01176b), L4389 (commit 9dfdc78) and L4393 (commit a68aad6) the same day: the first was a race, and
+the other two were my error (I checked dcf-math's LEDGER from a clone that had not been pulled). The hashed files keep their names.
+To keep both records distinct, the three dcf-genefinder rounds are recorded as **L4385-G, L4389-G and L4393-G**; the dcf-math rounds
+keep the plain numbers. Next free number for either repository: check both LEDGERs after `git pull`.

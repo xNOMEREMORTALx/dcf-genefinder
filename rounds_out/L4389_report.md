@@ -1,5 +1,7 @@
-# L4389: the low-GC refit does not replicate; the planctomycete band is void
+# L4389-G: the low-GC refit does not replicate; the planctomycete band is void
 
+
+*Recorded as **L4389-G**: dcf-math used L4389 for a different round the same day (see the collision note in LEDGER.md).*
 **Gary NOMEREMORTAL Mason** · Digital Cosmos Framework · 2 January 2027
 
 **Result: 1 of 3 graded passed; 3 void.** Frozen and hashed in LEDGER.md (freeze commit 9dfdc78). The raw output was committed in 47a0ed0 before grading. 90 genomes, none dropped. Band B passed its gate (58 scored; two genomes at measured GC 0.502 were reported, not scored). **The planctomycete band failed its gate** (9 scored, gate 12), so P4–P6 are void and do not enter the record. Not for medical use.
