@@ -1,0 +1,30 @@
+per round, GC-rich band (measured GC 0.63-0.76)
+
+E79 Delta
+  L4305  n=20  partial rho=+0.534  rho(GC,rate)=+0.171
+  L4329  n=20  partial rho=+0.576  rho(GC,rate)=+0.478
+  L4333  n=39  partial rho=+0.069  rho(GC,rate)=+0.503
+  L4337  n=79  partial rho=+0.100  rho(GC,rate)=+0.510
+  fixed-effect pooled rho = +0.208 [+0.047, +0.359]
+  random-effects pooled rho = +0.283 [+0.010, +0.517]   Q = 7.17 (df 3), I2 = 58%, tau2 = 0.046
+  stacked n=158, partial rho | GC + round = +0.238, two-sided perm p = 0.0031
+    leave out L4305: fixed rho = +0.161
+    leave out L4329: fixed rho = +0.154
+    leave out L4333: fixed rho = +0.252
+    leave out L4337: fixed rho = +0.323
+
+E91 S
+  L4305  n=20  partial rho=+0.526  rho(GC,rate)=+0.171
+  L4329  n=20  partial rho=+0.444  rho(GC,rate)=+0.478
+  L4333  n=39  partial rho=-0.007  rho(GC,rate)=+0.503
+  L4337  n=79  partial rho=+0.401  rho(GC,rate)=+0.510
+  fixed-effect pooled rho = +0.330 [+0.176, +0.467]
+  random-effects pooled rho = +0.331 [+0.087, +0.537]   Q = 6.02 (df 3), I2 = 50%, tau2 = 0.033
+  stacked n=158, partial rho | GC + round = +0.289, two-sided perm p = 0.0004
+    leave out L4305: fixed rho = +0.302
+    leave out L4329: fixed rho = +0.314
+    leave out L4333: fixed rho = +0.427
+    leave out L4337: fixed rho = +0.245
+
+E98 slope ln(rate) on ln(Delta), GC-rich, controlling ln-GC and round
+  n=158  slope = +0.190  95% bootstrap CI [+0.052, +0.328]

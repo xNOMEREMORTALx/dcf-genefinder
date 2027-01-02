@@ -1,0 +1,96 @@
+P1: partial rho(Delta, rate | GC): partial rho = +0.100, one-sided p = 0.1944, two-sided p = 0.3839, n = 79; need rho > 0 and one-sided p < 0.05  [E79] -> FAIL
+P2: partial rho(Delta, rate | GC) = +0.100; need 0.10 <= rho <= 0.55  [E101 pooled size] -> PASS
+P3: partial rho(S, rate | GC): partial rho = +0.401, one-sided p = 0.0002, two-sided p = 0.0005, n = 79; need rho > 0 and one-sided p < 0.05  [E91] -> PASS
+P4: slope of ln(rate) on ln(Delta) with GC = 0.055, CI [-0.133, 0.258]; need CI lower > 0 and upper < 1  [E98] -> FAIL
+P5: rho(GC, rate) = +0.510; need > +0.30  [E102 GC still drives rate at high GC] -> PASS
+P6: scored n = 79 (need >= 60) and selector v2 accession-skip log present (True; 0 skipped)  [E100 method] -> PASS
+TOTAL 4 of 6
+
+GC-rich plain rho: Delta -0.025, GC +0.510, S +0.615, rho(GC,Delta) -0.214
+
+selection log: {"pages_scanned": 70, "candidates_after_length_filter": 6666, "gc_rich": {"in_band": 1920, "dropped_excluded": 7, "dropped_genus_seen": 1096, "distinct_unseen_genera": 427, "taken": 80, "skipped_seen_accession": []}}
+dropped after selection: 0
+
+  organism                               GC       S   sw/1000  d_median
+  Sulfuritalea hydrogenivorans sk43H  0.633    75.0     15.69    0.3258
+  Tardibacter chloracetimidivorans s  0.633    55.4     12.56    0.2715
+  Kiritimatiella glycovorans strain   0.633    75.1      9.65    0.2939
+  Methylocystis hydrogenophila chrom  0.633    59.5     10.94    0.2502
+  Herbaspirillum seropedicae strain   0.634    88.5     19.75    0.4455
+  Adlercreutzia equolifaciens DSM 19  0.635   106.8     16.80    0.4658
+  Cutibacterium avidum 44067, comple  0.635    76.2     11.05    0.3532
+  Caballeronia insecticola chromosom  0.635    76.4     16.61    0.2157
+  Rugositalea oryzae strain YC6860 c  0.635    79.9     14.76    0.3033
+  Berryella intestinalis strain 68-1  0.636   100.4     17.09    0.3349
+  Acidiferrobacter thiooxydans strai  0.636    51.8      9.42    0.2913
+  Spiribacter curvatus, complete seq  0.639    61.5     10.68    0.3139
+  Hyphomicrobium nitrativorans NL23,  0.639    65.8     10.26    0.3052
+  Thioclava nitratireducens strain 2  0.640    75.9     12.80    0.2871
+  Dyella jiangningensis strain SBZ3-  0.642    70.9     14.60    0.3894
+  Pelagerythrobacter marensis strain  0.646    61.7     10.53    0.3004
+  Stutzerimonas balearica DSM 6083 s  0.647    82.6     12.62    0.4044
+  Luteibacter rhizovicinus DSM 16549  0.647    75.8     14.21    0.3683
+  Pararhodospirillum photometricum D  0.647    63.8     13.06    0.4014
+  Pandoraea pnomenusa, complete sequ  0.649    73.9     14.93    0.2730
+  Sulfitobacter alexandrii strain AM  0.649    78.4     14.35    0.2614
+  Paraurantiacibacter namhicola stra  0.650    71.4     13.81    0.4739
+  Endosymbiont of unidentified scaly  0.651    75.5     15.68    0.4085
+  Aquibium oceanicum strain B7 chrom  0.652    85.6     17.34    0.3022
+  Erythrobacter neustonensis strain   0.652    68.9     13.35    0.2567
+  Wenzhouxiangella marina strain KCT  0.653    82.6     10.65    0.4159
+  Aquipseudomonas alcaligenes strain  0.655    98.4     15.56    0.4569
+  Allobosea vaviloviae strain Vaf18   0.655    85.1     17.46    0.3486
+  Massilia putida strain 6NM-7 chrom  0.656   101.7     23.43    0.3525
+  Dietzia timorensis strain ID05-A05  0.656    78.1     13.21    0.3244
+  Thioflavicoccus mobilis 8321, comp  0.656    82.0     10.80    0.3346
+  Roseicyclus elongatus DSM 19469 st  0.657    70.0     13.10    0.2757
+  Tsuneonella dongtanensis strain KC  0.657    74.0     13.94    0.2676
+  Celeribacter indicus strain P73 ch  0.660    82.6     13.87    0.2349
+  Serpentinimonas raichei strain A1   0.660    80.1     14.36    0.3501
+  Rhodoferax koreensis strain DCY-11  0.662    97.3     22.24    0.4454
+  Lacunisphaera limnophila strain IG  0.665   106.8     12.20    0.4038
+  Roseateles depolymerans strain KCT  0.666    84.7     17.08    0.4648
+  Frigidibacter mobilis strain cai42  0.667    72.3     15.04    0.2742
+  Rhodovulum sulfidophilum DSM 1374   0.668    79.2     14.16    0.2406
+  Sphingomonas sanxanigenens DSM 196  0.668    79.9     18.24    0.3034
+  Lysobacter antibioticus strain 76   0.668    88.0     18.13    0.3270
+  Luteitalea pratensis strain DSM 10  0.672    82.1     15.31    0.2439
+  Microlunatus phosphovorus NM-1, co  0.673    77.3     16.18    0.1667
+  Ilumatobacter coccineus YM16-304,   0.673   101.6     20.88    0.2413
+  Propionibacterium freudenreichii s  0.673    93.4     15.63    0.3876
+  Caldimonas brevitalea strain DSM 7  0.675    86.4     17.79    0.3303
+  Nitrospirillum viridazoti CBAmc ch  0.676    92.8     17.94    0.5777
+  Immundisolibacter cernigliae strai  0.678    85.9     16.31    0.4294
+  Azoarcus olearius strain DQS-4 chr  0.678    96.1     18.89    0.4516
+  Blastochloris viridis strain ATCC   0.679    95.8     20.69    0.3420
+  Actinoalloteichus hymeniacidonis s  0.681    79.2     15.07    0.2691
+  Luteipulveratus mongoliensis strai  0.682    85.2     17.01    0.2823
+  Azospirillum argentinense strain A  0.684   103.0     18.81    0.3671
+  Kibdelosporangium phytohabitans st  0.684    90.7     19.45    0.3036
+  Cyanobium gracile PCC 6307, comple  0.687    87.5     18.84    0.3290
+  Chondromyces crocatus strain Cm c5  0.687    95.5     13.69    0.2509
+  Acidipropionibacterium acidipropio  0.688   108.3     15.64    0.2790
+  Castellaniella defragrans 65Phen c  0.689   110.0     16.91    0.4185
+  Vulgatibacter incomptus strain DSM  0.689   105.7     17.07    0.2465
+  Pseudomyxococcus hansupus strain c  0.692   102.4     15.20    0.3601
+  Limnochorda pilosa strain HC45 chr  0.697    97.7     13.21    0.2363
+  Lentzea guizhouensis strain DHS C0  0.700   103.4     24.02    0.2844
+  Dokdonella koreensis DS-123 chromo  0.704   105.2     18.79    0.3814
+  Kutzneria viridogrisea DSM 43870 c  0.706   105.9     16.74    0.3255
+  Roseomonas gilardii strain U14-5 c  0.707   101.3     14.28    0.2983
+  Actinoplanes missouriensis 431, co  0.708   102.6     18.49    0.2237
+  Sinomonas atrocyanea strain KCTC 3  0.715   121.8     19.43    0.3308
+  Sandaracinus amylolyticus strain D  0.720   107.1     23.45    0.1956
+  Aeromicrobium erythreum strain AR1  0.721   125.6     25.41    0.2602
+  Saccharothrix espanaensis DSM 4422  0.722   112.8     16.58    0.1744
+  Serinicoccus hydrothermalis strain  0.724   129.2     22.92    0.3176
+  Gemmatirosa kalamazoonensis strain  0.726   116.3     17.74    0.2072
+  Actinomyces radicidentis strain CC  0.726   159.7     10.82    0.4598
+  Pimelobacter simplex strain VKM Ac  0.729   135.4     24.37    0.2774
+  Phycisphaera mikurensis NBRC 10266  0.733   130.2     15.96    0.3325
+  Isoptericola dokdonensis DS-3 chro  0.738   137.4     23.62    0.2440
+  Modestobacter italicus, complete s  0.741   122.6     21.67    0.1908
+  Kitasatospora setae KM-6054, compl  0.742   126.7     12.98    0.3146
+
+  measured GC outside the scoring band (reported, not scored): 1
+  Methyloceanibacter caenitepidi str  0.628  (API 63.0%)
