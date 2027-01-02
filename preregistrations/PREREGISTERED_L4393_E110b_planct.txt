@@ -1,0 +1,29 @@
+PRE-REGISTRATION L4393 - E110b: do planctomycetes show fewer --draft switches than GC and S predict?
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2 January 2027, before any genome for this round is selected or fetched
+
+BACKGROUND
+41 seen planctomycetes (L4385, L4389, earlier) all but one fell below switch-rate models fitted on other bacteria.
+L4389's planctomycete test was void (my GC window admitted 9 of 30). This round fixes the design: the control model spans
+measured GC 0.45-0.76, the scoring window is the same for both groups, and a blind control group is drawn alongside.
+
+FROZEN CONTROL MODEL (development fit on 331 seen non-planctomycete genomes, measured GC 0.45-0.76; residual SD 0.273)
+  C_gs: ln r = -3.101 + 5.7422 GC + 0.4348 ln S       (C_gc: ln r = -2.5604 + 7.8431 GC, reported only)
+Development (seen, in-sample, not graded): 41 seen planctomycetes mean residual -0.608, 40 of 41 below; grader dry run 4 of 4.
+rate = sw_per_1000_runs, S = phase_S, GC = measured. Residual = ln(rate) - C_gs prediction.
+
+DATA (selector tools_dev/dcf_select_v3.py, seeded random genus order, seed 4393; seen lists as of commit 23c7ff6)
+  planct: Planctomycetota (NCBI taxon 203682), reported GC 40-76%, up to 25 genomes (every unseen genus if fewer).
+  ctrl  : bacteria (taxon 2), excluding every genus present in the Planctomycetota scan, reported GC 50-70%, 30 genomes.
+Both scored if measured GC 0.45-0.76. Harness tools_dev/dcf_model_L4393.py (frozen analyse() of dcf_bands_L4305.py,
+hash-checked); grader tools_dev/dcf_grade_L4393.py.
+
+QUALITY GATE: fewer than 10 scored planctomycetes or fewer than 20 scored controls -> round void.
+
+PREDICTIONS (permutation test 20,000 replicates, seed 4393)
+P1 planctomycete mean residual < -0.25.                                                                 70%
+P2 at least 75% of planctomycetes below the control model.                                              70%
+P3 planctomycete minus blind-control mean residual < -0.25, one-sided permutation p < 0.05.             60%
+P4 blind controls calibrated: |mean residual| <= 0.15.                                                  60%
+Expected about 2.6 of 4.
+
+Failures stand. The switch rate describes the gene finder's behaviour, not the organism. Not for medical use.

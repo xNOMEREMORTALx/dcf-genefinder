@@ -181,3 +181,11 @@ Frozen before any genome for this round was selected or fetched. Seen lists as o
 | tools_dev/dcf_model_L4389.py | `c456e7a94589e67830afa8002cb3f2076b004b3b4d00aa4becb2c9cd6d79adf6` |
 | tools_dev/dcf_grade_L4389.py | `9b91e9f6334d470821557b2237d534bc0efb699981c33cacc77a71c319c1bb9a` |
 | tools_dev/dcf_select_v3.py | `40f7d9e7174cb6135941f3fb9cf4771c9ea5cc8a80577f0b2ed9caf51023afdb` |
+
+## L4393 (2 January 2027; lead E110b)
+Frozen before any genome for this round was selected or fetched. Seen lists as of commit 23c7ff6. The control fit and a grader dry run on seen genomes are development only. Selector: tools_dev/dcf_select_v3.py as hashed in L4389.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4393_E110b_planct.txt | `5f17c57e88835695a20b27e3a4a1bcd90013633a583174542ef9fa127b12e66c` |
+| tools_dev/dcf_model_L4393.py | `f8190bd6a3541497188f672ca6168e2e331e997afaa66e94213fca13350e101a` |
+| tools_dev/dcf_grade_L4393.py | `bf181f5d9d36964c0938c99b7265f36d9914955c5cb3dbf55f72f651a70df490` |
