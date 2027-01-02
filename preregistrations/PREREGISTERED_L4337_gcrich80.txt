@@ -1,0 +1,38 @@
+PREREGISTERED L4337 - one large blind GC-rich set after the E101 pooled check (leads E79, E91, E98, E102, E100)
+Gary NOMEREMORTAL Mason · Digital Cosmos Framework · frozen 1 January 2027, before any L4337 data were fetched.
+Not for medical use.
+
+WHY. E79 (frame gap Delta orders the --draft switch rate after GC control, GC-rich genomes) passed in L4305
+and L4329 (n = 20 each) and failed in L4333 (n = 39, partial rho +0.069). The development pool of those three
+seen sets (tools_dev/dcf_pool_E101.py, rounds_out/E101_pooled_dev_output.txt; NOT graded) gives fixed-effect
+rho +0.323 [0.096, 0.519], random-effects +0.384 [0.001, 0.669], I2 = 62%. A true effect near 0.25-0.3 needs
+about 80 genomes for a fair one-sided test. This round supplies them, all new.
+
+DATA. Complete, reference-only bacterial assemblies from the NCBI Datasets v2alpha API, 1-12 Mb, reported GC
+63.0-76.0%, chosen by tools_dev/dcf_select_v2.py select_checked(): seen genera dropped (now including
+"Genus (Alias)" and "[Genus]" forms and a species-level check), table-4 genera dropped, one assembly per genus,
+accession-sorted, and any candidate whose resolved sequence accession is already in seen_accessions.txt is
+skipped and logged (rule declared in the selector, v2 lead E100). First 80 taken. Seen lists as of commit 1350480.
+Selector dry run on seen data (development): against the pre-L4333 seen lists, v2 removes exactly the three
+previously seen L4333 genomes and nothing else; GC-rich picks unchanged.
+Each genome is fetched by efetch into its own directory, read with python3 -I, identified by LOCUS/DEFINITION,
+length, GC and CDS count (frozen ident() from L4305), measured with the frozen L4305 analyse() (hash-checked).
+Scoring band: GC recomputed from the fetched sequence, 0.63-0.76. Genomes outside are reported, not scored.
+
+METHOD (tools_dev/dcf_grade_L4337.py). Rate = switches per 1,000 homopolymer runs (dcf_genefinder_mobile.py
+--draft via analyse()). Partial Spearman = Pearson of residuals of rank(x) and rank(rate) on rank(GC); p from
+10,000 permutations, seed 4337. Slope = OLS ln(rate) ~ ln(Delta_median) + GC, CI from 2,000 bootstrap
+resamples, seed 4337. The grader was dry-run on seen L4333 output before hashing, to check that it runs
+(development; result 1 of 6 on that seen set, not graded).
+
+QUALITY GATE. Fewer than 30 scored genomes VOIDS the round.
+
+PREDICTIONS (stated probability)
+ P1 [E79]  partial rho(Delta, rate | GC) > 0 with one-sided p < 0.05.                           60%
+ P2 [E101] the same partial rho lies in [0.10, 0.55].                                           55%
+ P3 [E91]  partial rho(S, rate | GC) > 0 with one-sided p < 0.05.                               35%
+ P4 [E98]  slope of ln(rate) on ln(Delta), GC as covariate: 95% CI lower > 0 and upper < 1.     40%
+ P5 [E102] plain rho(GC, rate) > +0.30 inside the GC-rich band.                                 70%
+ P6 [E100] scored n >= 60 and the selector's skipped_seen_accession log is present.             85%
+Expected score about 3.5 of 6. Failures stand. P2 and P4 directions/ranges come from seen development data
+(declared). No organism name appears in the harness.

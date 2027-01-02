@@ -143,3 +143,16 @@
 | tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
 
 **L4333 pre-registration (E99 mid band, E79 third set, E91 at n = 40, E98 sub-linear slope).** Selector and measurement unchanged and hash-checked at run time. E98/E99 relabelled from the colliding E92/E93 in the L4329 report (erratum appended there). The grader was not run on any data before hashing.
+
+## L4337 (1 January 2027)
+
+| file | sha256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4337_gcrich80.txt | `ccb6e51703f41a17e730f243141757aea47f18d31682715745e5d8ee3e6d386b` |
+| tools_dev/dcf_gcrich_L4337.py | `666c0ad8c45abbd926cc6b74b4827057dda3b593b937f3572c5a49e7c4eb0f75` |
+| tools_dev/dcf_grade_L4337.py | `1d2fc0e9add9a0f4d5c7c235ad9c4bfd8c2857e74954a419be92a4efa54ed226` |
+| tools_dev/dcf_select_v2.py | `631906adb50eee31b9f19aa7bef6b50a77b9d78089f853fac4a92a700b385107` |
+| tools_dev/dcf_pool_E101.py | `fb2b944b44b668bbfefec95ac2d0a11c710feba151cae62c8b3b30fc26717c9b` |
+| tools_dev/dcf_bands_L4305.py | `514971e71e11f8dc676e5cc8c80a4807d56bd4e697b6464d7271eac7054b07de` |
+
+**L4337 pre-registration (one blind GC-rich set of 80 after the E101 development pool; E79, E91, E98, E102, E100).** New selector dcf_select_v2.py (E100), dry-run on seen data: removes exactly the three previously seen L4333 genomes. dcf_pool_E101.py is development only (not graded). The grader was dry-run on seen L4333 output before hashing (1 of 6, development).
