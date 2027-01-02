@@ -1,0 +1,7 @@
+scored: band B n = 58 (gate >= 40), planctomycetes n = 9 (gate >= 12)
+B extra: GC 0.279-0.497, S 26.1-59.3, rho(GC,S) -0.476
+planctomycete band VOID (quality gate)
+P1: B: MAE B2_low 0.3304 vs B2_gc 0.3475, one-sided sign-flip p = 0.1172; need lower and p < 0.05 -> FAIL
+P2: B: partial Spearman(S, rate | GC) = +0.070, one-sided permutation p = 0.3003; need > 0 and p < 0.05 -> FAIL
+P3: B: B2_low bias -0.0105 (need |bias| <= 0.15), MAE 0.3304 (need <= 0.36) -> PASS
+TOTAL 1 of 3 graded (6 pre-registered)
