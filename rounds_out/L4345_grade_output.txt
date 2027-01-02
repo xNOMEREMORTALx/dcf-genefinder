@@ -1,0 +1,9 @@
+scored n = 69; measured GC outside 0.63-0.76 (reported, not scored): 1
+P1: MAE GC+lnS 0.1549 vs GC-only 0.1784, one-sided sign-flip p = 0.0017; need lower and p < 0.05 -> PASS
+P2: Spearman(predicted, observed) = +0.713; need >= 0.45 -> PASS
+P3: MAE GC+lnS = 0.1549; need <= 0.21 -> PASS
+P4: mean bias (observed - predicted) = -0.0253; need |bias| <= 0.10 -> PASS
+P5: share within +/-0.38 of prediction = 0.942; need >= 0.85 -> PASS
+TOTAL 5 of 5
+
+plain rho: GC +0.613, S +0.713; median AE GC+lnS 0.1463, GC-only 0.1531
