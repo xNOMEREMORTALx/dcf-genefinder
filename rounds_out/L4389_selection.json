@@ -1,0 +1,666 @@
+{
+ "selection_log": {
+  "at_mid": {
+   "pages_scanned": 70,
+   "candidates_after_length_filter": 6666,
+   "at_mid": {
+    "in_band": 3011,
+    "dropped_excluded": 144,
+    "dropped_genus_seen": 1669,
+    "distinct_unseen_genera": 644,
+    "taken": 60,
+    "skipped_seen_accession": [],
+    "seed": 4389
+   }
+  },
+  "planct": {
+   "pages_scanned": 1,
+   "candidates_after_length_filter": 80,
+   "planct": {
+    "in_band": 73,
+    "dropped_excluded": 0,
+    "dropped_genus_seen": 13,
+    "distinct_unseen_genera": 44,
+    "taken": 30,
+    "skipped_seen_accession": [],
+    "seed": 4389
+   }
+  }
+ },
+ "selected": {
+  "at_mid": [
+   {
+    "accession": "GCF_003346815.1",
+    "organism_name": "Halarcobacter bivalviorum",
+    "gc_percent": 28.0,
+    "length": 2684688,
+    "seq_accession": "NZ_CP031217.1"
+   },
+   {
+    "accession": "GCF_000317085.1",
+    "organism_name": "Pseudanabaenococcus habilitatus PCC 7502",
+    "gc_percent": 40.5,
+    "length": 3583735,
+    "seq_accession": "NC_019702.1"
+   },
+   {
+    "accession": "GCF_055389415.1",
+    "organism_name": "Desulfuromonas svalbardensis",
+    "gc_percent": 45.5,
+    "length": 3257116,
+    "seq_accession": "NZ_AP042416.1"
+   },
+   {
+    "accession": "GCF_000833025.1",
+    "organism_name": "Myroides profundi",
+    "gc_percent": 34.0,
+    "length": 4064534,
+    "seq_accession": "NZ_CP010817.1"
+   },
+   {
+    "accession": "GCF_965223595.1",
+    "organism_name": "Neptuniibacter marinus",
+    "gc_percent": 43.0,
+    "length": 3762804,
+    "seq_accession": "NZ_OZ245004.1"
+   },
+   {
+    "accession": "GCF_003952345.1",
+    "organism_name": "Iodobacter ciconiae",
+    "gc_percent": 48.0,
+    "length": 3877377,
+    "seq_accession": "NZ_CP034433.1"
+   },
+   {
+    "accession": "GCF_914590485.1",
+    "organism_name": "Celerinatantimonas diazotrophica",
+    "gc_percent": 43.5,
+    "length": 4005136,
+    "seq_accession": "NZ_OU594967.1"
+   },
+   {
+    "accession": "GCF_015476115.1",
+    "organism_name": "Aegicerativicinus sediminis",
+    "gc_percent": 36.0,
+    "length": 4094245,
+    "seq_accession": "NZ_CP064295.1"
+   },
+   {
+    "accession": "GCF_001870205.1",
+    "organism_name": "Vagococcus teuberi",
+    "gc_percent": 34.0,
+    "length": 2184285,
+    "seq_accession": "NZ_CP017267.1"
+   },
+   {
+    "accession": "GCF_054397165.1",
+    "organism_name": "Desulforhopalus glucosivorans",
+    "gc_percent": 43.5,
+    "length": 5574101,
+    "seq_accession": "NZ_AP044854.1"
+   },
+   {
+    "accession": "GCF_013265585.1",
+    "organism_name": "Kroppenstedtia pulmonis",
+    "gc_percent": 46.5,
+    "length": 3345811,
+    "seq_accession": "NZ_CP048104.1"
+   },
+   {
+    "accession": "GCF_042848515.1",
+    "organism_name": "Lactonifactor longoviformis",
+    "gc_percent": 46.5,
+    "length": 4899275,
+    "seq_accession": "NZ_AP031453.1"
+   },
+   {
+    "accession": "GCF_059728205.1",
+    "organism_name": "Extibacter muris",
+    "gc_percent": 48.0,
+    "length": 3795284,
+    "seq_accession": "NZ_AP039369.1"
+   },
+   {
+    "accession": "GCF_020162295.1",
+    "organism_name": "Alysiella filiformis DSM 16848",
+    "gc_percent": 46.5,
+    "length": 2432066,
+    "seq_accession": "NZ_CP083931.1"
+   },
+   {
+    "accession": "GCF_001543325.1",
+    "organism_name": "Lutibacter profundi",
+    "gc_percent": 30.0,
+    "length": 2966978,
+    "seq_accession": "NZ_CP013355.1"
+   },
+   {
+    "accession": "GCF_024498295.1",
+    "organism_name": "Thermocaproicibacter melissae",
+    "gc_percent": 49.5,
+    "length": 1960795,
+    "seq_accession": "NZ_CP101827.1"
+   },
+   {
+    "accession": "GCF_000710735.2",
+    "organism_name": "Allofrancisella heilbronnii",
+    "gc_percent": 32.0,
+    "length": 1713507,
+    "seq_accession": "NZ_CP144673.1"
+   },
+   {
+    "accession": "GCF_032850805.1",
+    "organism_name": "Hydrogenimonas thermophila",
+    "gc_percent": 33.5,
+    "length": 2544243,
+    "seq_accession": "NZ_CP136593.1"
+   },
+   {
+    "accession": "GCF_055378355.1",
+    "organism_name": "Brassicibacter thermophilus",
+    "gc_percent": 29.5,
+    "length": 2753922,
+    "seq_accession": "NZ_AP042446.1"
+   },
+   {
+    "accession": "GCF_055384375.1",
+    "organism_name": "Thiofractor thiocamini",
+    "gc_percent": 35.0,
+    "length": 2240666,
+    "seq_accession": "NZ_AP042389.1"
+   },
+   {
+    "accession": "GCF_005943945.1",
+    "organism_name": "Aggregatimonas sangjinii",
+    "gc_percent": 43.5,
+    "length": 4723614,
+    "seq_accession": "NZ_CP040710.1"
+   },
+   {
+    "accession": "GCF_017068455.1",
+    "organism_name": "Fulvivirga lutea",
+    "gc_percent": 37.5,
+    "length": 4137993,
+    "seq_accession": "NZ_CP070608.1"
+   },
+   {
+    "accession": "GCF_001889025.1",
+    "organism_name": "Allosphingorhabdus lutea",
+    "gc_percent": 46.0,
+    "length": 2533041,
+    "seq_accession": "NZ_CP018154.1"
+   },
+   {
+    "accession": "GCF_023380245.1",
+    "organism_name": "Bombilactobacillus thymidiniphilus",
+    "gc_percent": 36.5,
+    "length": 1494436,
+    "seq_accession": "NZ_CP093365.1"
+   },
+   {
+    "accession": "GCF_036825535.1",
+    "organism_name": "Parasalinivibrio latis",
+    "gc_percent": 49.5,
+    "length": 5669125,
+    "seq_accession": "NZ_CP098812.1"
+   },
+   {
+    "accession": "GCF_006065315.1",
+    "organism_name": "Aureibaculum algae",
+    "gc_percent": 32.0,
+    "length": 5168958,
+    "seq_accession": "NZ_CP040749.1"
+   },
+   {
+    "accession": "GCF_022807975.1",
+    "organism_name": "Abyssalbus ytuae",
+    "gc_percent": 35.0,
+    "length": 4365036,
+    "seq_accession": "NZ_CP094358.1"
+   },
+   {
+    "accession": "GCF_046267995.1",
+    "organism_name": "Helcococcus bovis",
+    "gc_percent": 28.0,
+    "length": 1850083,
+    "seq_accession": "NZ_CP121192.1"
+   },
+   {
+    "accession": "GCF_000307165.1",
+    "organism_name": "Amphibacillus xylanus NBRC 15112",
+    "gc_percent": 35.5,
+    "length": 2569486,
+    "seq_accession": "NC_018704.1"
+   },
+   {
+    "accession": "GCF_047159735.1",
+    "organism_name": "Minisyncoccus archaeiphilus",
+    "gc_percent": 36.5,
+    "length": 1537346,
+    "seq_accession": "NZ_AP038758.1"
+   },
+   {
+    "accession": "GCF_018406465.1",
+    "organism_name": "Longicatena caecimuris",
+    "gc_percent": 38.5,
+    "length": 3103757,
+    "seq_accession": "NZ_AP024510.1"
+   },
+   {
+    "accession": "GCF_900538275.1",
+    "organism_name": "Petrocella atlantisensis",
+    "gc_percent": 37.5,
+    "length": 3518882,
+    "seq_accession": "NZ_LR130778.1"
+   },
+   {
+    "accession": "GCF_030123385.1",
+    "organism_name": "Fictibacillus enclensis",
+    "gc_percent": 44.0,
+    "length": 5093378,
+    "seq_accession": "NZ_CP126109.1"
+   },
+   {
+    "accession": "GCF_037949505.1",
+    "organism_name": "Tepidibacillus marianensis",
+    "gc_percent": 38.0,
+    "length": 2965063,
+    "seq_accession": "NZ_CP149939.1"
+   },
+   {
+    "accession": "GCF_009740285.1",
+    "organism_name": "Phnomibacter ginsenosidimutans",
+    "gc_percent": 46.5,
+    "length": 4372196,
+    "seq_accession": "NZ_CP046566.1"
+   },
+   {
+    "accession": "GCF_006974145.1",
+    "organism_name": "Changchengzhania lutea",
+    "gc_percent": 35.0,
+    "length": 4130958,
+    "seq_accession": "NZ_CP039456.1"
+   },
+   {
+    "accession": "GCF_003970675.1",
+    "organism_name": "Flammeovirga pectinis",
+    "gc_percent": 32.0,
+    "length": 6680108,
+    "seq_accession": "NZ_CP034562.1"
+   },
+   {
+    "accession": "GCF_028485475.1",
+    "organism_name": "Mycovorax composti",
+    "gc_percent": 40.5,
+    "length": 3342126,
+    "seq_accession": "NZ_CP144143.1"
+   },
+   {
+    "accession": "GCF_059719275.1",
+    "organism_name": "Siminovitchia fortis",
+    "gc_percent": 43.5,
+    "length": 4004147,
+    "seq_accession": "NZ_AP045732.1"
+   },
+   {
+    "accession": "GCF_963677365.1",
+    "organism_name": "Marinifilum fragile",
+    "gc_percent": 36.0,
+    "length": 4788252,
+    "seq_accession": "NZ_OY781962.1"
+   },
+   {
+    "accession": "GCF_000756715.1",
+    "organism_name": "Jeotgalicoccus saudimassiliensis",
+    "gc_percent": 42.5,
+    "length": 2191063,
+    "seq_accession": "NZ_CCSE01000001.1"
+   },
+   {
+    "accession": "GCF_055380895.1",
+    "organism_name": "Thermovibrio ruber",
+    "gc_percent": 44.5,
+    "length": 1504690,
+    "seq_accession": "NZ_AP042397.1"
+   },
+   {
+    "accession": "GCF_900187175.1",
+    "organism_name": "Odoribacter splanchnicus",
+    "gc_percent": 43.5,
+    "length": 4392177,
+    "seq_accession": "NZ_LT906459.1"
+   },
+   {
+    "accession": "GCF_010537335.1",
+    "organism_name": "Amedibacterium intestinale",
+    "gc_percent": 34.0,
+    "length": 2488096,
+    "seq_accession": "NZ_AP019711.1"
+   },
+   {
+    "accession": "GCF_001721685.1",
+    "organism_name": "Salisediminibacterium beveridgei",
+    "gc_percent": 46.0,
+    "length": 3582268,
+    "seq_accession": "NZ_CP012502.1"
+   },
+   {
+    "accession": "GCF_016592615.1",
+    "organism_name": "Isorropodon fossajaponicum endosymbiont JTNG4",
+    "gc_percent": 37.0,
+    "length": 1447997,
+    "seq_accession": "NZ_AP013043.1"
+   },
+   {
+    "accession": "GCF_022267555.1",
+    "organism_name": "Proteiniphilum propionicum",
+    "gc_percent": 41.5,
+    "length": 3906720,
+    "seq_accession": "NZ_CP073586.1"
+   },
+   {
+    "accession": "GCF_026250525.1",
+    "organism_name": "Chondrinema litorale",
+    "gc_percent": 34.0,
+    "length": 10142296,
+    "seq_accession": "NZ_CP111043.1"
+   },
+   {
+    "accession": "GCF_016469335.1",
+    "organism_name": "Flocculibacter collagenilyticus",
+    "gc_percent": 40.0,
+    "length": 3973578,
+    "seq_accession": "NZ_CP059888.1"
+   },
+   {
+    "accession": "GCF_005671335.1",
+    "organism_name": "Halalkalibacterium halodurans",
+    "gc_percent": 43.5,
+    "length": 4315604,
+    "seq_accession": "NZ_CP040441.1"
+   },
+   {
+    "accession": "GCF_002224645.1",
+    "organism_name": "Dehalobacterium formicoaceticum",
+    "gc_percent": 43.0,
+    "length": 3766545,
+    "seq_accession": "NZ_CP022121.1"
+   },
+   {
+    "accession": "GCF_022647505.1",
+    "organism_name": "[Pantoea] beijingensis",
+    "gc_percent": 50.0,
+    "length": 4107390,
+    "seq_accession": "NZ_CP071409.1"
+   },
+   {
+    "accession": "GCF_002257585.1",
+    "organism_name": "Mucilaginibacter xinganensis",
+    "gc_percent": 42.0,
+    "length": 5301339,
+    "seq_accession": "NZ_CP022743.1"
+   },
+   {
+    "accession": "GCF_011745665.1",
+    "organism_name": "Zophobihabitans entericus",
+    "gc_percent": 39.5,
+    "length": 2666483,
+    "seq_accession": "NZ_CP050253.1"
+   },
+   {
+    "accession": "GCF_036492635.1",
+    "organism_name": "Aureibacter tunicatorum",
+    "gc_percent": 37.0,
+    "length": 6171275,
+    "seq_accession": "NZ_AP025305.1"
+   },
+   {
+    "accession": "GCF_050596425.1",
+    "organism_name": "Tianxiuia mixotrophica",
+    "gc_percent": 39.5,
+    "length": 4910366,
+    "seq_accession": "NZ_CP192292.1"
+   },
+   {
+    "accession": "GCF_003265305.2",
+    "organism_name": "Pseudoprevotella muciniphila",
+    "gc_percent": 46.5,
+    "length": 2920169,
+    "seq_accession": "NZ_CP033459.1"
+   },
+   {
+    "accession": "GCF_017352215.1",
+    "organism_name": "Alkalibacter rhizosphaerae",
+    "gc_percent": 47.0,
+    "length": 2449552,
+    "seq_accession": "NZ_CP071444.1"
+   },
+   {
+    "accession": "GCF_000260965.1",
+    "organism_name": "Methylophaga frappieri",
+    "gc_percent": 48.0,
+    "length": 2745290,
+    "seq_accession": "NC_017856.1"
+   },
+   {
+    "accession": "GCF_025232395.1",
+    "organism_name": "Taurinivorans muris",
+    "gc_percent": 43.5,
+    "length": 2172708,
+    "seq_accession": "NZ_CP065938.1"
+   }
+  ],
+  "planct": [
+   {
+    "accession": "GCF_007748055.1",
+    "organism_name": "Kolteria novifilia",
+    "gc_percent": 62.0,
+    "length": 7613473,
+    "seq_accession": "NZ_CP036279.1"
+   },
+   {
+    "accession": "GCF_050410795.1",
+    "organism_name": "Fontivita pretiosa",
+    "gc_percent": 64.0,
+    "length": 5538121,
+    "seq_accession": "NZ_CP191258.1"
+   },
+   {
+    "accession": "GCF_007748035.1",
+    "organism_name": "Aeoliella mucimassa",
+    "gc_percent": 58.0,
+    "length": 6608792,
+    "seq_accession": "NZ_CP036278.1"
+   },
+   {
+    "accession": "GCF_059632245.1",
+    "organism_name": "Bythopirellula superficialaquae",
+    "gc_percent": 54.5,
+    "length": 5632793,
+    "seq_accession": "NZ_CP197426.1"
+   },
+   {
+    "accession": "GCF_000092105.1",
+    "organism_name": "Planctopirus limnophila DSM 3776",
+    "gc_percent": 53.5,
+    "length": 5460085,
+    "seq_accession": "NC_014148.1"
+   },
+   {
+    "accession": "GCF_000196115.1",
+    "organism_name": "Rhodopirellula baltica SH 1",
+    "gc_percent": 55.5,
+    "length": 7145576,
+    "seq_accession": "NC_005027.1"
+   },
+   {
+    "accession": "GCF_000242455.2",
+    "organism_name": "Singulisphaera acidiphila DSM 18658",
+    "gc_percent": 62.0,
+    "length": 9755686,
+    "seq_accession": "NC_019892.1"
+   },
+   {
+    "accession": "GCF_008298035.1",
+    "organism_name": "Gimesia maris",
+    "gc_percent": 50.5,
+    "length": 7816689,
+    "seq_accession": "NZ_CP042910.1"
+   },
+   {
+    "accession": "GCF_000186345.1",
+    "organism_name": "Isosphaera pallida ATCC 43644",
+    "gc_percent": 62.5,
+    "length": 5529304,
+    "seq_accession": "NC_014962.1"
+   },
+   {
+    "accession": "GCF_007741495.1",
+    "organism_name": "Roseimaritima multifibrata",
+    "gc_percent": 54.5,
+    "length": 7216590,
+    "seq_accession": "NZ_CP036262.1"
+   },
+   {
+    "accession": "GCF_051465645.1",
+    "organism_name": "Planctomicrobium limosum",
+    "gc_percent": 53.0,
+    "length": 5492586,
+    "seq_accession": "NZ_CP195790.1"
+   },
+   {
+    "accession": "GCF_000165715.2",
+    "organism_name": "Rubinisphaera brasiliensis DSM 5305",
+    "gc_percent": 56.5,
+    "length": 6006602,
+    "seq_accession": "NC_015174.1"
+   },
+   {
+    "accession": "GCF_051175315.1",
+    "organism_name": "Tundrisphaera macrotermitis",
+    "gc_percent": 69.5,
+    "length": 7233870,
+    "seq_accession": "NZ_CP195100.1"
+   },
+   {
+    "accession": "GCF_052161655.1",
+    "organism_name": "Novipirellula methanifontis",
+    "gc_percent": 54.0,
+    "length": 10459951,
+    "seq_accession": "NZ_CP197418.1"
+   },
+   {
+    "accession": "GCF_007748115.1",
+    "organism_name": "Bremerella volcania",
+    "gc_percent": 56.0,
+    "length": 6496182,
+    "seq_accession": "NZ_CP036289.1"
+   },
+   {
+    "accession": "GCF_007747655.1",
+    "organism_name": "Anatilimnocola aggregata",
+    "gc_percent": 58.0,
+    "length": 9007740,
+    "seq_accession": "NZ_CP036274.1"
+   },
+   {
+    "accession": "GCF_030622045.1",
+    "organism_name": "Planctellipticum variicoloris",
+    "gc_percent": 63.5,
+    "length": 7276092,
+    "seq_accession": "NZ_CP130886.1"
+   },
+   {
+    "accession": "GCF_052161645.1",
+    "organism_name": "Kothea flammea",
+    "gc_percent": 56.0,
+    "length": 7837734,
+    "seq_accession": "NZ_CP197414.1"
+   },
+   {
+    "accession": "GCF_052161635.1",
+    "organism_name": "Lacunimicrobium album",
+    "gc_percent": 54.5,
+    "length": 5422702,
+    "seq_accession": "NZ_CP197413.1"
+   },
+   {
+    "accession": "GCF_056494185.1",
+    "organism_name": "Rania fehmarnensis",
+    "gc_percent": 54.5,
+    "length": 9357046,
+    "seq_accession": "NZ_CM151398.1"
+   },
+   {
+    "accession": "GCF_007741535.1",
+    "organism_name": "Rubripirellula lacrimiformis",
+    "gc_percent": 57.5,
+    "length": 8542491,
+    "seq_accession": "NZ_CP036525.1"
+   },
+   {
+    "accession": "GCF_059995355.1",
+    "organism_name": "Tepidisphaera mucosa",
+    "gc_percent": 53.5,
+    "length": 3429215,
+    "seq_accession": "NZ_CP191257.1"
+   },
+   {
+    "accession": "GCF_002007645.1",
+    "organism_name": "Anaerohalosphaera lusitana",
+    "gc_percent": 52.0,
+    "length": 4250973,
+    "seq_accession": "NZ_CP019791.1"
+   },
+   {
+    "accession": "GCF_009177095.1",
+    "organism_name": "Lacipirellula parvula",
+    "gc_percent": 61.5,
+    "length": 6922258,
+    "seq_accession": "NZ_AP021861.1"
+   },
+   {
+    "accession": "GCF_056501455.1",
+    "organism_name": "Lignipirellula cremea",
+    "gc_percent": 65.5,
+    "length": 6307160,
+    "seq_accession": "NZ_CM151415.1"
+   },
+   {
+    "accession": "GCF_007750395.1",
+    "organism_name": "Polystyrenella longa",
+    "gc_percent": 50.5,
+    "length": 6125480,
+    "seq_accession": "NZ_CP036281.1"
+   },
+   {
+    "accession": "GCF_007751715.1",
+    "organism_name": "Rosistilla oblonga",
+    "gc_percent": 58.0,
+    "length": 7250512,
+    "seq_accession": "NZ_CP036292.1"
+   },
+   {
+    "accession": "GCF_035610185.1",
+    "organism_name": "Roseiconus lacunae",
+    "gc_percent": 55.0,
+    "length": 8162604,
+    "seq_accession": "NZ_CP141221.1"
+   },
+   {
+    "accession": "GCF_007752135.1",
+    "organism_name": "Aureliella helgolandensis",
+    "gc_percent": 55.5,
+    "length": 8439957,
+    "seq_accession": "NZ_CP036298.1"
+   },
+   {
+    "accession": "GCF_015169395.1",
+    "organism_name": "Humisphaera borealis",
+    "gc_percent": 63.0,
+    "length": 7189892,
+    "seq_accession": "NZ_CP063458.1"
+   }
+  ]
+ }
+}
